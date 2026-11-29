@@ -1,0 +1,487 @@
+{
+  "version": 2,
+  "datum": "2026-11-29",
+  "erstellt_um": "2026-11-29T06:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-11-29-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "BSW beschließt punktuelle Zusammenarbeit mit der AfD – über 30 Austritte",
+      "kurz": "Der BSW-Parteitag in Dresden hat am 27./28. November mit großer Mehrheit beschlossen, punktuell mit der AfD zusammenzuarbeiten. Mehr als 30 Mitglieder, darunter Gründungsmitglied Klaus Ernst, kündigten ihren Austritt an.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-11-28",
+      "stand": "2026-11-29T06:00:00+01:00",
+      "hintergrund": "Auslöser ist der „Magdeburger Weg“: Im Landesverband Sachsen-Anhalt kooperiert das BSW mit der AfD, Fraktionschefin Claudia Wittig erhielt einen Ausschussvorsitz von der AfD. Zu den Austretenden zählen der sächsische Landtagsabgeordnete Bernd Rudolph und die Berliner Co-Landesvorsitzende Josephine Thyrêt. Die Vorsitzenden Amira Mohamed Ali und Fabio de Masi unterstützen den Kurs gemeinsam mit Sahra Wagenknecht. Bundesvorstand Christian Leye wollte mit weiteren Abgeordneten über mögliche Konsequenzen beraten.",
+      "warum_wichtig": "Der Beschluss entscheidet über das Verhältnis des BSW zur AfD und könnte die Partei weiter schwächen.",
+      "quellen": [
+        {
+          "titel": "Wie Sahra Wagenknecht Herrn Rudolph aus Sachsen verlor",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/bsw-sahra-wagenknecht-mitgliederaustritt-100.html",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); die Zahl „mehr als 30“ ist der Stand vom Abend des 28.11. und kann steigen. Weitere Austritte wurden nicht ausgeschlossen.",
+      "vertiefung": {
+        "text": "Wagenknecht sagte laut ZDFheute, man müsse jedes Zeitfenster für konkrete Verbesserungen nutzen; Austretende erklärten, das BSW „zerstöre sich selbst“. Vor dem Parteitag hatten Gründungsmitglieder gefordert, auch Tolerierung und dauerhafte Absprachen mit der AfD auszuschließen.",
+        "links": [
+          {
+            "titel": "Wie Sahra Wagenknecht Herrn Rudolph aus Sachsen verlor",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/bsw-sahra-wagenknecht-mitgliederaustritt-100.html",
+            "datum": "2026-11-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was hat der BSW-Parteitag in Dresden Ende November 2026 zur Zusammenarbeit mit der AfD beschlossen, was ist der „Magdeburger Weg“ in Sachsen-Anhalt und warum treten Mitglieder wie Klaus Ernst aus?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-29-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Jusos fordern Frau als alleinige SPD-Chefin – Heil bisher einziger Kandidat",
+      "kurz": "Der Juso-Bundeskongress in Bochum fordert eine Frau als alleinige SPD-Vorsitzende ohne Regierungsamt und das Ende der Doppelspitze. Die SPD wählt ihre Führung Mitte Januar neu; bisher hat nur Ex-Arbeitsminister Hubertus Heil seine Kandidatur erklärt.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-11-28",
+      "stand": "2026-11-29T06:00:00+01:00",
+      "hintergrund": "Parteichef, Finanzminister und Vizekanzler Lars Klingbeil lehnte eine Einladung der Jusos ab; offen ist, ob er erneut antritt. Manuela Schwesig wird als mögliche Kandidatin gehandelt, hat sich aber nicht erklärt. Juso-Chef Philipp Türmer fragte: „Ist da noch Puls in der SPD?“. Heil versprach, als Parteichef jeden Juso-Kongress zu besuchen. Zum Rentenvorschlag von Arbeitsminister Schweitzer fordern die Jusos Ausnahmen bei größeren Lücken im Erwerbsleben.",
+      "warum_wichtig": "Die Personalentscheidung prägt Kurs und Zukunft der SPD in der Koalition.",
+      "quellen": [
+        {
+          "titel": "Jusos fordern Parteichefin und Abkehr von Doppelspitze",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/jusos-bundeskongress-spd-vorsitzende-100.html",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute, nach dpa); keine zweite unabhängige Bestätigung abrufbar.",
+      "vertiefung": {
+        "text": "Kritiker werfen Heil vor, er habe die Partei „20 Jahre mitverwaltet“ und sei nicht der „Herausforderer des Systems“.",
+        "links": [
+          {
+            "titel": "Jusos fordern Parteichefin und Abkehr von Doppelspitze",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/jusos-bundeskongress-spd-vorsitzende-100.html",
+            "datum": "2026-11-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie läuft die Neuaufstellung der SPD-Spitze im Januar 2027, was fordern die Jusos auf ihrem Kongress in Bochum und wer kommt als Kandidat oder Kandidatin infrage?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-29-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Goldpreis fällt auf 3.449 Dollar – rund 38 % unter dem Rekord vom Januar",
+      "kurz": "Eine Feinunze Gold kostete am 25. November 2026 laut ZDFheute 3.449 US-Dollar, rund 38 % weniger als beim Rekord im Januar (knapp 5.600 Dollar). Es ist der stärkste Jahresverlust seit mehr als zehn Jahren.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-11-28",
+      "stand": "2026-11-29T06:00:00+01:00",
+      "hintergrund": "Als Ursachen nennt der Rohstoffexperte Frank Schallenberger steigende Zinsen: Anleihen und Geldmarktfonds werfen laufend Erträge ab, Gold nicht. Er erwartet, dass Fed und EZB im Dezember die Zinsen erneut erhöhen. Zudem könnten Anleger, die mit Kredit in KI-Aktien investiert hatten, Positionen auflösen müssen, was Gold zusätzlich belastet. Sinkende Ölpreise könnten laut Artikel im kommenden Jahr Spielraum für Zinssenkungen schaffen.",
+      "warum_wichtig": "Der Preisrutsch zeigt, wie stark Zinsen und der KI-Börsenstress Anlagen weltweit bewegen.",
+      "quellen": [
+        {
+          "titel": "Goldpreis: Was Anleger jetzt wissen sollten",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/goldpreis-gold-kaufen-goldkurs-aktuell-anleger-100.html",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); Preisstand 25.11., nicht tagesaktuell. Die Zinserhöhungen im Dezember sind eine Erwartung eines Experten, kein Beschluss.",
+      "vertiefung": {
+        "text": "Vor zehn Jahren kostete die Feinunze rund 1.100 Dollar. BayernLB-Experte Michael Eubel rät laut ZDFheute zu regelmäßigem Investieren statt zu Timing-Versuchen.",
+        "links": [
+          {
+            "titel": "Goldpreis: Was Anleger jetzt wissen sollten",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/goldpreis-gold-kaufen-goldkurs-aktuell-anleger-100.html",
+            "datum": "2026-11-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Warum ist der Goldpreis im November 2026 auf rund 3.449 Dollar gefallen, welche Rolle spielen Zinserhöhungen von Fed und EZB und was bedeutet das für Anleger?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-29-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Nvidia-Affäre: Huang bleibt laut CBS im Besitz der US-Sicherheitsfreigabe",
+      "kurz": "Nvidia-Chef Jensen Huang, 11 Tage nach seinem Rücktritt wieder im Amt, soll am 1. Dezember vor einem Kongressausschuss aussagen. Laut CBS News hat er weiter eine US-Sicherheitsfreigabe; zwei Nvidia-Kunden werden untersucht.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-11-27",
+      "stand": "2026-11-29T06:00:00+01:00",
+      "hintergrund": "Huang war nach mehreren Affären zurückgetreten, darunter eine mit Alice Huang, einer Managerin eines Singapurer Nvidia-Kunden mit mutmaßlichen Verbindungen zu Chinas Geheimdienst (beide nicht verwandt). Laut Reuters eröffnete das Justizministerium vor Trumps Zusicherung kein formelles Verfahren gegen Nvidia; Justizminister Todd Blanche sagte, die Verfahren gegen zwei Kunden hätten bisher keinen Gesetzesverstoß Huangs gezeigt. Die SEC prüft laut Berichten die Bilanzierung. Behörden werfen vor, dass chinesische Abnehmer über eine Milliarde Dollar an exportbeschränkten KI-Chips erhielten.",
+      "warum_wichtig": "Der Fall betrifft den wertvollsten Chiphersteller, den KI-Boom und die US-Exportkontrolle gegenüber China.",
+      "quellen": [
+        {
+          "titel": "Nvidia-Chef Jensen Huang: Analyse zum Skandal",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/nvidia-jensen-huang-skandal-ermittlungen-100.html",
+          "datum": "2026-11-27",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute-Analyse, die sich auf CBS, Reuters und NYT beruft); die Originalberichte wurden nicht gelesen. Vorwürfe sind nicht bewiesen.",
+      "vertiefung": {
+        "text": "Kritiker sprechen von „zirkulärer Finanzierung“, bei der Nvidia in Start-ups investiert, die dann Nvidia-Chips kaufen. Finanzexpertin Sandra Navidi nennt Trump und Handelsminister Lutnick wegen eigener Nvidia-Interessen „absolut befangen“.",
+        "links": [
+          {
+            "titel": "Nvidia-Chef Jensen Huang: Analyse zum Skandal",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/nvidia-jensen-huang-skandal-ermittlungen-100.html",
+            "datum": "2026-11-27",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was wirft man Nvidia-Chef Jensen Huang im Skandal um Alice Huang und Megaspeed vor, was ist über die Ermittlungen bekannt und was wird bei seiner Aussage am 1. Dezember 2026 erwartet?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-29-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Netanjahu bietet Eisenkot Premier-Rotation an – Gespräche am Sonntag",
+      "kurz": "Vier Wochen nach der Wahl vom 27. Oktober hat Israels Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, als Erster Regierungschef zu werden und sich später abzulösen. Eisenkot will das Angebot binnen 24 Stunden auf Ernsthaftigkeit prüfen; ein Treffen am Sonntag ist angekündigt.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-11-28",
+      "stand": "2026-11-29T06:00:00+01:00",
+      "hintergrund": "Keiner der beiden Blöcke erreichte eine Mehrheit; Präsident Herzog beauftragte Eisenkot mit der Regierungsbildung, Frist ist der 6. Dezember (um 14 Tage verlängerbar). Netanjahu begründet das Angebot mit Verantwortung und will eine von arabischen Parteien abhängige Regierung verhindern. Eisenkot hatte zuvor Likud vorgeworfen, auf Zeit zu spielen und Neuwahlen anzustreben. Golan (Demokraten) lehnte das Angebot ab, mehrere Oppositionsparteien sprechen von Tricks.",
+      "warum_wichtig": "Von der Regierungsbildung hängt ab, ob Israel eine stabile Regierung bekommt oder neu wählt.",
+      "quellen": [
+        {
+          "titel": "Netanjahu bietet Eisenkot ersten Platz bei Rotation an",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/israel-netanjahu-eisenkot-wechselnde-regierung-100.html",
+          "datum": "2026-11-28",
+          "primaer": false
+        },
+        {
+          "titel": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+          "medium": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "ZDFheute und Al Jazeera stimmen im Kern überein; die Lage ändert sich laufend. Sitzzahlen (53 bzw. 48 von 120) stammen nur von Al Jazeera und wurden nicht übernommen.",
+      "vertiefung": {
+        "text": "Rotation bedeutet: Rivalen teilen sich das Amt des Regierungschefs innerhalb einer Legislaturperiode, meist je zwei Jahre.",
+        "links": [
+          {
+            "titel": "Netanjahu bietet Eisenkot ersten Platz bei Rotation an",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/israel-netanjahu-eisenkot-wechselnde-regierung-100.html",
+            "datum": "2026-11-28",
+            "primaer": false
+          },
+          {
+            "titel": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+            "medium": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
+            "datum": "2026-11-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was bietet Netanjahu Gadi Eisenkot im November 2026 an, wie ist die Lage nach der israelischen Wahl vom 27. Oktober und welche Fristen und Hindernisse gibt es bei der Regierungsbildung?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-29-welt-02",
+      "bereich": "welt",
+      "schlagzeile": "Albanien: Zusammenstöße bei Protest in Tirana am Unabhängigkeitstag",
+      "kurz": "Bei einer Kundgebung gegen Regierungschef Rama kam es am 28. November in Tirana zu Zusammenstößen mit der Polizei; ein Ministerium wurde in Brand gesetzt. Die Zahl der Verletzten ist noch unklar: ZDFheute nennt mindestens 11, Al Jazeera 35.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-11-28",
+      "stand": "2026-11-29T06:00:00+01:00",
+      "hintergrund": "Die Polizei setzte laut den Berichten Wasserwerfer, Tränengas und Gummigeschosse ein; Demonstrierende warfen Steine, Feuerwerk und Brandsätze. Die Proteste begannen Ende Mai wegen eines Luxushotel-Projekts in einem Küstenschutzgebiet mit Verbindung zur Familie von US-Präsident Trump und weiteten sich zur Kritik an Regierung und Korruption aus. Die EU forderte laut Al Jazeera eine Untersuchung möglicher übermäßiger Polizeigewalt.",
+      "warum_wichtig": "Die anhaltenden Proteste belasten Albaniens Regierung und seinen EU-Beitrittskurs.",
+      "quellen": [
+        {
+          "titel": "Heftige Zusammenstöße bei Protesten in Albanien",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/albanien-gewalt-regierungskritische-proteste-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        },
+        {
+          "titel": "Albania police, protesters clash as thousands rally against the government",
+          "medium": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Verletztenzahlen weichen ab (11 laut Gesundheitsministerium nach ZDFheute-Stand 29.11., 00:24 Uhr; 35 laut Al Jazeera): unterschiedliche Zeitpunkte, Zahlen vorläufig.",
+      "vertiefung": {
+        "text": "Die Bewegung ist führerlos und wird „Flamingo-Revolution“ genannt; im Oktober eskalierten Studentenproteste wegen Studienbedingungen und Gebühren.",
+        "links": [
+          {
+            "titel": "Heftige Zusammenstöße bei Protesten in Albanien",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/albanien-gewalt-regierungskritische-proteste-100.html",
+            "datum": "2026-11-29",
+            "primaer": false
+          },
+          {
+            "titel": "Albania police, protesters clash as thousands rally against the government",
+            "medium": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
+            "datum": "2026-11-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Warum protestieren seit Mai 2026 Tausende in Albanien gegen Regierungschef Edi Rama, was geschah am 28. November in Tirana und wie reagiert die EU?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-29-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Bayern nur 0:0 beim HSV – Kimmich sieht Rot, Tabellenspitze weg",
+      "kurz": "Der FC Bayern hat am 11. Spieltag beim Hamburger SV 0:0 gespielt. Kapitän Joshua Kimmich sah kurz vor der Pause Rot, weil er einen Gegenspieler an den Haaren zu Boden zog; Bayern ist seit drei Ligaspielen ohne Sieg.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-11-28",
+      "stand": "2026-11-29T06:00:00+01:00",
+      "hintergrund": "Bayern fehlten unter anderem Harry Kane, Michael Olise und Jamal Musiala. Trotz Überzahl nutzte der HSV seine Möglichkeiten nicht. Bei den Hamburgern feierte Mario Vuskovic nach vierjähriger Dopingsperre sein Comeback. Kimmich entschuldigte sich: „Das war sehr dumm und ist eigentlich gar nicht meine Art.“ Bayern verlor die Tabellenführung.",
+      "warum_wichtig": "Der Ausfall des Kapitäns und der Punktverlust verändern das Meisterschaftsrennen.",
+      "quellen": [
+        {
+          "titel": "Kimmich-Rot nach Haareziehen: Bayern nur Remis gegen den HSV",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-hamburger-sv-fc-bayern-muenchen-26-27-tore-ergebnis-kimmich-rot-100.html",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); Torlos-Ergebnis laut Artikeltext, zweite Quelle nicht abrufbar. Ob eine Sperre folgt, ist offen.",
+      "vertiefung": {
+        "text": "Bayern spielte ohne Kane, Olise und Musiala; Trainer Kompany brachte Luis Díaz und Konrad Laimer, die Offensive blieb blass (laut ZDFheute).",
+        "links": [
+          {
+            "titel": "Kimmich-Rot nach Haareziehen: Bayern nur Remis gegen den HSV",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-hamburger-sv-fc-bayern-muenchen-26-27-tore-ergebnis-kimmich-rot-100.html",
+            "datum": "2026-11-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie endete das Bundesliga-Spiel Hamburger SV gegen Bayern München am 28. November 2026, warum sah Joshua Kimmich Rot und was bedeutet das für die Tabelle?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-11-29-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Gold: 38 % unter dem Januar-Rekord",
+      "text": "Gold kostete am 25.11.2026 3.449 US-Dollar je Feinunze; der Rekord im Januar lag bei knapp 5.600 Dollar (laut ZDFheute).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Goldpreis: Was Anleger jetzt wissen sollten",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/goldpreis-gold-kaufen-goldkurs-aktuell-anleger-100.html",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-fact-02",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "KI-Augencheck bei dm: rund 3.000 Checks im Monat",
+      "text": "Laut dm werden etwa 3.000 KI-gestützte Augenchecks pro Monat gemacht, Kosten rund 15 Euro; KI-Forscher Titus Brinker fordert eine klinische Studie (Stand 27.11.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Augencheck bei dm: KI-Forscher Brinker im Interview",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/augencheck-drogeriemarkt-dm-ki-forscher-brinker-100.html",
+          "datum": "2026-11-27",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-fact-03",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "EZB-Präsident: acht Jahre Amtszeit ohne Wiederwahl",
+      "text": "Die EZB-Präsidentschaft dauert acht Jahre ohne Möglichkeit der Wiederwahl; das Hauptziel der EZB ist Preisstabilität (rund 2 % Inflation mittelfristig).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "EU-Gipfel stützt Hernández de Cos als nächsten EZB-Chef",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/ezb-chef-lagarde-nachfolge-de-cos-100.html",
+          "datum": "2026-11-27",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-11-29-extra-01",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Schalke verliert 1:8 in Paderborn",
+      "text": "Schalke ist seit neun Pflichtspielen ohne Sieg; es gab in der Bundesliga-Geschichte der Schalker nur drei höhere Niederlagen (Stand 28.11.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Schalke-Trainer nach 1:8-Debakel: „Es ist eine Schande“",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fc-schalke-04-niederlage-sc-paderborn-reaktion-miron-muslic-100.html",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-extra-02",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "SPD wählt Mitte Januar neue Führung",
+      "text": "Einziger erklärter Kandidat für den SPD-Vorsitz ist bisher Hubertus Heil (Stand 28.11.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Jusos fordern Parteichefin und Abkehr von Doppelspitze",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/jusos-bundeskongress-spd-vorsitzende-100.html",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-extra-03",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Festnahmen in Köln und Heidelberg",
+      "text": "Die Bundesanwaltschaft ließ zwei mutmaßliche Mitglieder einer Terrorvereinigung festnehmen, die mit der proiranischen Gruppe HAYI in Verbindung stehen sollen (laut ZDFheute, Stand 28.11.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Irans langer Arm: Wie bedroht ist Deutschland?",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/terrorgefahr-iran-juden-weinachtsmaerkte-100.html",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-extra-04",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Israel: Frist zur Regierungsbildung bis 6. Dezember",
+      "text": "Eisenkot hat bis zum 6. Dezember Zeit, eine Regierung zu bilden; die Frist ist um 14 Tage verlängerbar (Stand 28.11.2026).",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Netanjahu bietet Eisenkot ersten Platz bei Rotation an",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/israel-netanjahu-eisenkot-wechselnde-regierung-100.html",
+          "datum": "2026-11-28",
+          "primaer": false
+        },
+        {
+          "titel": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+          "medium": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-extra-05",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Albanien: Proteste seit Ende Mai",
+      "text": "Die Proteste in Albanien begannen Ende Mai wegen eines Luxushotel-Projekts in einem Küstenschutzgebiet (Stand 29.11.2026).",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Heftige Zusammenstöße bei Protesten in Albanien",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/albanien-gewalt-regierungskritische-proteste-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        },
+        {
+          "titel": "Albania police, protesters clash as thousands rally against the government",
+          "medium": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
+          "datum": "2026-11-28",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-rotationsregierung",
+    "wort": "Rotationsregierung",
+    "erklaerung": "Zwei Rivalen teilen sich das Amt des Regierungschefs innerhalb einer Wahlperiode, meist je zwei Jahre. Das Modell kommt zum Einsatz, wenn kein Block eine Mehrheit hat.",
+    "meldung_id": "2026-11-29-welt-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Netanjahu bietet Eisenkot ersten Platz bei Rotation an",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/ausland/israel-netanjahu-eisenkot-wechselnde-regierung-100.html",
+        "datum": "2026-11-28",
+        "primaer": false
+      }
+    ]
+  }
+}

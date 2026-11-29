@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-11-28T04:45:05.299Z",
+  "aktualisiert": "2026-11-29T04:45:35.376Z",
   "tage": [
+    {
+      "datum": "2026-11-29",
+      "datei": "2026-11-29.json",
+      "meldungen": 7,
+      "schlagzeile": "BSW beschließt punktuelle Zusammenarbeit mit der AfD – über 30 Austritte",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-11-28",
       "datei": "2026-11-28.json",
