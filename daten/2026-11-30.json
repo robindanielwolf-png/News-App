@@ -1,0 +1,482 @@
+{
+  "version": 2,
+  "datum": "2026-11-30",
+  "erstellt_um": "2026-11-30T06:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-11-30-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Spanien-Wahl: PP und Vox erreichen zusammen die absolute Mehrheit",
+      "kurz": "Bei der vorgezogenen Wahl am 29. November kam die konservative PP auf 132 und die rechtsextreme Vox auf 52 Sitze; die Sozialisten von Regierungschef Sánchez erhielten 116. Die Beteiligung lag mit 79,57 % auf Rekordniveau.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-11-29",
+      "stand": "2026-11-30T06:00:00+01:00",
+      "hintergrund": "Sánchez hatte die Neuwahl ausgerufen, nachdem zwei Mieterschutz-Dekrete im Parlament keine Mehrheit fanden. Wohnungsproteste, Korruptionsaffären, zwei Zugunglücke und eine Massenankunft von Migranten in Ceuta hatten seine Minderheitsregierung geschwächt. Sánchez räumte die Niederlage ein; Feijóo sagte, Spanien habe „deutlich“ gesprochen. Die spanischen Konservativen schließen anders als die deutsche Union eine Zusammenarbeit mit der extremen Rechten nicht aus. Trump gratulierte, auch Le Pen reagierte begeistert; von der Leyen, Costa und Macron kündigten Zusammenarbeit mit Feijóo an.",
+      "warum_wichtig": "Eine Regierung aus PP und Vox wäre die erste seit dem Ende der Franco-Diktatur, an der die extreme Rechte auf nationaler Ebene beteiligt ist.",
+      "quellen": [
+        {
+          "titel": "Spanien: Rechtsbündnis erreicht absolute Mehrheit",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-richtungs-wahl-rekord-beteiligung-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        },
+        {
+          "titel": "Reaktionen auf den Wahlsieg des Rechtsbündnisses in Spanien",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/spanien-reaktionen-wahl-sieg-rechtsbuendnis-pp-vox-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Der Artikel nennt für PP und Vox zusammen 186 Sitze; die genannten Einzelzahlen (132 + 52) ergeben 184. Beides liegt über der Schwelle von 176 Sitzen, die endgültige Verteilung steht noch aus.",
+      "vertiefung": {
+        "text": "Die Regierungsbildung steht noch aus; offen ist, ob Vox Ministerien erhält oder die PP-Regierung nur stützt.",
+        "links": [
+          {
+            "titel": "Spanien: Rechtsbündnis erreicht absolute Mehrheit",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-richtungs-wahl-rekord-beteiligung-100.html",
+            "datum": "2026-11-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie ist die vorgezogene Parlamentswahl in Spanien am 29. November 2026 ausgegangen, welche Folgen hat die absolute Mehrheit von PP und Vox und wie reagieren EU-Partner?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-30-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Rente: Schweitzer hält an Vorschlag fest – Junge Union kritisiert",
+      "kurz": "Arbeitsminister Alexander Schweitzer (SPD) verteidigt seinen nicht abgestimmten Rentenvorschlag: Die abschlagsfreie Rente nach 45 Beitragsjahren bleibt, Zeiten mit Arbeitslosen- oder Krankengeld sollen aber nicht mehr zählen. Laut ihm profitieren dadurch 27 % weniger Beitragszahler.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-11-29",
+      "stand": "2026-11-30T06:00:00+01:00",
+      "hintergrund": "Schweitzer nannte seinen Vorschlag am 29. November im ZDF eine „gute Grundlage für eine Einigung“ und sagte, er habe den Vorschlag der Rentenkommission weiterentwickelt. Die Kommission hatte die Streichung der „Rente mit 63“ vorgeschlagen. Junge-Union-Chef Johannes Winkel wirft ihm vor, nur SPD-Vorschläge umzusetzen, und vermisst ein klares Bekenntnis zur Kapitalrente. In der Unionsfraktion gibt es Unmut über den Umgang mit der „Rente mit 63“.",
+      "warum_wichtig": "Die Rentenreform ist eines der größten offenen Projekte der Koalition.",
+      "quellen": [
+        {
+          "titel": "Schweitzer verteidigt Rentenvorschlag gegen Kritik der Union",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-koalition-winkel-regierung-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Die Zahl 27 % ist eine Angabe des Ministers. Einen Kabinettstermin nennt der Artikel nicht.",
+      "vertiefung": {
+        "text": "Der Vorschlag war am Freitag zuvor vorgestellt worden, ohne vorherige Abstimmung mit der Union.",
+        "links": [
+          {
+            "titel": "Schweitzer verteidigt Rentenvorschlag gegen Kritik der Union",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-koalition-winkel-regierung-100.html",
+            "datum": "2026-11-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was schlägt Arbeitsminister Schweitzer im November 2026 zur „Rente mit 63“ vor, wie reagiert die Union darauf und worum geht es bei der Kapitalrente?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-30-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "VW-Tarifstreit: Lies nennt Kündigung aller Tarifverträge „keine Art des Umgangs“",
+      "kurz": "Niedersachsens Ministerpräsident Olaf Lies kritisiert die VW-Führung, die zehn Tarifverträge gekündigt hat. VW fordert unter anderem Nullrunden 2027 und 2028; die Friedenspflicht endet am 31. Dezember.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-11-29",
+      "stand": "2026-11-30T06:00:00+01:00",
+      "hintergrund": "Der Forderungskatalog umfasst fast 20 Punkte, darunter Kürzungen bei Prämien und Zulagen sowie eine ohne Lohnausgleich anpassbare Arbeitszeit (derzeit 35 Stunden). Auch eine 2024 vereinbarte Erhöhung um 5,5 % für Anfang 2031 soll entfallen. VW stoppte zudem das Projekt „Gamechanger“ in Wolfsburg; Betriebsratschefin Daniela Cavallo sprach von einem „eklatanten Bruch“ der Vereinbarung von 2024. IG Metall-Verhandlungsführer Thorsten Gröger nannte den Katalog ein „Dokument der Respektlosigkeit“. Die zweite Runde ist für Mitte Dezember in Zwickau geplant.",
+      "warum_wichtig": "Der Konflikt entscheidet über Löhne und Arbeitszeit bei Deutschlands größtem Autobauer; nach dem 31. Dezember sind Warnstreiks möglich.",
+      "quellen": [
+        {
+          "titel": "Niedersachsens Ministerpräsident kritisiert VW im Tarifstreit",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/niedersachsen-tarifstreit-volkswagen-lies-kritik-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Die Tarifforderungen sind Positionen der Beteiligten, keine Beschlüsse.",
+      "vertiefung": {
+        "text": "Schon 2024 hatten VW und IG Metall den Abbau von 35.000 Stellen in Deutschland bis 2030 vereinbart.",
+        "links": [
+          {
+            "titel": "Niedersachsens Ministerpräsident kritisiert VW im Tarifstreit",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/niedersachsen-tarifstreit-volkswagen-lies-kritik-100.html",
+            "datum": "2026-11-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Worum geht es im VW-Tarifstreit im November 2026, welche Forderungen stellt der Konzern und was passiert nach Ende der Friedenspflicht am 31. Dezember?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-30-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Bericht: Iran nutzte Starlink gegen US-Truppen – SpaceX nennt das falsch",
+      "kurz": "Die „Washington Post“ berichtet unter Berufung auf Insider, Iran habe Starlink für Gegenschläge gegen US-Streitkräfte genutzt. SpaceX weist das als falsch zurück und hat laut eigener Aussage keine Belege dafür.",
+      "status": "umstritten",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-11-29",
+      "stand": "2026-11-30T06:00:00+01:00",
+      "hintergrund": "Laut der Zeitung stieß Elon Musk auf zwei Fälle unbefugter Nutzung, die sein Team iranischen Operationen zuordnete. Ein vertraulicher Bericht an Verteidigungsminister Pete Hegseth soll die Nutzung beschreiben; das Pentagon sagte Reuters, ihm sei ein solcher Bericht nicht bekannt. Starlink hat in Iran keine Lizenz, Musk hatte den Dienst dort dennoch als aktiv bezeichnet. Das „Wall Street Journal“ berichtete, die US-Regierung habe tausende Terminals ins Land geschmuggelt.",
+      "warum_wichtig": "Der Fall zeigt, wie stark Satelliteninternet im Krieg sicherheitspolitisch aufgeladen ist.",
+      "quellen": [
+        {
+          "titel": "Iran soll Starlink für Gegenschläge genutzt haben – SpaceX dementiert",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/iran-starlink-elon-mu%73k-washington-post-usa-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute, berichtet über die Washington Post). Die Gegenposition von SpaceX stammt aus dessen Stellungnahme auf X, wie von ZDFheute wiedergegeben; die Pentagon-Aussage nach Reuters ebenfalls aus zweiter Hand.",
+      "vertiefung": {
+        "text": "SpaceX sagt, es habe die Zeitung Wochen vorher auf den Fehler hingewiesen und eine Rücknahme verlangt.",
+        "links": [
+          {
+            "titel": "Iran soll Starlink für Gegenschläge genutzt haben – SpaceX dementiert",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/iran-starlink-elon-mu%73k-washington-post-usa-100.html",
+            "datum": "2026-11-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was wirft die Washington Post SpaceX im Zusammenhang mit Starlink und Iran vor und wie widerspricht SpaceX?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": [
+        {
+          "akteur": "Washington Post (laut Insidern)",
+          "position": "Iran habe Starlink für Gegenschläge gegen US-Streitkräfte genutzt; zwei Fälle unbefugter Nutzung seien Iran zugeordnet worden.",
+          "quelle": {
+            "titel": "Iran soll Starlink für Gegenschläge genutzt haben – SpaceX dementiert",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/iran-starlink-elon-mu%73k-washington-post-usa-100.html",
+            "datum": "2026-11-29",
+            "primaer": false
+          }
+        },
+        {
+          "akteur": "SpaceX",
+          "position": "Der Bericht sei falsch; es gebe keine internen oder Pentagon-Belege für eine Nutzung durch iranische Streitkräfte.",
+          "quelle": {
+            "titel": "Iran soll Starlink für Gegenschläge genutzt haben – SpaceX dementiert",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/iran-starlink-elon-mu%73k-washington-post-usa-100.html",
+            "datum": "2026-11-29",
+            "primaer": false
+          }
+        }
+      ],
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-30-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Israel stimmt Pilot-Einsatz einer internationalen Stabilisierungstruppe in Gaza zu",
+      "kurz": "Das israelische Kabinett hat unter US-Druck einen ersten Einsatz einer internationalen Stabilisierungstruppe in Gaza genehmigt, laut Außenministerium mit dem Ziel der Entwaffnung der Hamas. Teilnehmende Staaten, Truppenstärke und Starttermin sind offen.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-11-30",
+      "stand": "2026-11-30T06:00:00+01:00",
+      "hintergrund": "Der Beschluss folgt auf monatelangen Druck der USA, bei der im Oktober 2025 vereinbarten Waffenruhe voranzukommen. Jared Kushner warnte, Israel könne international zum Paria werden. Trump sagt, US-Soldaten würden nicht in Gaza dienen. Der Friedensplan sieht ein Ende der Kämpfe, dann eine palästinensische Übergangsverwaltung mit Unterstützung der Truppe vor. Israel will mit dem Wiederaufbau erst nach der vollständigen Entwaffnung beginnen. Netanjahu hatte den Plan zuvor abgelehnt.",
+      "warum_wichtig": "Die Truppe ist ein Kernbaustein des Friedensplans für Gaza.",
+      "quellen": [
+        {
+          "titel": "Israel stimmt internationaler Stabilisierungstruppe für Gaza zu",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/israel-gazastreifen-internationale-stabilisierungstruppe-trump-friedensrat-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); Details sind noch nicht veröffentlicht.",
+      "vertiefung": {
+        "text": "Friedensrats-Chef Nikolaj Mladenov begrüßte den Beschluss; Trump soll am Montag Vertreter des Friedensrats mit Kushner und Tony Blair treffen.",
+        "links": [
+          {
+            "titel": "Israel stimmt internationaler Stabilisierungstruppe für Gaza zu",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/israel-gazastreifen-internationale-stabilisierungstruppe-trump-friedensrat-100.html",
+            "datum": "2026-11-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was hat das israelische Kabinett Ende November 2026 zur internationalen Stabilisierungstruppe in Gaza beschlossen und welche Fragen sind offen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-30-welt-02",
+      "bereich": "welt",
+      "schlagzeile": "Israel: Netanjahu und Eisenkot verhandeln zwei Stunden ohne Ergebnis",
+      "kurz": "Das Treffen des mit der Regierungsbildung beauftragten Gadi Eisenkot mit Benjamin Netanjahu am 29. November endete ohne Einigung. Eisenkots Frist läuft bis Sonntag, 6. Dezember.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-11-29",
+      "stand": "2026-11-30T06:00:00+01:00",
+      "hintergrund": "Netanjahu bot Eisenkot an, in einer Einheitsregierung zuerst Ministerpräsident zu werden, im Wechsel mit ihm. Eisenkot schloss einen Eintritt unter Netanjahus Führung aus und lud den Likud ein, sich später anzuschließen. Bei der Wahl Ende Oktober erhielt Eisenkots Block 48 Sitze, Netanjahus Bündnis 53 und die arabischen Parteien 19; für eine Mehrheit braucht es 61. Ein weiteres Treffen der Verhandlungsteams soll abgesagt worden sein.",
+      "warum_wichtig": "Scheitert die Regierungsbildung, droht Israel eine weitere Phase ohne handlungsfähige Regierung.",
+      "quellen": [
+        {
+          "titel": "Netanjahu und Eisenkot: Gespräch ohne Einigung",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/israel-regierung-netanjahu-eisenkot-koalition-suche-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute, Stand 29.11., 18:09 Uhr); die Absage des Treffens beruht auf israelischen Medienberichten.",
+      "vertiefung": {
+        "text": "Herzog setzte Eisenkot eine Frist, die um 14 Tage verlängert werden kann; Eisenkot will keine Verlängerung beantragen.",
+        "links": [
+          {
+            "titel": "Netanjahu und Eisenkot: Gespräch ohne Einigung",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/israel-regierung-netanjahu-eisenkot-koalition-suche-100.html",
+            "datum": "2026-11-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie steht es nach dem gescheiterten Treffen von Netanjahu und Eisenkot Ende November 2026 um die Regierungsbildung in Israel?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-11-30-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Bundesliga: Leverkusen siegt 2:1 in Dortmund – BVB-Vorsprung schrumpft auf einen Punkt",
+      "kurz": "Bayer Leverkusen drehte das Topspiel in Dortmund nach 0:1-Rückstand (Nmecha, 8.) durch Schick (69., sein 100. Bundesliga-Tor) und Fernández (80.). Dortmund führt die Tabelle nur noch mit einem Punkt vor Bayern und Freiburg an.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-11-29",
+      "stand": "2026-11-30T06:00:00+01:00",
+      "hintergrund": "Ein Kopfballtor von Schlotterbeck kurz vor der Pause zählte nicht, weil Guirassy im Abseits stand. Bayern hatte zuvor beim Hamburger SV 0:0 gespielt, Freiburg trennte sich 2:2 von Leipzig. Am 11. Spieltag gewann außerdem Augsburg 4:0 in Hoffenheim.",
+      "warum_wichtig": "Die Spitze der Bundesliga ist so eng wie lange nicht.",
+      "quellen": [
+        {
+          "titel": "Leverkusen dreht das Spiel in Dortmund",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-borussia-dortmund-bayer-leverkusen-spielbericht-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        },
+        {
+          "titel": "Bundesliga: Ergebnisse des 11. Spieltags",
+          "medium": "Sportschau",
+          "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/spiele-und-ergebnisse",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": null,
+      "vertiefung": {
+        "text": "Dortmund bleibt Erster, Bayern (2.) und Freiburg (3.) liegen einen Punkt zurück.",
+        "links": [
+          {
+            "titel": "Leverkusen dreht das Spiel in Dortmund",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-borussia-dortmund-bayer-leverkusen-spielbericht-100.html",
+            "datum": "2026-11-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie ist das Bundesliga-Spiel Dortmund gegen Leverkusen am 29. November 2026 ausgegangen und wie sieht die Tabellenspitze danach aus?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-11-30-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "VW fordert Nullrunden für 2027 und 2028",
+      "text": "Volkswagen hat zehn Tarifverträge gekündigt und fordert unter anderem Nullrunden in den Jahren 2027 und 2028 (Stand 29.11.2026). Die Friedenspflicht endet am 31. Dezember 2026.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Niedersachsens Ministerpräsident kritisiert VW im Tarifstreit",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/niedersachsen-tarifstreit-volkswagen-lies-kritik-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-fact-02",
+      "art": "aktuell",
+      "thema": "KI und Tech",
+      "titel": "Starlink hat in Iran keine Lizenz",
+      "text": "Starlink hat in Iran keine Betriebslizenz, Musk hat den Dienst dort aber als aktiv bezeichnet (ZDFheute, Stand 29.11.2026). Die Vorwürfe gegen SpaceX bestreitet das Unternehmen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Iran soll Starlink für Gegenschläge genutzt haben – SpaceX dementiert",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/iran-starlink-elon-mu%73k-washington-post-usa-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-fact-03",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "Inflation: Warenkorb mit rund 700 Gütern",
+      "text": "Die Inflation im Euroraum misst Eurostat monatlich mit dem HVPI, einem Warenkorb aus rund 700 Gütern und Dienstleistungen. Benzin hat darin ein Gewicht von 4,6 %, Kaffee, Tee und Kakao zusammen 0,4 %.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "What is inflation?",
+          "medium": "Europäische Zentralbank",
+          "url": "https://www.ecb.europa.eu/ecb/educational/explainers/tell-me-more/html/what_is_inflation.en.html",
+          "datum": "2026-11-30",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-11-30-fact-04",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Spanien: Rekordbeteiligung bei der Wahl",
+      "text": "Die Wahlbeteiligung in Spanien lag am 29.11.2026 bei 79,57 % – ein historischer Höchstwert.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Spanien: Rechtsbündnis erreicht absolute Mehrheit",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-richtungs-wahl-rekord-beteiligung-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-fact-05",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Spanien: Erste Regierung mit Rechtsaußen seit Franco möglich",
+      "text": "Bildeten PP und Vox eine Regierung, wäre es seit dem Ende der Franco-Diktatur erstmals, dass die extreme Rechte an Spaniens nationaler Regierung beteiligt ist.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Spanien: Rechtsbündnis erreicht absolute Mehrheit",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/spanien-parlamentswahl-richtungs-wahl-rekord-beteiligung-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-fact-06",
+      "art": "aktuell",
+      "thema": "Rente",
+      "titel": "Schweitzer: 27 % weniger Begünstigte bei der Rente nach 45 Jahren",
+      "text": "Laut Arbeitsminister Schweitzer würden durch seinen Vorschlag 27 % weniger Beitragszahler von der abschlagsfreien Frührente profitieren (Angabe des Ministers, 29.11.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Schweitzer verteidigt Rentenvorschlag gegen Kritik der Union",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-koalition-winkel-regierung-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-fact-07",
+      "art": "aktuell",
+      "thema": "Israel",
+      "titel": "Israel: 53 zu 48 zu 19 Sitze bei der Wahl",
+      "text": "Bei der Wahl Ende Oktober 2026 erhielt Netanjahus Bündnis 53, Eisenkots Block 48 und die israelisch-arabischen Parteien 19 Sitze; für eine Mehrheit sind 61 nötig.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Netanjahu und Eisenkot: Gespräch ohne Einigung",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/israel-regierung-netanjahu-eisenkot-koalition-suche-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-fact-08",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Schick erzielt sein 100. Bundesliga-Tor",
+      "text": "Leverkusens Patrik Schick traf beim 2:1 in Dortmund in der 69. Minute zu seinem 100. Bundesliga-Tor.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Leverkusen dreht das Spiel in Dortmund",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-borussia-dortmund-bayer-leverkusen-spielbericht-100.html",
+          "datum": "2026-11-29",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-stabilisierungstruppe-gaza",
+    "wort": "Stabilisierungstruppe (Gaza)",
+    "erklaerung": "Eine internationale Truppe, die im Gazastreifen für Sicherheit sorgen und die Entwaffnung der Hamas unterstützen soll. Sie soll eine palästinensische Übergangsverwaltung stützen; US-Soldaten sollen nach Trump nicht dabei sein.",
+    "meldung_id": "2026-11-30-welt-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Israel stimmt internationaler Stabilisierungstruppe für Gaza zu",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/ausland/israel-gazastreifen-internationale-stabilisierungstruppe-trump-friedensrat-100.html",
+        "datum": "2026-11-30",
+        "primaer": false
+      }
+    ]
+  }
+}
