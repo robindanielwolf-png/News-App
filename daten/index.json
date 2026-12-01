@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-11-30T04:46:09.506Z",
+  "aktualisiert": "2026-12-01T04:44:59.553Z",
   "tage": [
+    {
+      "datum": "2026-12-01",
+      "datei": "2026-12-01.json",
+      "meldungen": 6,
+      "schlagzeile": "Koalition einigt sich auf EEG-Reform und Netzpaket",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-11-30",
       "datei": "2026-11-30.json",

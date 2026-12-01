@@ -1,0 +1,433 @@
+{
+  "version": 2,
+  "datum": "2026-12-01",
+  "erstellt_um": "2026-12-01T06:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "laeuft_noch": true,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-01T06:00:00+01:00",
+      "id": "2026-12-01-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Koalition einigt sich auf EEG-Reform und Netzpaket",
+      "kurz": "Union und SPD haben sich laut ZDFheute auf ein Energiepaket aus EEG-Reform und Netzpaket geeinigt. Die feste Einspeisevergütung für neue Solaranlagen bis 20 kW bleibt fünf weitere Jahre erhalten.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-11-30",
+      "hintergrund": "Wirtschaftsministerin Reiche (CDU) wollte die Einspeisevergütung für kleine Solaranlagen abschaffen. Laut SPD-Energiepolitikerin Nina Scheer war die Beibehaltung Mitte November vereinbart worden. Das Netzpaket begrenzt die Einspeiseleistung neuer Wind- und Solaranlagen, in stark belasteten Netzregionen sieben Jahre lang. Kommunen erhalten bei Freileitungen Ausgleichszahlungen von bis zu 40.000 Euro je Kilometer.",
+      "warum_wichtig": "Der bisherige Förderrahmen läuft Ende 2026 aus; ohne rechtzeitige Genehmigung der EU-Kommission droht ab Januar 2027 eine Förderlücke.",
+      "quellen": [
+        {
+          "titel": "Koalition bei Ökostrom-Förderung und Netzpaket einig",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/koalition-eeg-novelle-netzpaket-einigung-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute, nennt Reuters/AFP als Grundlage). Ein Bundestagstermin für den Beschluss wird nicht genannt; die beihilferechtliche Genehmigung der EU-Kommission steht aus.",
+      "vertiefung": {
+        "text": "Streit gab es zuletzt um die Kürzung der Entschädigung für Windanlagenbetreiber bei Abregelung. Die SPD wollte darauf verzichten.",
+        "links": [
+          {
+            "titel": "Koalition bei Ökostrom-Förderung und Netzpaket einig",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/koalition-eeg-novelle-netzpaket-einigung-100.html",
+            "datum": "2026-11-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Worauf haben sich Union und SPD Ende November 2026 bei EEG-Reform und Netzpaket geeinigt, und was bedeutet das für Solaranlagen auf Einfamilienhäusern?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-01T06:00:00+01:00",
+      "id": "2026-12-01-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Rentenstreit: Koalition ringt im Kanzleramt um Einigung",
+      "kurz": "Der Entwurf von Arbeitsminister Schweitzer (SPD) behält die abschlagsfreie Rente nach 45 Beitragsjahren, doch rund 27 % weniger Beschäftigte sollen sie erhalten. Die Union kritisiert Inhalt und Verfahren.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-11-30",
+      "hintergrund": "Koalitionsverhandler trafen sich am 30. November im Kanzleramt. Der Entwurf stützt sich auf die 33 Empfehlungen der Rentenkommission, weicht aber teils ab. Der Nachhaltigkeitsfaktor fehlt; Schweitzer will ihn erst 2032 reaktivieren. Die Union bemängelt außerdem, die Kapitalrente sei nicht ausreichend vorbereitet. Die SPD lehnt den Gegenvorschlag der Union ab.",
+      "warum_wichtig": "Die Rentenreform ist eines der größten offenen Projekte der Koalition; Kanzler Merz will noch dieses Jahr eine Entscheidung.",
+      "quellen": [
+        {
+          "titel": "Wer will was im Rentenstreit?",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-vorschlag-spd-cdu-schweitzer-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Die 27 % sind eine Angabe aus dem Entwurf bzw. von Schweitzer.",
+      "vertiefung": {
+        "text": "Eine DIW-Schätzung beziffert die Einsparung bei vollständiger Abschaffung der Rente nach 45 Jahren auf rund 10 Milliarden Euro pro Rentenjahrgang.",
+        "links": [
+          {
+            "titel": "Wer will was im Rentenstreit?",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-vorschlag-spd-cdu-schweitzer-100.html",
+            "datum": "2026-11-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was sieht der Rentenentwurf von Arbeitsminister Schweitzer von Ende November 2026 vor und welche Streitpunkte gibt es zwischen SPD und Union?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-01T06:00:00+01:00",
+      "id": "2026-12-01-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Inflation sinkt im November auf 2,6 %",
+      "kurz": "Die Inflationsrate lag im November laut erster Schätzung des Statistischen Bundesamts bei 2,6 % (Oktober: 2,8 %). Energie verteuerte sich um 9,6 %, Nahrungsmittel um 0,8 %.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-11-30",
+      "hintergrund": "Im September hatte die Rate noch bei 3,3 % gelegen. Die Energiepreise wuchsen zuletzt langsamer (Oktober 12,7 %), auch wegen des Tankrabatts. Kartoffeln sind nach einer schlechten Ernte teurer. KfW-Ökonomin Schoenwald erwartet keinen schnellen Rückgang; höhere Tabaksteuer und Zuzahlungen kommen ab Januar.",
+      "warum_wichtig": "Die Teuerung bestimmt Kaufkraft, Tarifrunden und die Zinspolitik.",
+      "quellen": [
+        {
+          "titel": "Inflation lässt nach, Lebensmittel verteuern sich stärker",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/inflation-november-abgeschwaecht-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute, nennt Destatis); Destatis-Pressemitteilung nicht abrufbar. Die Werte sind eine vorläufige Schnellschätzung.",
+      "vertiefung": {
+        "text": "Die erste Schätzung wird in der Regel Mitte Dezember durch Destatis bestätigt oder korrigiert.",
+        "links": [
+          {
+            "titel": "Inflation lässt nach, Lebensmittel verteuern sich stärker",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/inflation-november-abgeschwaecht-100.html",
+            "datum": "2026-11-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie hat sich die Inflation in Deutschland im November 2026 entwickelt und was treibt Energie- und Lebensmittelpreise?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null,
+      "stand": "2026-12-01T06:00:00+01:00",
+      "id": "2026-12-01-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Bericht: Anthropic hält nächstes KI-Modell zurück",
+      "kurz": "Laut Bloomberg und CNN vom 30. November will Anthropic sein nächstes fortgeschrittenes Modell vorerst nicht allgemein freigeben; das frühe Training soll von November auf Januar verschoben sein. Nach den Berichten steckt kein konkreter Sicherheitsvorfall dahinter.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-11-30",
+      "hintergrund": "Anthropic hatte am 9. November Claude Fable 5.2 und Mythos 5.2 vorgestellt. CEO Dario Amodei hatte bereits im September ein langsameres Tempo der KI-Entwicklung gefordert. Nach den Berichten spricht er sich auch für staatlich vorgeschriebene Tests aus. Die Berichte nennen zudem eine OpenAI-Seite, die Grenzen für die KI-Entwicklung fordert.",
+      "warum_wichtig": "Eine freiwillige Verzögerung durch einen führenden KI-Anbieter wäre ein ungewöhnlicher Schritt im Wettlauf um neue Modelle.",
+      "quellen": [
+        {
+          "titel": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems",
+          "medium": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
+          "datum": "2026-11-30",
+          "primaer": false
+        },
+        {
+          "titel": "Anthropic is pausing the release of advanced AI models to improve safety",
+          "medium": "CNN",
+          "url": "https://cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+          "datum": "2026-11-30",
+          "primaer": false
+        },
+        {
+          "titel": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+          "medium": "Anthropic",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "datum": "2026-11-09",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Bloomberg und CNN waren nicht abrufbar (HTTP 403/451); die Angaben stammen nur aus Suchausschnitten und zählen nicht als zwei Quellen. Auf der Anthropic-Newsroom-Seite war keine Meldung dazu lesbar. Interessenkonflikt: Diese Ausgabe wird von Claude erstellt.",
+      "vertiefung": {
+        "text": "Unabhängig davon steht Anthropic nach dem Börsengang im November unter Beobachtung von Investoren und Regulierern.",
+        "links": [
+          {
+            "titel": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+            "medium": "Anthropic",
+            "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+            "datum": "2026-11-09",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Was ist über die von Bloomberg und CNN am 30. November 2026 gemeldete Verzögerung des nächsten Anthropic-Modells bekannt und wie ordnen unabhängige Quellen sie ein?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-01T06:00:00+01:00",
+      "id": "2026-12-01-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Estland schließt alle Grenzübergänge zu Russland",
+      "kurz": "Estland schließt seine letzten drei offenen Grenzübergänge zu Russland (Narva, Luhamaa, Koidula), zunächst für mindestens sechs Monate. Tallinn macht Russlands Militärgeheimdienst GRU für einen vereitelten Brandanschlag auf einen Drohnenhersteller verantwortlich.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-11-30",
+      "hintergrund": "Außenminister Tsahkna hatte die Schließung am 15. November angekündigt. Acht Verdächtige wurden festgenommen. Der Kreml weist die Vorwürfe zurück und spricht von „Russophobie“. 2026 überquerten laut estnischer Polizei rund 760.000 Menschen die Grenze. Besonders betroffen ist die überwiegend russischsprachige Grenzstadt Narva.",
+      "warum_wichtig": "Damit sind zwischen EU und Russland kaum noch Landgrenzübergänge offen; die Spannungen an der NATO-Ostflanke nehmen zu.",
+      "quellen": [
+        {
+          "titel": "Estlands Grenzschließung: Droht eine Eskalation mit Moskau?",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/estland-russland-grenze-schliessung-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        },
+        {
+          "titel": "Estonia's plan to shut Russian border disrupts families on both sides",
+          "medium": "Reuters",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/17/estonia-s-plan-to-shut-russian-border-disrupts-families-on-both-sides",
+          "datum": "2026-11-17",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Zeitangaben unterscheiden sich leicht: Reuters nannte „ab Dezember“, ZDFheute den Abend des 30. November. Die Dauer „mindestens sechs Monate“ nennt nur ZDFheute. Die Verantwortung des GRU ist die Darstellung Estlands; Russland bestreitet sie.",
+      "vertiefung": {
+        "text": "Experte Hans-Jakob Schindler sieht in der Schließung ein politisches Signal, das Sabotage nicht verhindert, aber erschwert.",
+        "links": [
+          {
+            "titel": "Estlands Grenzschließung: Droht eine Eskalation mit Moskau?",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/estland-russland-grenze-schliessung-100.html",
+            "datum": "2026-11-30",
+            "primaer": false
+          },
+          {
+            "titel": "Estonia's plan to shut Russian border disrupts families on both sides",
+            "medium": "Reuters",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/17/estonia-s-plan-to-shut-russian-border-disrupts-families-on-both-sides",
+            "datum": "2026-11-17",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Warum hat Estland Ende November 2026 alle Grenzübergänge zu Russland geschlossen und was bedeutet das für Narva und die NATO-Ostflanke?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-01T06:00:00+01:00",
+      "id": "2026-12-01-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Leverkusen schlägt Dortmund 2:1 und beendet BVB-Serie",
+      "kurz": "Bayer Leverkusen gewann beim Tabellenführer Borussia Dortmund 2:1 und fügte dem BVB die erste Saisonniederlage zu. Schick (69.) und Fernández (80.) drehten das Spiel nach Nmechas 1:0 (8.).",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-11-30",
+      "hintergrund": "Leverkusen rückte auf Platz fünf vor, zwei Punkte hinter Dortmund. ZDFheute kritisiert die Dortmunder Defensive unter Trainer Niko Kovac. Schiedsrichter war Daniel Schlager.",
+      "warum_wichtig": "Der Spitzenkampf der Bundesliga ist wieder enger geworden.",
+      "quellen": [
+        {
+          "titel": "Leverkusen versetzt Dortmund einen Dämpfer",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/borussia-dortmund-bayer-leverkusen-saison-2026-27-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); ein zweiter Beleg war nicht auffindbar (Suche lieferte nur ältere Partien).",
+      "vertiefung": {
+        "text": "Dortmund bleibt trotz der Niederlage Tabellenführer.",
+        "links": [
+          {
+            "titel": "Leverkusen versetzt Dortmund einen Dämpfer",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/video/borussia-dortmund-bayer-leverkusen-saison-2026-27-100.html",
+            "datum": "2026-11-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie ist das Bundesliga-Spiel Borussia Dortmund gegen Bayer Leverkusen am 30. November 2026 ausgegangen und was bedeutet es für die Tabelle?"
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-01-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Kartoffelernte: minus 24,8 % auf 10,4 Millionen Tonnen",
+      "text": "Die Kartoffelernte fiel laut ZDFheute um 24,8 % auf 10,4 Millionen Tonnen; Kartoffeln sind dadurch teurer (Stand 30.11.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Inflation lässt nach, Lebensmittel verteuern sich stärker",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/inflation-november-abgeschwaecht-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-fact-02",
+      "art": "aktuell",
+      "thema": "Tech",
+      "titel": "Isar Aerospace: Fabrik für bis zu 40 Raketen pro Jahr",
+      "text": "Isar Aerospace eröffnete am 30.11.2026 in Parsdorf bei München eine rund 40.000 m² große Fabrik für bis zu 40 Trägerraketen pro Jahr.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Isar Aerospace: Raketenproduktion im großen Stil",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/raketen-produktion-isar-aerospace-fabrik-muenchen-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-fact-03",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "Gold zahlt keine Zinsen",
+      "text": "Gold wirft keine laufenden Erträge ab. Steigen die Zinsen, werden Anleihen und Geldmarktfonds im Vergleich attraktiver – das kann den Goldpreis belasten.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Goldpreis auf Tiefstand: Was Anleger jetzt wissen sollten",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/goldpreis-gold-kaufen-goldkurs-aktuell-anleger-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-01-extra-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Gold: 3.449 Dollar, 38 % unter dem Rekord",
+      "text": "Eine Feinunze Gold kostete am 25.11.2026 3.449 US-Dollar, rund 38 % weniger als der Höchststand knapp unter 5.600 Dollar im Januar 2026.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Goldpreis auf Tiefstand: Was Anleger jetzt wissen sollten",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/goldpreis-gold-kaufen-goldkurs-aktuell-anleger-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-extra-02",
+      "art": "aktuell",
+      "thema": "Recht",
+      "titel": "Bund haftet für Fehler bei Corona-Impfungen",
+      "text": "Der BGH entschied im Verfahren III ZR 101/26, dass der Bund für Schäden aus Impffehlern bei Impfungen nach der Coronavirus-Impfverordnung vom 30.08.2021 haftet (berichtet am 30.11.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Bund haftet für Impfschäden nach Fehler bei Corona-Impfung",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/corona-impffehler-impfung-schaeden-haftung-bgh-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-extra-03",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "760.000 Grenzübertritte Estland–Russland in 2026",
+      "text": "Laut estnischer Polizei überquerten 2026 rund 760.000 Menschen die Grenze zu Russland, davon 307.000 Russen und 175.000 Esten (Stand 17.11.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Estonia's plan to shut Russian border disrupts families on both sides",
+          "medium": "Reuters",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/17/estonia-s-plan-to-shut-russian-border-disrupts-families-on-both-sides",
+          "datum": "2026-11-17",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-extra-04",
+      "art": "aktuell",
+      "thema": "Energie",
+      "titel": "90,2 Terawattstunden Solarstrom bis 27. September",
+      "text": "Bis zum 27.09.2026 wurden laut Bundesverband Solarwirtschaft 90,2 TWh Solarstrom erzeugt – mehr als im gesamten Vorjahr.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Koalition bei Ökostrom-Förderung und Netzpaket einig",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/koalition-eeg-novelle-netzpaket-einigung-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-extra-05",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Narva: über 95 % sprechen Russisch",
+      "text": "In der estnischen Grenzstadt Narva sprechen laut ZDFheute über 95 % der Einwohner Russisch; sie sind von der Grenzschließung besonders betroffen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Estlands Grenzschließung: Droht eine Eskalation mit Moskau?",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/estland-russland-grenze-schliessung-100.html",
+          "datum": "2026-11-30",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-einspeiseverguetung",
+    "wort": "Einspeisevergütung",
+    "erklaerung": "Ein fester Betrag, den Besitzer einer Solaranlage für jede ins Netz eingespeiste Kilowattstunde Strom bekommen – bei neuen kleinen Anlagen 20 Jahre lang.",
+    "meldung_id": "2026-12-01-de_eu-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Koalition bei Ökostrom-Förderung und Netzpaket einig",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/koalition-eeg-novelle-netzpaket-einigung-100.html",
+        "datum": "2026-11-30",
+        "primaer": false
+      }
+    ]
+  }
+}
