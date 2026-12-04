@@ -1,0 +1,569 @@
+{
+  "version": 2,
+  "datum": "2026-12-04",
+  "erstellt_um": "2026-12-04T06:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "laeuft_noch": true,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-04T06:00:00+01:00",
+      "id": "2026-12-04-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Sachsen-Anhalt: Wahl zum Ministerpräsidenten am Dienstag",
+      "kurz": "Im Landtag stehen Ulrich Siegmund (AfD), Eva von Angern (Linke) und voraussichtlich Petra Grimm-Benne (SPD) zur Wahl. Die AfD hat 39 von 83 Sitzen, drei weniger als die absolute Mehrheit.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-03",
+      "hintergrund": "Die AfD wurde bei der Landtagswahl im September stärkste Kraft. In den ersten beiden Wahlgängen ist die absolute Mehrheit nötig, ab dem dritten genügt die einfache. Die SPD will Grimm-Benne (64, bisher Sozialministerin) am Freitag vorstellen; laut ZDFheute wird sie offenbar von den Grünen unterstützt. Das BSW hat angekündigt, sich zu enthalten. ZDF-Studioleiter Andreas Postel hält Siegmunds Wahl dadurch für wahrscheinlicher.",
+      "warum_wichtig": "Es wäre der erste AfD-Ministerpräsident eines Bundeslandes.",
+      "quellen": [
+        {
+          "titel": "Petra Grimm-Benne tritt gegen Ulrich Siegmund an",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-ministerpraesidenten-wahl-gegenkandidatin-grimm-benne-100.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Der Wahltag wird nur als „Dienstag“ genannt (vermutlich 8. Dezember); Kandidatur Grimm-Bennes ist ein Vorschlag, noch nicht offiziell.",
+      "vertiefung": {
+        "text": "Wahlgang und BSW-Enthaltung entscheiden, ob ein AfD-Kandidat spätestens im dritten Wahlgang mit einfacher Mehrheit gewählt werden kann.",
+        "links": [
+          {
+            "titel": "Petra Grimm-Benne tritt gegen Ulrich Siegmund an",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-ministerpraesidenten-wahl-gegenkandidatin-grimm-benne-100.html",
+            "datum": "2026-12-03",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie funktioniert die Wahl des Ministerpräsidenten in Sachsen-Anhalt im Dezember 2026, und welche Mehrheiten braucht Ulrich Siegmund (AfD) in den drei Wahlgängen?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-04T06:00:00+01:00",
+      "id": "2026-12-04-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Linnemann plant Sieben-Tage-Garantie für dringende Facharzttermine",
+      "kurz": "Gesundheitsminister Carsten Linnemann (CDU) will gesetzlich Versicherten mit dringendem Bedarf einen Facharzttermin binnen sieben Werktagen garantieren. Start soll im vierten Quartal 2027 in zwei oder drei Modellländern sein.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-03",
+      "hintergrund": "Der Hausarzt stuft die Dringlichkeit ein, danach läuft die Frist. Alternativ vermittelt die Terminservicestelle (116117). Ärzte sollen per Gesetz verpflichtet werden; finanziert werden soll das über zweckgebundene „Terminvermittlungsfonds“ der 17 Kassenärztlichen Vereinigungen. Die KBV begrüßt das Modell und fordert Vergütung für Mehraufwand, TK-Chef Jens Baas verlangt klare Kriterien für „dringend“.",
+      "warum_wichtig": "Lange Wartezeiten auf Facharzttermine gehören zu den häufigsten Klagen gesetzlich Versicherter.",
+      "quellen": [
+        {
+          "titel": "Zum Facharzt binnen sieben Tagen: Linnemann plant Garantie",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/facharzt-garantie-sieben-tage-linnemann-100.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute, nennt Interview mit dem Redaktionsnetzwerk Deutschland). Es handelt sich um einen Plan, noch kein Gesetz.",
+      "vertiefung": {
+        "text": "Der Koalitionsvertrag sieht bisher eine Termingarantie nach Hausarzt-Steuerung vor; Linnemanns Plan legt die Frist für dringende Fälle auf sieben Werktage.",
+        "links": [
+          {
+            "titel": "Zum Facharzt binnen sieben Tagen: Linnemann plant Garantie",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/facharzt-garantie-sieben-tage-linnemann-100.html",
+            "datum": "2026-12-03",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was plant Gesundheitsminister Linnemann mit der Sieben-Tage-Garantie für Facharzttermine und welche Kritik gibt es von Kassen und Ärzten?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-04T06:00:00+01:00",
+      "id": "2026-12-04-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Private Krankenversicherung: Beiträge steigen 2027 im Schnitt um 13,4 %",
+      "kurz": "Mehr als jeder zweite Privatversicherte muss 2027 deutlich mehr zahlen; der Durchschnitt liegt laut PKV-Verband bei 13,4 %. Die Leistungsausgaben stiegen von 2018 bis 2025 um 44 %.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-04",
+      "hintergrund": "Die Zahl zur Ausgabenentwicklung stammt aus einer Analyse von Assekurata. Eine Auswertung von über 3.200 Verträgen von 28 Versicherern (Dieter Homburg) zeigt Einzelfälle: Ein 54-Jähriger zahlt fast 200 Euro mehr, bei einem Rentner steigt der Beitrag um 59 %. Die Versicherer wollen früher in Behandlungen eingreifen; in einer WIP-Studie erwartet keiner der 11 Versicherer mit Angabe mehr als 2 % Einsparung bei den Leistungsausgaben.",
+      "warum_wichtig": "Betroffene können sich kaum entziehen; die Kosten treffen besonders ältere Versicherte.",
+      "quellen": [
+        {
+          "titel": "Mehr als jeder zweite Privatversicherte muss 2027 deutlich mehr zahlen",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/pkv-mehr-als-jeder-zweite-privatversicherte-muss-2027-deutlich-mehr-zahlen/100274029.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (Handelsblatt); Zahlen stammen vom PKV-Verband, Assekurata und WIP.",
+      "vertiefung": {
+        "text": "Die Beiträge hängen an den Leistungsausgaben; die Versicherer sehen nur begrenzte Möglichkeiten, diese zu bremsen.",
+        "links": [
+          {
+            "titel": "Mehr als jeder zweite Privatversicherte muss 2027 deutlich mehr zahlen",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/politik/deutschland/pkv-mehr-als-jeder-zweite-privatversicherte-muss-2027-deutlich-mehr-zahlen/100274029.html",
+            "datum": "2026-12-04",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Warum steigen die Beiträge der privaten Krankenversicherung 2027 im Schnitt um 13,4 Prozent und welche Möglichkeiten haben Privatversicherte?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-04T06:00:00+01:00",
+      "id": "2026-12-04-wirtschaft-02",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Tesla-Hauptversammlung: Fusion mit SpaceX kein Thema, „Fortschritte“",
+      "kurz": "Tesla-Verwaltungsratschefin Robyn Denholm sagte auf der Hauptversammlung in Austin, man mache bei den Gesprächen mit SpaceX Fortschritte. Eine Einigung sei nicht garantiert, die Fusion stand nicht auf der Tagesordnung.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-03",
+      "hintergrund": "Tesla hatte erklärt, die Beziehung zu SpaceX bis zu einer möglichen Fusion vertiefen zu wollen. SpaceX gehört wie Tesla zu Elon Musks Unternehmen. Laut Handelsblatt sprach in der Fragerunde kein Aktionär das Thema an. Denholm hatte nach eigener Aussage mit Buhrufen gerechnet, bekam aber zögerlichen Applaus.",
+      "warum_wichtig": "Eine Fusion würde zwei der wertvollsten Musk-Firmen verbinden.",
+      "quellen": [
+        {
+          "titel": "Tesla-Verwaltungsrat sieht Fortschritte bei Fusionsgesprächen mit SpaceX",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/tesla-tesla-verwaltungsrat-sieht-fortschritte-bei-fusionsgespraechen-mit-spacex/100274135.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (Handelsblatt). Es gibt keine Einigung; Aussagen sind Angaben der Tesla-Führung.",
+      "vertiefung": {
+        "text": "Beide Unternehmen werden von Musk geführt; ein Zusammengehen wäre ein Interessenkonflikt-sensibles Thema für Aktionäre.",
+        "links": [
+          {
+            "titel": "Tesla-Verwaltungsrat sieht Fortschritte bei Fusionsgesprächen mit SpaceX",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/tesla-tesla-verwaltungsrat-sieht-fortschritte-bei-fusionsgespraechen-mit-spacex/100274135.html",
+            "datum": "2026-12-04",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was ist über die möglichen Fusionsgespräche zwischen Tesla und SpaceX bekannt, und was sagte Tesla-Verwaltungsratschefin Denholm auf der Hauptversammlung im Dezember 2026?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-04T06:00:00+01:00",
+      "id": "2026-12-04-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Nvidia-Chef Huang räumt im Senat Chips-Schmuggel nach China ein",
+      "kurz": "Jensen Huang sagte vor dem Bankenausschuss des US-Senats, er glaube, dass Computer mit Nvidia-Chips nach China geschmuggelt werden. Senatoren beider Parteien griffen ihn scharf an.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-03",
+      "hintergrund": "Der öffentlichen Anhörung ging am Dienstag eine mehr als elfstündige Befragung hinter verschlossenen Türen durch zwei Ausschüsse des Repräsentantenhauses voraus. Die USA verbieten den Export von Blackwell- und Rubin-Chips nach China; Nvidia stoppte den H200-Verkauf Mitte November. Abgeordnete Meeks berichtet, Huang habe eine Regierungsanfrage über 25 Millionen Dollar für einen Ballsaal im Weißen Haus eingeräumt (Darstellung von Meeks). Huang war Mitte November als CEO zurückgetreten und wurde unter Druck von Trump wieder eingesetzt.",
+      "warum_wichtig": "Die Anhörung betrifft Exportkontrollen für KI-Chips und das Verhältnis zwischen Nvidia und der US-Regierung.",
+      "quellen": [
+        {
+          "titel": "Nvidia-Chef Huang geht von Chips-Schmuggel nach China aus",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        },
+        {
+          "titel": "„Sind Sie wirklich so naiv?“ – so lief die Befragung von Jensen Huang im Senat",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/ratgeber/politik/anhoerung-im-us-senat-sind-sie-wirklich-so-naiv-so-lief-die-befragung-von-jensen-huang/100274558.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Zitate und Vorwürfe einzelner Abgeordneter (Meeks, Warren, Moolenaar) sind deren Darstellung.",
+      "vertiefung": {
+        "text": "Huang nannte die Lieferkette „sehr komplex“: Nvidia verkauft an Computerhersteller, die Systeme an Rechenzentren oder Cloud-Anbieter weiterverkaufen.",
+        "links": [
+          {
+            "titel": "Nvidia-Chef Huang geht von Chips-Schmuggel nach China aus",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html",
+            "datum": "2026-12-03",
+            "primaer": false
+          },
+          {
+            "titel": "„Sind Sie wirklich so naiv?“ – so lief die Befragung von Jensen Huang im Senat",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/ratgeber/politik/anhoerung-im-us-senat-sind-sie-wirklich-so-naiv-so-lief-die-befragung-von-jensen-huang/100274558.html",
+            "datum": "2026-12-03",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was hat Nvidia-Chef Jensen Huang bei seiner Anhörung im US-Senat am 3. Dezember 2026 zum Chips-Schmuggel nach China gesagt und welche Vorwürfe gab es?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null,
+      "stand": "2026-12-04T06:00:00+01:00",
+      "id": "2026-12-04-ki_tech-02",
+      "bereich": "ki_tech",
+      "schlagzeile": "Anthropic-KI findet theoretische Lücken in Post-Quanten-Verfahren",
+      "kurz": "Ein unveröffentlichtes Claude-Modell fand theoretische Schwachstellen in den Standards ML-KEM und ML-DSA. Laut Anthropic, einer Prüfgruppe und Cloudflare besteht keine praktische Bedrohung heutiger Systeme.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-03",
+      "hintergrund": "Anthropic veröffentlichte am 30. November vier Arbeiten zur gitterbasierten Kryptografie. Die Cryptography Incident Review Group hält Verbesserungen des Angriffs für wahrscheinlich und rät zur Umstellung auf Post-Quanten-Verfahren. Neu am 3. Dezember: Cloudflare zog sein Umstellungsziel von 2029 auf 2027 vor; laut Handelsblatt empfahl die NSA schnellere Migration, und mehrere Konzerne gaben eine gemeinsame Erklärung ab. Hinweis: Anthropic ist der Hersteller von Claude, also dem Modell, das diese Ausgabe erstellt.",
+      "warum_wichtig": "KI-gestützte Kryptoanalyse könnte beeinflussen, wie schnell Verschlüsselungsstandards überprüft und ersetzt werden.",
+      "quellen": [
+        {
+          "titel": "Anthropic findet Schwachstellen in Verschlüsselung",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/anthropic-schwachstellen-verschluesselung-kuenstliche-intelligenz-100.html",
+          "datum": "2026-12-01",
+          "primaer": false
+        },
+        {
+          "titel": "Mathematical find raises questions about forms of post-quantum encryption, says Anthropic",
+          "medium": "Reuters (via TimesLIVE)",
+          "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-01-mathematical-find-raises-questions-about-forms-of-post-quantum-encryption-says-anthropic/",
+          "datum": "2026-12-01",
+          "primaer": false
+        },
+        {
+          "titel": "Post-quantum cryptography is still safe",
+          "medium": "Cloudflare",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "datum": "2026-12-03",
+          "primaer": true
+        },
+        {
+          "titel": "Wall Street schließt uneinheitlich – Warnung vor KI-Sicherheitsrisiken",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-uneinheitlich-warnung-vor-ki-sicherheitsrisiken/100274841.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Handelsblatt-Angaben zu NSA und Gemeinschaftserklärung stammen aus dem Börsenbericht vom 3. Dezember. Die Größenordnung „2^1000“ ist laut Cloudflare keine exakte Zahl. Interessenkonflikt: Meldung betrifft Anthropic.",
+      "vertiefung": {
+        "text": "Angegriffen werden die Probleme Module-LWE und Module-SIS. Laut Cloudflare fehlen dafür Hardware (Milliarden logischer Qubits nötig) und praktikable Laufzeiten.",
+        "links": [
+          {
+            "titel": "Post-quantum cryptography is still safe",
+            "medium": "Cloudflare",
+            "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+            "datum": "2026-12-03",
+            "primaer": true
+          },
+          {
+            "titel": "Mathematical find raises questions about forms of post-quantum encryption, says Anthropic",
+            "medium": "Reuters (via TimesLIVE)",
+            "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-01-mathematical-find-raises-questions-about-forms-of-post-quantum-encryption-says-anthropic/",
+            "datum": "2026-12-01",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was hat Anthropic Ende November 2026 über Schwachstellen in Post-Quanten-Verschlüsselung (ML-KEM, ML-DSA) veröffentlicht und warum sehen Experten keine akute Gefahr?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-04T06:00:00+01:00",
+      "id": "2026-12-04-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab",
+      "kurz": "Bei einem russischen Angriff auf Kiew schlug am 2. Dezember eine Drohne etwa 30 Meter von der deutschen Botschaft ein; Fassade und Fenster wurden beschädigt, niemand wurde verletzt. Berlin bestellte den russischen Botschafter ein.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-03",
+      "hintergrund": "Beim Angriff wurden mindestens acht Menschen in Kiew getötet. Verteidigungsminister Pistorius will der Ukraine kurzfristig weitere Iris-T-Flugabwehrraketen aus Bundeswehrbeständen liefern, ohne Stückzahl. Kanzler Merz verurteilte den Angriff. Die russische Botschaft in Berlin weist Verantwortung zurück und verlangt Belege. Zuvor waren bereits die britische, österreichische und niederländische Vertretung betroffen.",
+      "warum_wichtig": "Angriffe nahe diplomatischer Vertretungen erhöhen die Spannungen zwischen Russland und westlichen Staaten.",
+      "quellen": [
+        {
+          "titel": "Merz verurteilt Beschädigung deutscher Botschaft",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/merz-drohne-deutsche-botschaft-kiew-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        },
+        {
+          "titel": "Bundesregierung bestellt russischen Botschafter ein",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/botschafter-einbestellung-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        },
+        {
+          "titel": "Ukraine-Krieg im Live-Blog: USA beraten mit Vertretern aus Berlin, London und Paris",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-usa-beraten-mit-vertretern-aus-berlin-london-und-paris/27982126.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Moskau (Sacharowa) fordert Staaten auf, Diplomaten aus Kiew abzuziehen; das ist eine russische Position.",
+      "vertiefung": {
+        "text": "Das Handelsblatt-Liveblog berichtet zugleich über Gespräche der US-Gesandten Witkoff und Kushner mit Sicherheitsberatern aus Berlin, London und Paris.",
+        "links": [
+          {
+            "titel": "Ukraine-Krieg im Live-Blog: USA beraten mit Vertretern aus Berlin, London und Paris",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/politik/international/ukraine-usa-beraten-mit-vertretern-aus-berlin-london-und-paris/27982126.html",
+            "datum": "2026-12-03",
+            "primaer": false
+          },
+          {
+            "titel": "Merz verurteilt Beschädigung deutscher Botschaft",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/merz-drohne-deutsche-botschaft-kiew-ukraine-krieg-russland-100.html",
+            "datum": "2026-12-03",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was ist am 2. Dezember 2026 an der deutschen Botschaft in Kiew passiert und wie haben Bundesregierung und Russland reagiert?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "stand": "2026-12-04T06:00:00+01:00",
+      "id": "2026-12-04-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "DFB-Pokal: Leipzig gewinnt Torfestival in Leverkusen 5:4 n. V.",
+      "kurz": "RB Leipzig setzte sich im Achtelfinale bei Bayer Leverkusen nach Verlängerung mit 5:4 durch (3:3 nach 90 Minuten). Nkunku traf in der 119. Minute zum Sieg.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-02",
+      "hintergrund": "Schick brachte Leverkusen früh in Führung, Leipzig drehte, Leverkusen glich zweimal aus. In der Verlängerung führte Leipzig durch Henrichs, Kofane glich in der 113. Minute aus. Medina (Leverkusen) und Gruda (Leipzig) sahen in der Nachspielzeit Rot. Leipzig steht im Viertelfinale.",
+      "warum_wichtig": "Mit Leverkusen schied ein weiterer Titelkandidat aus dem Wettbewerb aus.",
+      "quellen": [
+        {
+          "titel": "Neun Tore: Pokal-Wahnsinn bei Leverkusen – Leipzig",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-dfb-pokal/video/bayer-leverkusen-rb-leipzig-achtelfinale-zusammenfassung-100.html",
+          "datum": "2026-12-02",
+          "primaer": false
+        },
+        {
+          "titel": "Bayer 04 Leverkusen – RB Leipzig, Statistik (DFB-Pokal Achtelfinale 2026/27)",
+          "medium": "Bundesliga.com (DFL)",
+          "url": "https://www.bundesliga.com/de/dfb-pokal/spieltag/2026-2027/achtelfinale/bayer-04-leverkusen-vs-rb-leipzig/stats",
+          "datum": "2026-12-02",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Torfolge und Platzverweise nur aus ZDFheute; Endergebnis auch von Bundesliga.com.",
+      "vertiefung": {
+        "text": "Neun Tore in 120 Minuten, mit drei Führungswechseln.",
+        "links": [
+          {
+            "titel": "Neun Tore: Pokal-Wahnsinn bei Leverkusen – Leipzig",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-dfb-pokal/video/bayer-leverkusen-rb-leipzig-achtelfinale-zusammenfassung-100.html",
+            "datum": "2026-12-02",
+            "primaer": false
+          },
+          {
+            "titel": "Bayer 04 Leverkusen – RB Leipzig, Statistik (DFB-Pokal Achtelfinale 2026/27)",
+            "medium": "Bundesliga.com (DFL)",
+            "url": "https://www.bundesliga.com/de/dfb-pokal/spieltag/2026-2027/achtelfinale/bayer-04-leverkusen-vs-rb-leipzig/stats",
+            "datum": "2026-12-02",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Wie verlief das DFB-Pokal-Achtelfinale zwischen Bayer Leverkusen und RB Leipzig am 2. Dezember 2026?"
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-04-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Nasdaq 100: +0,9 % auf 27.611 Punkte",
+      "text": "Am 3. Dezember schloss der Nasdaq 100 laut Handelsblatt 0,9 % höher bei 27.611 Punkten, der Dow Jones verlor 0,2 % auf 51.157 Punkte.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Wall Street schließt uneinheitlich – Warnung vor KI-Sicherheitsrisiken",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-uneinheitlich-warnung-vor-ki-sicherheitsrisiken/100274841.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-fact-02",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Cloudflare: 73 % des menschlichen Traffics sind post-quanten-verschlüsselt",
+      "text": "Cloudflare gibt an, dass 73 % des menschlichen Traffics bereits post-quanten-verschlüsselt sind; das Umstellungsziel wurde am 3. Dezember von 2029 auf 2027 vorgezogen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Post-quantum cryptography is still safe",
+          "medium": "Cloudflare",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "datum": "2026-12-03",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-fact-03",
+      "art": "zeitlos",
+      "thema": "KI",
+      "titel": "128-Bit-Sicherheit heißt rund 2^128 Rechenschritte",
+      "text": "Das Sicherheitsniveau der kleineren ML-DSA-Variante liegt laut Cloudflare bei 2^128; ein Angriff müsste in dieser Größenordnung rechnen. Das Paper nennt für den neuen Angriff Aufwand von weit über 2^1000.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Post-quantum cryptography is still safe",
+          "medium": "Cloudflare",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "datum": "2026-12-03",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-04-extra-01",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Zwei Platzverweise in der Nachspielzeit der Verlängerung",
+      "text": "Im Pokal-Achtelfinale Leverkusen–Leipzig sahen Facundo Medina und Brajan Gruda in der 120.+1 Minute Rot; es fielen neun Tore.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Neun Tore: Pokal-Wahnsinn bei Leverkusen – Leipzig",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-dfb-pokal/video/bayer-leverkusen-rb-leipzig-achtelfinale-zusammenfassung-100.html",
+          "datum": "2026-12-02",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-extra-02",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "USA verbieten Blackwell- und Rubin-Exporte nach China",
+      "text": "Laut ZDFheute bleiben Blackwell- und Rubin-Chips für China verboten; Nvidia stoppte den H200-Verkauf dorthin Mitte November.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Nvidia-Chef Huang geht von Chips-Schmuggel nach China aus",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-extra-03",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "PKV: Leistungsausgaben seit 2018 um 44 % gestiegen",
+      "text": "Laut einer Assekurata-Analyse stiegen die Leistungsausgaben der privaten Krankenversicherung von 2018 bis 2025 um 44 %.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Mehr als jeder zweite Privatversicherte muss 2027 deutlich mehr zahlen",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/pkv-mehr-als-jeder-zweite-privatversicherte-muss-2027-deutlich-mehr-zahlen/100274029.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-extra-04",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Sachsen-Anhalt: AfD hat 39 von 83 Sitzen",
+      "text": "Der AfD fehlen drei Stimmen zur absoluten Mehrheit; ab dem dritten Wahlgang genügt die einfache Mehrheit.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Petra Grimm-Benne tritt gegen Ulrich Siegmund an",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-ministerpraesidenten-wahl-gegenkandidatin-grimm-benne-100.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-extra-05",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Ukraine will Euro statt Dollar als Referenz für die Hrywnja",
+      "text": "Laut Handelsblatt-Liveblog plant die Ukraine den Wechsel frühestens in der zweiten Hälfte 2027.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg im Live-Blog: USA beraten mit Vertretern aus Berlin, London und Paris",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-usa-beraten-mit-vertretern-aus-berlin-london-und-paris/27982126.html",
+          "datum": "2026-12-03",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-post-quanten-kryptografie",
+    "wort": "Post-Quanten-Kryptografie",
+    "erklaerung": "Verschlüsselungsverfahren, die auch dann sicher bleiben sollen, wenn es einmal sehr leistungsfähige Quantencomputer gibt. ML-KEM und ML-DSA sind zwei solche Standards.",
+    "meldung_id": "2026-12-04-ki_tech-02",
+    "status": "bestaetigt",
+    "quellen": [
+      {
+        "titel": "Post-quantum cryptography is still safe",
+        "medium": "Cloudflare",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "datum": "2026-12-03",
+        "primaer": true
+      },
+      {
+        "titel": "Mathematical find raises questions about forms of post-quantum encryption, says Anthropic",
+        "medium": "Reuters (via TimesLIVE)",
+        "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-01-mathematical-find-raises-questions-about-forms-of-post-quantum-encryption-says-anthropic/",
+        "datum": "2026-12-01",
+        "primaer": false
+      }
+    ]
+  }
+}

@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-01T04:44:59.553Z",
+  "aktualisiert": "2026-12-04T04:44:50.886Z",
   "tage": [
+    {
+      "datum": "2026-12-04",
+      "datei": "2026-12-04.json",
+      "meldungen": 8,
+      "schlagzeile": "Sachsen-Anhalt: Wahl zum Ministerpräsidenten am Dienstag",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-01",
       "datei": "2026-12-01.json",
