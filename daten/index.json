@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-04T04:44:50.886Z",
+  "aktualisiert": "2026-12-05T04:44:58.484Z",
   "tage": [
+    {
+      "datum": "2026-12-05",
+      "datei": "2026-12-05.json",
+      "meldungen": 6,
+      "schlagzeile": "Innenminister einigen sich auf Drohnenabwehr-Strategie und Schutzräume-Konzept",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-04",
       "datei": "2026-12-04.json",

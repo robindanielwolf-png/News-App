@@ -1,0 +1,447 @@
+{
+  "version": 2,
+  "datum": "2026-12-05",
+  "erstellt_um": "2026-12-05T06:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-05-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Innenminister einigen sich auf Drohnenabwehr-Strategie und Schutzräume-Konzept",
+      "kurz": "Die Innenministerkonferenz in Hamburg hat einstimmig einen Entwurf für eine gemeinsame Drohnenabwehrstrategie beschlossen, mit gemeinsamer Technikbeschaffung. Neue Bunker sollen nicht gebaut werden; ein Beschluss zum Böllerverbot und zu einem AfD-Prüfverfahren kam nicht zustande.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-04",
+      "stand": "2026-12-05T06:30:00+01:00",
+      "hintergrund": "Statt neuer Bunker sollen U-Bahnhöfe, Tiefgaragen und andere Anlagen als Schutzräume hergerichtet werden; als Nächstes folgt eine bundesweite Erfassung. Offen sind Finanzierung und die Frage, wie Bürger den nächsten Schutzraum finden. Eine Länderöffnungsklausel im Sprengstoffgesetz für Silvesterfeuerwerk fand keine Mehrheit, Unions-Minister sehen keinen Bedarf. Ein Prüfauftrag zur Verfassungsmäßigkeit der AfD scheiterte an der Skepsis der Union. Laut Handelsblatt (dpa) war es vermutlich die letzte IMK ohne AfD-Innenminister.",
+      "warum_wichtig": "Die Beschlüsse betreffen den Schutz kritischer Infrastruktur und der Bevölkerung vor hybriden Bedrohungen.",
+      "quellen": [
+        {
+          "titel": "IMK in Hamburg: Innenminister einigen sich zu Drohnenabwehr und Schutzräumen",
+          "medium": "Handelsblatt (dpa)",
+          "url": "https://www.handelsblatt.com/politik/deutschland/imk-in-hamburg-innenminister-einigen-sich-zu-drohnenabwehr-und-schutzraeumen/100275134.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        },
+        {
+          "titel": "IMK: Drohnenabwehr kommt, AfD-Prüfverfahren nicht",
+          "medium": "LTO",
+          "url": "https://www.lto.de/recht/nachrichten/n/innenministerkonferenz-in-hamburg-drohnenabwehr-russland-abschiebung-afd-pruefverfahren-geheimnistraeger-boellerverbot",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Beide Berichte stammen aus dem Umfeld der IMK-Beschlüsse; Details der Drohnenstrategie sind ein Entwurf, kein Gesetz.",
+      "vertiefung": {
+        "text": "Die IMK ist das Gremium der Innenminister und -senatoren der Länder; Beschlüsse sind politische Absprachen. Im Streit um Böllerverbote wollten SPD-geführte Länder den Städten eigene Regeln ermöglichen.",
+        "links": [
+          {
+            "titel": "IMK in Hamburg: Innenminister einigen sich zu Drohnenabwehr und Schutzräumen",
+            "medium": "Handelsblatt (dpa)",
+            "url": "https://www.handelsblatt.com/politik/deutschland/imk-in-hamburg-innenminister-einigen-sich-zu-drohnenabwehr-und-schutzraeumen/100275134.html",
+            "datum": "2026-12-04",
+            "primaer": false
+          },
+          {
+            "titel": "IMK: Drohnenabwehr kommt, AfD-Prüfverfahren nicht",
+            "medium": "LTO",
+            "url": "https://www.lto.de/recht/nachrichten/n/innenministerkonferenz-in-hamburg-drohnenabwehr-russland-abschiebung-afd-pruefverfahren-geheimnistraeger-boellerverbot",
+            "datum": "2026-12-04",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Welche Beschlüsse fasste die Innenministerkonferenz in Hamburg im Dezember 2026 zu Drohnenabwehr, Schutzräumen und Böllerverbot?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-05-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Koalition entschärft Pflegereform: Verhinderungspflege bleibt, Pflegegeld plus 9 Euro",
+      "kurz": "Union und SPD haben sich auf Änderungen am Pflegeneuordnungsgesetz geeinigt: Die Verhinderungspflege bleibt, die Nullrunde beim Pflegegeld 2028 entfällt, stattdessen gibt es in den Pflegegraden 2 bis 5 je 9 Euro mehr.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-04",
+      "stand": "2026-12-05T06:30:00+01:00",
+      "hintergrund": "Der Entlastungsbetrag von 131 Euro im Monat bleibt, das geplante Sozialraumbudget kommt nicht. Wer 2026 den Entlastungsbetrag erhielt, kann ihn bis Ende Juni 2028 weiter beziehen. Den Pflegekassen drohte 2027 ein Defizit von 1,35 Mrd. Euro; der Haushaltsausschuss beschloss ein Darlehen von bis zu 1,5 Mrd. Euro. Wie stark die Änderungen das Defizit erhöhen, ist laut Tagesspiegel unklar. Das Kabinett hatte den Entwurf am 30. September beschlossen.",
+      "warum_wichtig": "Betroffen sind Pflegebedürftige und Angehörige; die Kassenfinanzierung bleibt offen.",
+      "quellen": [
+        {
+          "titel": "Einigung zur Pflegereform: Regierungsfraktionen nehmen viele Kürzungen zurück",
+          "medium": "Tagesspiegel",
+          "url": "https://tagesspiegel.de/politik/einigung-zur-pflegereform-regierungsfraktionen-nehmen-viele-kurzungen-zuruck-16368855.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine belastbare Quelle (Tagesspiegel, Stand 4.12.2026, 16:00 Uhr). Der Termin der Bundestagsabstimmung wird dort nicht genannt; ein Nachrichtenblog nennt die kommende Woche (nicht belegt).",
+      "vertiefung": {
+        "text": "Die große Strukturreform soll laut DAK zur Jahresmitte 2027 in Kraft treten; Gesundheitsminister Linnemann (CDU) nennt den 1. Januar 2027 als Datum für gesicherte Versorgung.",
+        "links": [
+          {
+            "titel": "Einigung zur Pflegereform: Regierungsfraktionen nehmen viele Kürzungen zurück",
+            "medium": "Tagesspiegel",
+            "url": "https://tagesspiegel.de/politik/einigung-zur-pflegereform-regierungsfraktionen-nehmen-viele-kurzungen-zuruck-16368855.html",
+            "datum": "2026-12-04",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was ändert die Koalition im Dezember 2026 am Pflegeneuordnungsgesetz (Verhinderungspflege, Pflegegeld, Entlastungsbetrag) und welche Finanzierungsfragen bleiben offen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-05-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "US-Jobdaten überraschend schwach: Dax schließt bei 25.917 Punkten",
+      "kurz": "Die US-Beschäftigung sank im November überraschend; der Dax schloss am 4. Dezember 0,4 % höher bei 25.917,05 Punkten, ein Wochenplus von knapp 2 %. In den USA fiel der Nasdaq Composite zeitweise deutlich.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-04",
+      "stand": "2026-12-05T06:30:00+01:00",
+      "hintergrund": "Laut Yahoo Finance verlor die US-Wirtschaft im November 6.000 Stellen (erwartet: +90.000), die Arbeitslosenquote sank auf 4,0 %. Das dämpfte Zinssorgen. Belastend wirkten laut dpa-AFX ein weiterer Kursrutsch bei Bitcoin, Zweifel an der Rentabilität von KI-Investitionen und ein WSJ-Bericht über OpenAI. Bitcoin fiel laut Yahoo erstmals seit zwei Jahren unter 50.000 US-Dollar. Rheinmetall führte den Dax mit +4,6 % an.",
+      "warum_wichtig": "Die Zahlen beeinflussen Zinserwartungen und die Bewertung von Tech- und KI-Werten.",
+      "quellen": [
+        {
+          "titel": "ROUNDUP/Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen - Zinsängste schwinden",
+          "medium": "dpa-AFX (via ARIVA)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192",
+          "datum": "2026-12-04",
+          "primaer": false
+        },
+        {
+          "titel": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+          "medium": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Dax-Zahlen von dpa-AFX (Klasse A). Die US-Zahlen (Stellen, Quote, Schlusskurse) stammen nur von Yahoo Finance (Klasse B); Schlusskurse der Seite zeigen teils verschiedene Zeitpunkte, daher nicht übernommen.",
+      "vertiefung": {
+        "text": "Der Dow-Jones-Schluss und US-Indizes wurden nur von Yahoo gemeldet; dpa-AFX nennt für den Nasdaq 100 rund -2 %.",
+        "links": [
+          {
+            "titel": "ROUNDUP/Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen - Zinsängste schwinden",
+            "medium": "dpa-AFX (via ARIVA)",
+            "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192",
+            "datum": "2026-12-04",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie wirkten die schwachen US-Arbeitsmarktdaten vom 4. Dezember 2026 auf Dax, Zinserwartungen und KI-Aktien?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-05-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Bericht: OpenAI verfehlt internes Umsatzziel, Tech-Aktien fallen",
+      "kurz": "Laut Wall Street Journal erreichte OpenAI Ende November eine annualisierte Umsatzrate von rund 50 Mrd. US-Dollar, etwa 20 % unter dem internen Ziel fürs vierte Quartal. KI-Chipwerte wie Nvidia gaben am 4. Dezember deutlich nach.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-04",
+      "stand": "2026-12-05T06:30:00+01:00",
+      "hintergrund": "Der Bericht erschien am Abend des 3. Dezember. Als Gründe nennt er schwache Resonanz auf GPT-6.2, nicht wie erwartet steigende Ausgaben und Druck durch Anthropic im Unternehmens-Coding. Ein Börsengang 2026 sei verworfen, 2027 werde er weiter erwogen; OpenAI hat laut Bericht Rechenkapazität von rund 750 Mrd. US-Dollar bis 2030 zugesagt. Eine Stellungnahme von OpenAI enthält der Artikel nicht. dpa-AFX bestätigt den WSJ-Bericht als Belastung für den Dax.",
+      "warum_wichtig": "Der Bericht nährt Zweifel, ob die hohen KI-Investitionen sich rechnen.",
+      "quellen": [
+        {
+          "titel": "ROUNDUP/Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen - Zinsängste schwinden",
+          "medium": "dpa-AFX (via ARIVA)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192",
+          "datum": "2026-12-04",
+          "primaer": false
+        },
+        {
+          "titel": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "medium": "Investing.com (berichtet WSJ)",
+          "url": "https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Zahlen nur aus dem Sekundärbericht Investing.com und Yahoo (Klasse B); dpa-AFX bestätigt den Bericht, nennt aber keine Zahlen. Das WSJ-Original wurde nicht gelesen. Hinweis: Anthropic wird als Konkurrent genannt (Interessenkonflikt).",
+      "vertiefung": {
+        "text": "Eine annualisierte Umsatzrate rechnet aktuelle Abo-Umsätze auf ein Jahr hoch und ist keine bilanzierte Jahreszahl.",
+        "links": [
+          {
+            "titel": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+            "medium": "Investing.com (berichtet WSJ)",
+            "url": "https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995",
+            "datum": "2026-12-04",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was berichtete das Wall Street Journal Anfang Dezember 2026 über OpenAIs Umsatz, Börsengang und Rechenzentrums-Zusagen, und wie reagierten die Märkte?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-05-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Kyjiw erneut angegriffen; Europa und Nato fordern rasche Gespräche mit Russland",
+      "kurz": "Bei russischen Raketen- und Drohnenangriffen auf Kyjiw am 4. Dezember wurden laut Kyiv Post mindestens zwei Menschen getötet und zwölf verletzt. Deutschland, vier weitere Staaten, die EU und die Nato forderten Russland auf, rasch Gesprächen unter Einbeziehung Europas zuzustimmen.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-04",
+      "stand": "2026-12-05T06:30:00+01:00",
+      "hintergrund": "Laut ZDFheute-Ticker führten Sicherheitsberater aus Deutschland, Frankreich und Großbritannien Gespräche in Washington, die US-Gesandter Witkoff „produktiv“ nannte. Der Kreml teilte mit, Putin werde nicht zum G20-Gipfel in Miami (14.–15. Dezember) reisen. Länder um Deutschland und Frankreich einigten sich in Paris, Schattenflotten-Schiffe im Rahmen ihrer Zuständigkeit zu entern; die EU überwies 1,79 Mrd. Euro für Drohnen, Munition und Luftabwehr. Opferzahlen sind laut Quellen vorläufig.",
+      "warum_wichtig": "Die Angriffe und die Diplomatie laufen parallel; ein Verhandlungsrahmen ist offen.",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg im Liveticker",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        },
+        {
+          "titel": "Russian Ballistic Missiles Hit Kyiv: 2 Killed, 12 Wounded",
+          "medium": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/92114",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Opferzahlen und Lage ändern sich (Kyiv Post: 2 Tote, 12 Verletzte; andere Berichte nennen 11 Verletzte). Der ZDF-Ticker war nur teilweise lesbar; ein zweites Klasse-A-Medium konnte nicht gelesen werden.",
+      "vertiefung": {
+        "text": "Ein von ZDFheute erwähnter angeblicher Mitschnitt eines Gesprächs von Macron und Burnham wird von London und Paris als Fälschung bezeichnet; Moskau bestellte die Botschafter ein. Diese Darstellung konnte nicht unabhängig geprüft werden.",
+        "links": [
+          {
+            "titel": "Ukraine-Krieg im Liveticker",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+            "datum": "2026-12-04",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie ist die Lage nach den russischen Angriffen auf Kyjiw am 4. Dezember 2026, und was fordern Europa und die Nato diplomatisch von Russland?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-05-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Bayern schlagen Paderborn 1:0 und übernehmen vorläufig die Tabellenspitze",
+      "kurz": "Der FC Bayern gewann am 12. Spieltag der Bundesliga mit 1:0 gegen den SC Paderborn; Michael Olise traf in der 11. Minute. Ersatztorwart Sven Ulreich hielt mehrere Chancen des Aufsteigers.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-04",
+      "stand": "2026-12-05T06:30:00+01:00",
+      "hintergrund": "Ulreich kam als dritter Torwart zu seinem Bundesliga-Comeback, nachdem Manuel Neuer und Jonas Urbig ausgefallen waren. Paderborn traf unter anderem die Latte (Baack, 13.) und köpfte knapp (Tigges, 63.). Dortmund kann am Sonntag mit einem Sieg im Revierderby gegen Schalke wieder vorbeiziehen. Paderborn bleibt Elfter.",
+      "warum_wichtig": "Bayern setzt sich in der Tabelle vorläufig an die Spitze.",
+      "quellen": [
+        {
+          "titel": "Ulreich rettet die Bayern gegen starke Paderborner",
+          "medium": "Sportschau (ARD)",
+          "url": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Eine gelesene Quelle (Sportschau). Eine Kicker-Seite war nicht lesbar; Suchausschnitte nennen dasselbe Ergebnis, zählen aber nicht als Beleg.",
+      "vertiefung": {
+        "text": "Bayern spielt als Nächstes in der Champions League gegen Slavia Prag und am Sonntag in Hoffenheim.",
+        "links": [
+          {
+            "titel": "Ulreich rettet die Bayern gegen starke Paderborner",
+            "medium": "Sportschau (ARD)",
+            "url": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
+            "datum": "2026-12-04",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie verlief das Bundesliga-Spiel FC Bayern gegen SC Paderborn am 4. Dezember 2026 und wie sieht die Tabelle aus?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-05-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Dax: 25.917,05 Punkte, Wochenplus knapp 2 %",
+      "text": "Der Dax schloss am 4. Dezember 2026 laut dpa-AFX 0,4 % höher bei 25.917,05 Punkten; über die Woche legte er knapp 2 % zu, die zweite Gewinnwoche in Folge.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "ROUNDUP/Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen - Zinsängste schwinden",
+          "medium": "dpa-AFX (via ARIVA)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-fact-02",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "OpenAI: annualisierte Umsatzrate rund 50 Mrd. Dollar",
+      "text": "Laut WSJ-Bericht (Stand 3./4. Dezember 2026, über Investing.com) liegt OpenAIs annualisierte Umsatzrate bei rund 50 Mrd. US-Dollar, etwa 20 % unter dem internen Quartalsziel. Nur Sekundärquelle der Klasse B; dpa-AFX bestätigt den Bericht ohne Zahlen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "ROUNDUP/Aktien Frankfurt Schluss: Dax trotzt KI-Sorgen - Zinsängste schwinden",
+          "medium": "dpa-AFX (via ARIVA)",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231192",
+          "datum": "2026-12-04",
+          "primaer": false
+        },
+        {
+          "titel": "OpenAI falls short of fourth-quarter revenue targets amid GPT-6.2 slowdown - WSJ",
+          "medium": "Investing.com (berichtet WSJ)",
+          "url": "https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-fact-03",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "Der Dax umfasst 40 Aktien",
+      "text": "Der Leitindex Dax besteht aus 40 Aktien; Xetra der Deutschen Börse ist laut Deutscher Börse der Referenzmarkt für den Handel dieser Aktien.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "DAX-Aktien auf Xetra",
+          "medium": "Deutsche Börse",
+          "url": "https://www.cashmarket.deutsche-boerse.com/cash-de/Handel/aktien/dax-aktien-auf-xetra",
+          "datum": "2026-12-05",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-05-extra-01",
+      "art": "aktuell",
+      "thema": "Deutschland",
+      "titel": "Hamburg: Über ein Drittel im Winter-Notprogramm aus Polen, Rumänien, Bulgarien",
+      "text": "Laut Hamburger Sozialbehörde (zitiert im Handelsblatt, 4.12.2026) stammte mehr als ein Drittel der Nutzer des städtischen Winter-Notprogramms aus Polen, Rumänien oder Bulgarien.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "IMK in Hamburg: Innenminister einigen sich zu Drohnenabwehr und Schutzräumen",
+          "medium": "Handelsblatt (dpa)",
+          "url": "https://www.handelsblatt.com/politik/deutschland/imk-in-hamburg-innenminister-einigen-sich-zu-drohnenabwehr-und-schutzraeumen/100275134.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-extra-02",
+      "art": "aktuell",
+      "thema": "Pflege",
+      "titel": "Pflegekassen: 1,35 Mrd. Euro Defizit 2027 erwartet, Darlehen bis 1,5 Mrd.",
+      "text": "Vor den Änderungen drohte den Pflegekassen laut Tagesspiegel (4.12.2026) 2027 ein Defizit von 1,35 Mrd. Euro; der Haushaltsausschuss beschloss ein Darlehen von bis zu 1,5 Mrd. Euro.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Einigung zur Pflegereform: Regierungsfraktionen nehmen viele Kürzungen zurück",
+          "medium": "Tagesspiegel",
+          "url": "https://tagesspiegel.de/politik/einigung-zur-pflegereform-regierungsfraktionen-nehmen-viele-kurzungen-zuruck-16368855.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-extra-03",
+      "art": "aktuell",
+      "thema": "Pflege",
+      "titel": "Verhinderungspflege: Höchstbeträge von 1.100 bis 3.000 Euro",
+      "text": "Laut Tagesspiegel (4.12.2026) gelten künftig nach Pflegegrad gestaffelte Jahreshöchstbeträge: 1.100 € (PG 2), 1.650 € (PG 3), 2.375 € (PG 4), 3.000 € (PG 5).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Einigung zur Pflegereform: Regierungsfraktionen nehmen viele Kürzungen zurück",
+          "medium": "Tagesspiegel",
+          "url": "https://tagesspiegel.de/politik/einigung-zur-pflegereform-regierungsfraktionen-nehmen-viele-kurzungen-zuruck-16368855.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-extra-04",
+      "art": "aktuell",
+      "thema": "Ukraine",
+      "titel": "Zelensky plant Mindestsold von 40.000 Hrywnja",
+      "text": "Laut ZDFheute (4.12.2026) will Selenskyj den Mindestsold für Soldaten ab Januar 2027 auf 40.000 Hrywnja (rund 821 Euro) anheben.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg im Liveticker",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-extra-05",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Ulreich: Bundesliga-Comeback als dritter Torwart",
+      "text": "Sven Ulreich kam laut Sportschau (4.12.2026) als dritter Torhüter des FC Bayern zum Einsatz, nachdem Neuer und Urbig ausgefallen waren, und hielt beim 1:0 gegen Paderborn mehrere Chancen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Ulreich rettet die Bayern gegen starke Paderborner",
+          "medium": "Sportschau (ARD)",
+          "url": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-laenderoeffnungsklausel",
+    "wort": "Länderöffnungsklausel",
+    "erklaerung": "Eine Regelung in einem Bundesgesetz, die den Ländern erlaubt, davon abweichend selbst zu entscheiden. Im Streit um Böllerverbote sollte sie Städten eigene Regeln für Silvesterfeuerwerk ermöglichen.",
+    "meldung_id": "2026-12-05-de_eu-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "IMK in Hamburg: Innenminister einigen sich zu Drohnenabwehr und Schutzräumen",
+        "medium": "Handelsblatt (dpa)",
+        "url": "https://www.handelsblatt.com/politik/deutschland/imk-in-hamburg-innenminister-einigen-sich-zu-drohnenabwehr-und-schutzraeumen/100275134.html",
+        "datum": "2026-12-04",
+        "primaer": false
+      }
+    ]
+  }
+}
