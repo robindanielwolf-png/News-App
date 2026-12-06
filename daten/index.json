@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-05T04:44:58.484Z",
+  "aktualisiert": "2026-12-06T04:47:00.466Z",
   "tage": [
+    {
+      "datum": "2026-12-06",
+      "datei": "2026-12-06.json",
+      "meldungen": 8,
+      "schlagzeile": "Grüne bestätigen Brantner und Banaszak – Banaszak mit 82 statt 93 Prozent",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-05",
       "datei": "2026-12-05.json",

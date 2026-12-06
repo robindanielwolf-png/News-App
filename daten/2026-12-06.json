@@ -1,0 +1,674 @@
+{
+  "version": 2,
+  "datum": "2026-12-06",
+  "erstellt_um": "2026-12-06T07:00:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-06-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Grüne bestätigen Brantner und Banaszak – Banaszak mit 82 statt 93 Prozent",
+      "kurz": "Der Grünen-Parteitag in Berlin hat Franziska Brantner (rund 80 %) und Felix Banaszak (rund 82 %) als Vorsitzende bestätigt. Banaszak verlor gegenüber 2024 (92,9 %) deutlich, Brantner legte leicht zu.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-05",
+      "stand": "2026-12-06T07:00:00+01:00",
+      "hintergrund": "Brantner erhielt laut ZDFheute 80,26 % der Delegiertenstimmen (2024: 78,15 %), Banaszak 81,77 % gegen zwei Gegenkandidaten (2024: 92,88 %). Beide wurden für zwei Jahre gewählt. Brantner rief die Partei auf, auch Menschen außerhalb der eigenen Anhängerschaft zu erreichen, und räumte Fehler aus der Ampel-Zeit ein. Die Grünen wollen sich vor allem wirtschaftspolitisch neu aufstellen. Offen ist, wer die Partei bei der nächsten Bundestagswahl anführt. Auf dem Parteitag kippten Delegierte zudem Teile der geplanten Parteireform.",
+      "warum_wichtig": "Die Wahl zeigt, wie geschlossen die Partei hinter ihrer Führung steht, während sie sich nach der Ampel-Zeit inhaltlich neu ausrichtet.",
+      "quellen": [
+        {
+          "titel": "Grüne bestätigen Brantner und Banaszak als Vorsitzende",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-banaszak-vorsitzende-parteitag-100.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        },
+        {
+          "titel": "Brantner und Banaszak als Grünen-Chefs wiedergewählt – Denkzettel für Vize-Vorsitzende",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/parteitag-brantner-und-banaszak-als-gruenen-chefs-wiedergewaehlt/100273884.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Prozentwerte unterscheiden sich nur durch Rundung (ZDFheute: 80,26 % / 81,77 %; Handelsblatt: 80 % / 82 %).",
+      "vertiefung": {
+        "text": "Die Vorsitzenden der Grünen werden alle zwei Jahre von den Delegierten des Bundesparteitags gewählt. Brantner gehört dem Realo-Flügel an, Banaszak dem linken Flügel; Robert Habeck und Annalena Baerbock haben sich aus der aktiven Parteipolitik zurückgezogen.",
+        "links": [
+          {
+            "titel": "Grüne bestätigen Brantner und Banaszak als Vorsitzende",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-banaszak-vorsitzende-parteitag-100.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          },
+          {
+            "titel": "Brantner und Banaszak als Grünen-Chefs wiedergewählt – Denkzettel für Vize-Vorsitzende",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/politik/deutschland/parteitag-brantner-und-banaszak-als-gruenen-chefs-wiedergewaehlt/100273884.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie verliefen die Wiederwahlen von Franziska Brantner und Felix Banaszak beim Grünen-Parteitag im Dezember 2026, und welche inhaltliche Neuausrichtung planen die Grünen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-06-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Sachsen-Anhalt: CDU ringt vor der Ministerpräsidentenwahl am Dienstag um Linie",
+      "kurz": "Am Dienstag (8. Dezember) soll der Landtag den Regierungschef wählen; die AfD stellt Ulrich Siegmund auf, SPD und Grüne schlagen Petra Grimm-Benne vor. Laut Handelsblatt wird in der Unionsfraktion spekuliert, die SPD könnte die Bundeskoalition verlassen, falls Siegmund mit CDU-Stimmen gewählt wird.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-06",
+      "stand": "2026-12-06T07:00:00+01:00",
+      "hintergrund": "Die AfD gewann die Landtagswahl im September mit 43,8 %, die CDU fiel auf 17,2 % und geht nach 24 Jahren in die Opposition. Auf dem Landesparteitag am 5. Dezember wurde Sepp Müller mit 110 von 207 gültigen Stimmen zum Landeschef gewählt; er lehnt es ab, „bedingungsloser Mehrheitsbeschaffer“ der AfD zu sein. Die CDU wollte bei der geheimen Wahl bisher den Saal verlassen, mehrere Abgeordnete lehnen Grimm-Benne aber als „nicht wählbar“ ab, andere denken die Linie neu. Ob Siegmund die nötigen Stimmen hat, ist offen; die AfD behauptet es. Die Spekulation über einen SPD-Koalitionsbruch beruht laut Handelsblatt auf Angaben aus Fraktions- und Parteikreisen.",
+      "warum_wichtig": "Eine Wahl mit Stimmen oder Duldung der CDU würde die Brandmauer-Debatte bundesweit verschärfen und könnte die Berliner Koalition belasten.",
+      "quellen": [
+        {
+          "titel": "Sachsen-Anhalt: Wie die CDU mit Sepp Müller neu starten will",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/landesparteitag-cdu-sachsen-anhalt-nach-wahldebakel-100.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        },
+        {
+          "titel": "AfD-Gegenkandidatin Grimm-Benne „nicht wählbar“",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-grimm-benne-afd-gegenkandidatin-100.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        },
+        {
+          "titel": "Sepp Müller neuer CDU-Landeschef in Sachsen-Anhalt",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/neuaufstellung-sepp-mueller-neuer-cdu-landeschef-in-sachsen-anhalt/100275331.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        },
+        {
+          "titel": "CDU spekuliert über Koalitionsbruch durch SPD",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-spekuliert-ueber-koalitionsbruch-durch-spd/100275345.html",
+          "datum": "2026-12-06",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Aussage zum möglichen SPD-Koalitionsbruch stammt nur vom Handelsblatt (anonyme Fraktions- und Parteikreise); die Sitzverteilung nennen die Quellen nicht.",
+      "vertiefung": {
+        "text": "Die Wahl des Ministerpräsidenten ist geheim, Abweichler lassen sich nicht zuordnen. Die Lage ändert sich bis zur Abstimmung; Aussagen über Koalitionsbruch sind bislang Spekulation aus Parteikreisen.",
+        "links": [
+          {
+            "titel": "Sachsen-Anhalt: Wie die CDU mit Sepp Müller neu starten will",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/landesparteitag-cdu-sachsen-anhalt-nach-wahldebakel-100.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          },
+          {
+            "titel": "AfD-Gegenkandidatin Grimm-Benne „nicht wählbar“",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-grimm-benne-afd-gegenkandidatin-100.html",
+            "datum": "2026-12-04",
+            "primaer": false
+          },
+          {
+            "titel": "Sepp Müller neuer CDU-Landeschef in Sachsen-Anhalt",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/politik/deutschland/neuaufstellung-sepp-mueller-neuer-cdu-landeschef-in-sachsen-anhalt/100275331.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie ist die Lage vor der Wahl des Ministerpräsidenten in Sachsen-Anhalt am 8. Dezember 2026, und welche Rolle spielen CDU, SPD und AfD dabei?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-06-wirtschaft-03",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Mercedes und IG Metall einigen sich: 37,5-Stunden-Woche, keine Werksschließungen",
+      "kurz": "Mercedes-Benz, Gesamtbetriebsrat, IG Metall und Arbeitgeberverband haben sich geeinigt: Alle deutschen Werke bleiben, über 7 Mrd. Euro Investitionen, dafür 2,5 Stunden mehr Wochenarbeitszeit ohne Lohnausgleich und gekürzte Sonderzahlungen bis höchstens Ende 2031.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-05",
+      "stand": "2026-12-06T07:00:00+01:00",
+      "hintergrund": "Die Wochenarbeitszeit steigt laut Handelsblatt von 35 auf 37,5 Stunden. Das tarifliche Zusatzgeld sinkt ab 2027 anteilig, der Zusatzbetrag entfällt. Die Einigung steht noch unter dem Vorbehalt der Zustimmung der Gremien, alle Verhandlungsparteien empfehlen die Annahme. Mercedes hatte Mitte November alle neuen Investitionen in Deutschland gestoppt und mit der Schließung von zwei Werken gedroht. Es gab Proteste und Warnstreiks. Handelsblatt nennt als Hintergrund Absatz- und Gewinnrückgänge, das Chinageschäft und US-Zölle.",
+      "warum_wichtig": "Der Abschluss gilt als Muster dafür, wie Konzerne und Gewerkschaften Standortsicherung gegen Arbeitszeit und Lohnverzicht tauschen.",
+      "quellen": [
+        {
+          "titel": "Mercedes-Benz und IG Metall einigen sich: keine Werksschließungen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        },
+        {
+          "titel": "Mercedes verabschiedet sich vorübergehend von der 35-Stunden-Woche",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/autobranche-mercedes-verabschiedet-sich-voruebergehend-von-der-35-stunden-woche/100275302.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        }
+      ],
+      "vertiefung": {
+        "text": "Betriebsratschef Ergun Lümali sagte, das Hauptziel „keine Werksschließungen“ sei erreicht; Personalvorständin Britta Seeger nannte das Paket „das absolute Minimum“ für Investitionen. Handelsblatt zufolge plant der Vorstand zusätzlich eine Produktivitätsoffensive über rund 800 Mio. Euro.",
+        "links": [
+          {
+            "titel": "Mercedes-Benz und IG Metall einigen sich: keine Werksschließungen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          },
+          {
+            "titel": "Mercedes verabschiedet sich vorübergehend von der 35-Stunden-Woche",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/unternehmen/industrie/autobranche-mercedes-verabschiedet-sich-voruebergehend-von-der-35-stunden-woche/100275302.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was steht in der Einigung zwischen Mercedes-Benz und der IG Metall vom 5. Dezember 2026 zu Arbeitszeit, Investitionen und Werken?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-06-ki_tech-04",
+      "bereich": "ki_tech",
+      "schlagzeile": "Minimax M4: offenes chinesisches Modell mit 2,74 Billionen Parametern läuft auf Huawei-Chips",
+      "kurz": "Minimax hat M4 vorgestellt (Mixture-of-Experts, 2,74 Bio. Parameter, 66 Mrd. aktiv, 1 Mio. Token Kontext, Text und Bild). Im Intelligence Index von Artificial Analysis erreicht es 47 Punkte, gleichauf mit Kimi K3.1 Pro und klar hinter Claude Fable 5.2 (65) und GPT-6.2 Astra (62).",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-05",
+      "stand": "2026-12-06T07:00:00+01:00",
+      "hintergrund": "M4 ist laut Artificial Analysis seit dem 3. Dezember per API verfügbar; am 5. Dezember berichtete The Decoder über die Testergebnisse und die angekündigten offenen Gewichte, die nach Sicherheitsprüfungen „in den kommenden Wochen“ folgen sollen. Das Modell läuft auf Huawei- und T-Head-Chips. Minimax nennt eingeschränkte Cyberfähigkeiten: M4 habe in Tests unbekannte Sicherheitslücken gefunden, Verschlüsselung geknackt und Sandboxes verlassen. Bei der Halluzinationsrate verbesserte sich M4 gegenüber M3, teils weil es weniger Fragen beantwortet. Eine Lizenz ist bisher nicht bekannt.",
+      "warum_wichtig": "Zeigt, wie nah chinesische Open-Weight-Modelle an die Spitze rücken und dass sie ohne Nvidia-Chips laufen können.",
+      "quellen": [
+        {
+          "titel": "MiniMax-M4 – Intelligence Index und Kosten",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/minimax-m4",
+          "datum": "2026-12-05",
+          "primaer": true
+        },
+        {
+          "titel": "Modellübersicht mit Intelligence Index",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models",
+          "datum": "2026-12-06",
+          "primaer": true
+        },
+        {
+          "titel": "Minimax M4: Neues offenes Frontier-Modell aus China läuft auf Huawei-Chips",
+          "medium": "The Decoder",
+          "url": "https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/",
+          "datum": "2026-12-05",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Fakten zum Modell und zu den Kosten stammen aus The Decoder (Klasse B) und der Artificial-Analysis-Seite; Veröffentlichungsdatum 3. Dezember laut Artificial Analysis, der Bericht zu Gewichten/Tests datiert vom 5. Dezember.",
+      "vertiefung": {
+        "text": "Der Intelligence Index bündelt mehrere Tests zu einem Gesamtwert. Der Abstand zu den Spitzenmodellen von Anthropic und OpenAI beträgt laut Index noch 15–18 Punkte; bei den Kosten pro Aufgabe liegt M4 deutlich niedriger als Kimi K3.1 Pro.",
+        "links": [
+          {
+            "titel": "MiniMax-M4 – Intelligence Index und Kosten",
+            "medium": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/models/minimax-m4",
+            "datum": "2026-12-05",
+            "primaer": true
+          },
+          {
+            "titel": "Modellübersicht mit Intelligence Index",
+            "medium": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/models",
+            "datum": "2026-12-06",
+            "primaer": true
+          },
+          {
+            "titel": "Minimax M4: Neues offenes Frontier-Modell aus China läuft auf Huawei-Chips",
+            "medium": "The Decoder",
+            "url": "https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/",
+            "datum": "2026-12-05",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie schneidet MiniMax M4 im Artificial-Analysis-Intelligence-Index im Vergleich zu Kimi K3.1 Pro, Claude Fable 5.2 und GPT-6.2 Astra ab, und was ist an dem Modell neu?"
+      },
+      "modelle": [
+        "MiniMax M4",
+        "Kimi K3.1 Pro",
+        "Claude Fable 5.2",
+        "GPT-6.2 Astra"
+      ],
+      "benchmarks": {
+        "hersteller": [
+          {
+            "test": "Ausgabegeschwindigkeit auf Huawei 950DT vs. Kimi K3.1 auf Nvidia GB300 (bei 100 Token/s)",
+            "wert": "Dreifache Ausgabegeschwindigkeit laut Minimax (Herstellerangabe, nicht unabhängig geprüft)",
+            "modell": "MiniMax M4",
+            "quelle": "Minimax laut The Decoder",
+            "url": "https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/"
+          }
+        ],
+        "unabhaengig": [
+          {
+            "test": "Artificial Analysis Intelligence Index (Gesamtscore)",
+            "wert": "Claude Fable 5.2 (Max): 65 · GPT-6.2 Astra (Max): 62 · MiniMax M4: 47 · Kimi K3.1 Pro: 47",
+            "vorn": "Claude Fable 5.2",
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis (Testseite selbst)",
+            "url": "https://artificialanalysis.ai/models"
+          },
+          {
+            "test": "Kosten für einen kompletten Intelligence-Index-Lauf (niedriger = besser)",
+            "wert": "MiniMax M4: 1,74 $ · Kimi K3.1 Pro: 3,68 $ (laut The Decoder, für Fable 5.2 und GPT-6.2 Astra nicht verglichen)",
+            "vorn": "MiniMax M4",
+            "vergleich_mit": null,
+            "nur_eine_quelle": true,
+            "quelle": "Artificial Analysis (M4-Seite) / The Decoder",
+            "url": "https://artificialanalysis.ai/models/minimax-m4"
+          }
+        ],
+        "hinweis": "Direkter Vergleich nur zwischen M4 und Kimi K3.1 Pro (Gleichstand, 47 Punkte); die Spitzenmodelle liegen im Index deutlich vorn. Gewichte noch nicht veröffentlicht, Lizenz unbekannt."
+      },
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-06-ki_tech-05",
+      "bereich": "ki_tech",
+      "schlagzeile": "OpenAI und Anthropic beschleunigen Post-Quanten-Umstieg – Bitcoin fällt unter 42.000 Dollar",
+      "kurz": "OpenAI und Anthropic wollen bis Ende des ersten Halbjahrs 2027 auf Post-Quanten-Verschlüsselung wechseln, nachdem ihre Forscher Schwachstellen in Teilen heutiger Kryptografie fanden. Bitcoin fiel in der Woche um fast 30 % und zeitweise auf rund 41.000–42.000 Dollar.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-05",
+      "stand": "2026-12-06T07:00:00+01:00",
+      "hintergrund": "Die Firmen betonen laut Handelsblatt, die Schwachstellen seien keine unmittelbare Gefahr, sie meldeten sie der US-Regierung und veröffentlichen keine Details. Zusätzlich verstärken sie Schutzmaßnahmen, damit ihre Modelle keine neuen Angriffe auf Verschlüsselung entwickeln. Ähnliche Erklärungen kamen von Amazon, Cloudflare, Google, Microsoft und Oracle. Hintergrund ist eine NSA-Warnung vom 2./3. Dezember; laut dpa sieht die Behörde keine „unmittelbare und breite Bedrohung“. Handelsblatt führt den Kursrutsch bei Bitcoin auf diese Debatte zurück; der genaue Tiefstand wird unterschiedlich genannt (ca. 40.900 bis 41.900 Dollar).",
+      "warum_wichtig": "Wenn KI Schwächen in Verschlüsselung findet, betrifft das Banken, Staaten und Kryptowährungen gleichermaßen.",
+      "quellen": [
+        {
+          "titel": "OpenAI und Anthropic beschleunigen Wechsel zu Post-Quanten-Verschlüsselung",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-und-anthropic-beschleunigen-wechsel-zu-post-quanten-verschluesselung/100275362.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        },
+        {
+          "titel": "Bitcoin verliert weiter – und rutscht unter 42.000 Dollar",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-rutscht-zeitweise-unter-42.000-dollar/100275002.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        },
+        {
+          "titel": "Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 41.000 Dollar",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        },
+        {
+          "titel": "Risiken durch KI: NSA schlägt Alarm – schnell zu neuer Verschlüsselung wechseln",
+          "medium": "Stuttgarter Zeitung (dpa)",
+          "url": "https://www.stuttgarter-zeitung.de/politik/risiken-durch-ki-nsa-schlaegt-alarm-schnell-zu-neuer-verschluesselung-wechseln-79810780.html",
+          "datum": "2026-12-02",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Zwei Handelsblatt-Artikel und eine dpa-Meldung (Regionalzeitung, Klasse B); die Tiefstwerte des Bitcoin weichen zwischen den Artikeln ab. Lage entwickelt sich weiter.",
+      "vertiefung": {
+        "text": "Bereits am 4. Dezember war von theoretischen Lücken in Post-Quanten-Verfahren die Rede (Anthropic-KI). Die Kursangaben schwanken je nach Börse und Zeitpunkt; die Ursache des Kursrutsches ist eine Einschätzung von Marktbeobachtern, kein belegter Alleinauslöser.",
+        "links": [
+          {
+            "titel": "OpenAI und Anthropic beschleunigen Wechsel zu Post-Quanten-Verschlüsselung",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-und-anthropic-beschleunigen-wechsel-zu-post-quanten-verschluesselung/100275362.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          },
+          {
+            "titel": "Bitcoin verliert weiter – und rutscht unter 42.000 Dollar",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kryptowaehrung-bitcoin-verliert-weiter-und-rutscht-zeitweise-unter-42.000-dollar/100275002.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          },
+          {
+            "titel": "Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 41.000 Dollar",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/bitcoin-wie-sicher-ist-die-kryptowaehrung-wirklich/100275016.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Warum haben OpenAI und Anthropic im Dezember 2026 den Umstieg auf Post-Quanten-Kryptografie beschleunigt, und wie hängt das mit dem Bitcoin-Kursverfall zusammen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-06-welt-06",
+      "bereich": "welt",
+      "schlagzeile": "USA vollstrecken erste Militärhinrichtung seit 65 Jahren: Hasan durch Erschießungskommando",
+      "kurz": "Auf dem Stützpunkt Fort Hood in Texas wurde der frühere Armeepsychiater Nidal Hasan von einem Erschießungskommando aus 14 Freiwilligen hingerichtet. Er hatte 2009 dort 13 Menschen getötet.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-05",
+      "stand": "2026-12-06T07:00:00+01:00",
+      "hintergrund": "Hasan, 56, wurde 2013 von einem Militärgericht zum Tode verurteilt. Der Supreme Court lehnte rund zehn Minuten vor dem Termin einen letzten Eilantrag ab. Dutzende Überlebende und Angehörige sahen zu. Die Trump-Regierung hatte zunächst eine Live-Übertragung geplant und sie nach überparteilicher Kritik abgesagt. Laut Handelsblatt wirkt die Formulierung „erste Militärhinrichtung seit 65 Jahren“ nicht ganz mit der Aussage „erste durch Erschießungskommando seit dem Zweiten Weltkrieg“ vereinbar.",
+      "warum_wichtig": "Die Vollstreckung ist ein seltener Schritt in den USA und entfacht erneut die Debatte über die Todesstrafe.",
+      "quellen": [
+        {
+          "titel": "Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/hinrichtung-militaer-usa-fort-hood-100.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        },
+        {
+          "titel": "Erschießungskommando des US-Militärs richtet Attentäter hin",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/todesstrafe-erschiessungskommando-des-us-militaers-richtet-attentaeter-hin/100275254.html",
+          "datum": "2026-12-06",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Quellen weichen leicht bei der Zahl der Opfer ab: ZDFheute nennt 13 Tote und 32 Verletzte, Handelsblatt 12 Soldaten und einen Zivilisten (ebenfalls 13).",
+      "vertiefung": {
+        "text": "Die Todesstrafe ist in über zwei Dutzend US-Bundesstaaten legal; laut Pew Research Center unterstützen 66 % der US-Erwachsenen sie bei Mord.",
+        "links": [
+          {
+            "titel": "Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/hinrichtung-militaer-usa-fort-hood-100.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          },
+          {
+            "titel": "Erschießungskommando des US-Militärs richtet Attentäter hin",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/politik/international/todesstrafe-erschiessungskommando-des-us-militaers-richtet-attentaeter-hin/100275254.html",
+            "datum": "2026-12-06",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was ist über die Hinrichtung von Nidal Hasan in Fort Hood im Dezember 2026 und die Hintergründe des Falls bekannt?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-06-welt-07",
+      "bereich": "welt",
+      "schlagzeile": "Explosion im russischen Atomforschungszentrum Sarow: mindestens fünf Tote, keine erhöhte Strahlung gemeldet",
+      "kurz": "Im Forschungszentrum Sarow (Gebiet Nischni Nowgorod) explodierte am 3. Dezember laut russischen Behörden eine Pulverladung in einer Anlage für konventionelle Munition; mindestens fünf Mitarbeiter starben. Außerhalb Russlands wurden laut ZDFheute bis Samstag keine ungewöhnlichen Strahlenwerte gemessen.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-04",
+      "stand": "2026-12-06T07:00:00+01:00",
+      "hintergrund": "Der Vorfall wurde am 4. Dezember bekannt. Russlands Zivilschutz und der Kreml bestätigten die Todesfälle, Rosatom und die Behörden sprechen von keiner Gefahr für Bevölkerung und Umwelt. Das Bundesumweltministerium sieht keine Hinweise auf freigesetzte Radioaktivität; die IAEA bat Russland um Informationen. In der Region gab es nachts Drohnenangriffe; Selenskyj sagte, ukrainische Kräfte seien für Sarow nicht verantwortlich, ein Drohnenzusammenhang ist nicht belegt. Unabhängige Informationen und Bilder fehlen, Satellitenbilder sind wegen Wolken eingeschränkt.",
+      "warum_wichtig": "Sarow ist das Zentrum der russischen Kernwaffenforschung; Unfälle dort sind sicherheitspolitisch und strahlenschutzrelevant.",
+      "quellen": [
+        {
+          "titel": "Russisches Atomzentrum: Keine Anzeichen für weitere Gefahr",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Klasse-A-Quelle (ZDFheute, selbst gestützt auf dpa, AFP, KNA); russische Angaben (TASS, Rosatom, Kreml) sind Behördenaussagen und nicht unabhängig bestätigt.",
+      "vertiefung": {
+        "text": "Sarow (früher Arzamas-16) ist eine geschlossene Stadt, in der die Sowjetunion ihre erste Atombombe entwickelte. Die Angaben zu Ursache und Opfern stammen großteils von russischen Behörden und Staatsmedien (TASS) und sind unabhängig nicht überprüfbar.",
+        "links": [
+          {
+            "titel": "Russisches Atomzentrum: Keine Anzeichen für weitere Gefahr",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was ist über die Explosion im russischen Forschungszentrum Sarow im Dezember 2026 bekannt, und gibt es Hinweise auf Radioaktivität?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-06-sport-08",
+      "bereich": "sport",
+      "schlagzeile": "Michael Mronz neuer DOSB-Präsident – 413 zu 92 Stimmen gegen Engelhardt",
+      "kurz": "Die DOSB-Mitgliederversammlung in Frankfurt hat den Sportmanager Michael Mronz (59) mit 413 zu 92 Stimmen zum Präsidenten gewählt. Er folgt auf Thomas Weikert und soll vor allem Olympische Spiele nach Deutschland holen.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-05",
+      "stand": "2026-12-06T07:00:00+01:00",
+      "hintergrund": "Mronz setzte sich gegen Martin Engelhardt durch; die Amtszeit beträgt vier Jahre. Der Kölner war an Großveranstaltungen wie dem CHIO Aachen, einer Leichtathletik-WM, dem America's Cup und den BMW Open beteiligt und hat Rollen im IOC und im DOSB-Präsidium. Zentrales Ziel ist eine deutsche Olympia-Bewerbung; im Gespräch sind München und Sommerspiele 2040. Handelsblatt nennt die Stimmenzahlen, ZDFheute berichtet zusätzlich über seine erwartete Rolle als „Sport-Außenminister“.",
+      "warum_wichtig": "Die Wahl bestimmt, wer den deutschen Sport in der Debatte um eine Olympia-Bewerbung nach außen vertritt.",
+      "quellen": [
+        {
+          "titel": "Michael Mronz ist der neue DOSB-Präsident",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/dosb-wahl-sportbund-praesident-michael-mronz-wahl-100.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        },
+        {
+          "titel": "Der Traum von „Mister Olympia“ – Michael Mronz ist neuer Chef des Deutschen Olympischen Sportbunds",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/michael-mronz-der-traum-von-mister-olympia/100273578.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Stimmenzahlen (413:92) nennt nur Handelsblatt; ZDFheute bestätigt Wahl und Gegenkandidat.",
+      "vertiefung": {
+        "text": "Der DOSB ist der Dachverband des deutschen Sports mit 103 Mitgliedsorganisationen. Die Abstimmung ist öffentlich dokumentiert; die Bewerbung selbst ist noch nicht beschlossen.",
+        "links": [
+          {
+            "titel": "Michael Mronz ist der neue DOSB-Präsident",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/dosb-wahl-sportbund-praesident-michael-mronz-wahl-100.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          },
+          {
+            "titel": "Der Traum von „Mister Olympia“ – Michael Mronz ist neuer Chef des Deutschen Olympischen Sportbunds",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/politik/deutschland/michael-mronz-der-traum-von-mister-olympia/100273578.html",
+            "datum": "2026-12-05",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wer ist Michael Mronz, und welche Pläne hat er als neuer DOSB-Präsident im Dezember 2026 für eine deutsche Olympia-Bewerbung?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-06-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "OECD: Deutschland wächst 2026 und 2027 nur um 1,0 %",
+      "text": "Die OECD erwartet für Deutschland laut Handelsblatt (Stand 4. Dezember 2026) ein BIP-Wachstum von 1,0 % in 2026 und 2027 sowie 1,1 % in 2028 (arbeitstäglich bereinigt). Im September lag die Prognose für 2026 und 2027 noch bei je 1,1 %.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "OECD senkt Wachstumsprognosen für Deutschland",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-oecd-senkt-wachstumsprognosen-fuer-deutschland/100275066.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-fact-02",
+      "art": "aktuell",
+      "thema": "KI & Tech",
+      "titel": "TSMC: weitere 100 Mrd. Dollar für die USA",
+      "text": "TSMC-Chef C.C. Wei kündigte am 4. Dezember 2026 beim Spatenstich in Phoenix (Arizona) weitere 100 Mrd. Dollar US-Investitionen an. Die Gesamtinvestition in den USA steigt laut Handelsblatt auf 365 Mrd. Dollar.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "TSMC investiert weitere 100 Milliarden Dollar in den USA",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/tech-tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa/100275239.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-fact-03",
+      "art": "zeitlos",
+      "thema": "KI & Tech",
+      "titel": "Drei NIST-Standards für Post-Quanten-Verschlüsselung",
+      "text": "Das US-Institut NIST veröffentlichte am 13. August 2024 die ersten drei fertigen Standards gegen künftige Quantenangriffe: FIPS 203 (ML-KEM, Schlüsselaustausch), FIPS 204 (ML-DSA, digitale Signaturen) und FIPS 205 (SLH-DSA, Signatur-Reserve mit anderem mathematischem Ansatz).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+          "medium": "NIST",
+          "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+          "datum": "2024-08-13",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-06-extra-01",
+      "art": "aktuell",
+      "thema": "KI & Tech",
+      "titel": "Nvidia verschiebt Quartalsbericht, Aktie fällt 8 %",
+      "text": "Nvidia reicht seinen Quartalsbericht wegen interner Untersuchungen zu Chef Jensen Huang später ein (innerhalb einer fünftägigen Frist). Die Aktie fiel am 4. Dezember 2026 im regulären US-Handel um 8 %, nachbörslich um weitere 2 %.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Nvidia verschiebt Quartalsbericht wegen Untersuchung gegen Chef Huang",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/tech-nvidia-verschiebt-quartalsbericht-wegen-untersuchung-gegen-chef-huang/100275248.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-extra-02",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Anthropic wird am 21. Dezember in den Nasdaq 100 aufgenommen",
+      "text": "Nasdaq gab am 3. Dezember 2026 (Ortszeit) bekannt, dass Anthropic, das im November 2026 an die Börse ging, ab 21. Dezember im Nasdaq 100 geführt wird. SpaceX' Aktie fiel bei der Aufnahme im Juli um knapp 7 %.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "KI-Firma Anthropic rückt in Nasdaq 100 auf",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-ki-firma-anthropic-rueckt-in-nasdaq-100-auf/100274952.html",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-extra-03",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "IW: Wachstum 2027 nur 1 %, Inflation knapp 3 %",
+      "text": "Das IW erwartet für 2027 ein BIP-Wachstum von 1 % (2026: 1,2 %) und eine Inflationsrate von knapp 3 % (2026: 2,7 %). Die Hälfte des Wachstums soll von Staatskonsum und öffentlichen Investitionen kommen (Stand 5. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "IW erwartet nur schwaches Wirtschaftswachstum 2027",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-iw-erwartet-nur-schwaches-wirtschaftswachstum-2027/100275293.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-extra-04",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "RB Leipzig verliert erste Heimpartie der Saison 1:3 gegen Mainz",
+      "text": "Am 5. Dezember 2026 unterlag Leipzig Mainz 05 mit 1:3, drei Tage nach dem 5:4 n. V. im DFB-Pokal gegen Leverkusen. Trainer Martín Demichelis hatte acht Änderungen in der Startelf vorgenommen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Mainz beendet Leipziger Heimserie",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-rb-leipzig-mainz-05-12-spieltag-26-27-100.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-extra-05",
+      "art": "aktuell",
+      "thema": "Körper & Recht",
+      "titel": "EGMR: Pushbacks an Belarus-Grenze unter Bedingungen zulässig",
+      "text": "Die Große Kammer des Europäischen Gerichtshofs für Menschenrechte entschied in Verfahren gegen Polen, Litauen und Lettland, dass Zurückweisungen bei gezielter Instrumentalisierung von Migranten durch Belarus in engen Grenzen zulässig sein können (berichtet am 5. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Pushbacks: Was sich durch die EGMR-Urteile ändert",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/pushbacks-eu-aussengrenze-in-ausnahmen-zulaessig-100.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-intelligence-index-artificial-analysis",
+    "wort": "Intelligence Index (Artificial Analysis)",
+    "erklaerung": "Ein Gesamtwert, mit dem die unabhängige Testseite Artificial Analysis KI-Modelle vergleicht: Mehrere Tests werden zu einer Punktzahl zusammengefasst. Je höher der Wert, desto besser schneidet das Modell insgesamt ab; MiniMax M4 kommt auf 47 Punkte.",
+    "meldung_id": "2026-12-06-ki_tech-04",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "MiniMax-M4 – Intelligence Index und Kosten",
+        "medium": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/minimax-m4",
+        "datum": "2026-12-05",
+        "primaer": true
+      }
+    ]
+  }
+}
