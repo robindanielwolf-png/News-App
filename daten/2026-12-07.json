@@ -1,0 +1,454 @@
+{
+  "version": 2,
+  "datum": "2026-12-07",
+  "erstellt_um": "2026-12-07T07:00:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-07-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Sachsen-Anhalt: Ministerpräsidentenwahl am Dienstag – CDU soll Zieschang aufstellen",
+      "kurz": "Am 8. Dezember wählt der Landtag in Magdeburg den Ministerpräsidenten. AfD-Kandidat Ulrich Siegmund braucht 42 Stimmen, die AfD hat 39 von 83 Sitzen. Laut dpa-Bericht soll die CDU Innenministerin Tamara Zieschang aufstellen.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-06",
+      "stand": "2026-12-07T07:00:00+01:00",
+      "hintergrund": "Der Landtag hat 83 Sitze: AfD 39, CDU 15, SPD 8, Grüne 8, Linke 8, BSW 5. In den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten genügt die einfache Mehrheit der abgegebenen Stimmen (Enthaltungen zählen nicht, bei 39:39 ist niemand gewählt). Das BSW will sich enthalten, die CDU-Fraktion wollte den Saal im ersten Wahlgang verlassen, dagegen wächst Widerstand. SPD und Grüne unterstützen Petra Grimm-Benne, die Linke stellt Eva von Angern auf. Die Grünen haben vor dem Landesverfassungsgericht gegen das Stimmzettel-Design geklagt (Entscheidung für 7. Dezember erwartet).",
+      "warum_wichtig": "Es wäre der erste AfD-Ministerpräsident in Deutschland; das Ergebnis beeinflusst die Debatte über den Umgang der CDU mit der AfD.",
+      "quellen": [
+        {
+          "titel": "Sachsen-Anhalt: CDU schickt Zieschang ins Rennen – Wahl am Dienstag",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-cdu-zieschang-wahl-ministerpraesidentin-100.html",
+          "datum": "2026-12-06",
+          "primaer": false
+        },
+        {
+          "titel": "AfD in Sachsen-Anhalt: Fakten zur Wahl des Ministerpräsidenten",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html",
+          "datum": "2026-12-06",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Beide Quellen stammen von ZDFheute, daher nicht unabhängig. Die CDU-Kandidatur Zieschangs ist bislang nur berichtet (dpa, CDU-Kreise) und von CDU-Landeschef Sepp Müller nicht bestätigt. Die Wahl steht noch bevor.",
+      "vertiefung": {
+        "text": "Nach einem gescheiterten ersten Wahlgang muss der zweite binnen sieben Tagen folgen. Scheitert auch er, kann der Landtag mit 42 Stimmen über seine Auflösung abstimmen; sonst folgt ein dritter Wahlgang. Bis zur Wahl bleibt die Regierung unter Sven Schulze geschäftsführend im Amt.",
+        "links": [
+          {
+            "titel": "AfD in Sachsen-Anhalt: Fakten zur Wahl des Ministerpräsidenten",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html",
+            "datum": "2026-12-06",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie läuft die Wahl des Ministerpräsidenten in Sachsen-Anhalt am 8. Dezember 2026 ab, welche Mehrheiten braucht AfD-Kandidat Ulrich Siegmund und was passiert, wenn kein Wahlgang erfolgreich ist?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-07-wirtschaft-02",
+      "bereich": "wirtschaft",
+      "schlagzeile": "SIPRI: Rüstungsindustrie erreicht Rekordumsatz von 766 Mrd. Dollar",
+      "kurz": "Die 100 größten Rüstungskonzerne setzten 2025 laut neuem SIPRI-Bericht 766 Mrd. US-Dollar mit Waffen und Militärdienstleistungen um – ein Rekord. Europas Firmen wuchsen um 13 % auf 182 Mrd., Russlands um 21 % auf 45,5 Mrd. Dollar.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-07",
+      "stand": "2026-12-07T07:00:00+01:00",
+      "hintergrund": "Die 38 US-Firmen im Ranking steigerten den Umsatz um 3,6 % auf 352 Mrd. Dollar, ihr Weltmarktanteil sank leicht. Alle 27 europäischen Firmen wuchsen; mindestens 15 haben Produktionsausbau begonnen oder angekündigt. Anduril und Palantir (beide auf Militär-KI spezialisiert) kamen erstmals in die Top 100 und wuchsen am stärksten. Als Treiber nennt SIPRI den Krieg in der Ukraine sowie Konflikte im Nahen Osten und in Asien. Im Vorjahresbericht (Daten 2024) lag die Summe bei 679 Mrd. Dollar.",
+      "warum_wichtig": "Die Zahlen zeigen, wie stark Staaten ihre Rüstungsausgaben in Aufträge für Unternehmen übersetzen – auch für Börsen und Industriepolitik relevant.",
+      "quellen": [
+        {
+          "titel": "Die Welt im Aufrüstungsrausch: Rekord bei Umsätzen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/sipri-bericht-rekord-ruestungsindustrie-umsaetze-deutschland-welt-100.html",
+          "datum": "2026-12-07",
+          "primaer": false
+        },
+        {
+          "titel": "SIPRI Top 100 arms producers see combined revenues surge (Vorjahresbericht, Daten 2024)",
+          "medium": "SIPRI",
+          "url": "https://www.sipri.org/media/press-release/2025/sipri-top-100-arms-producers-see-combined-revenues-surge-states-rush-modernize-and-expand-arsenals",
+          "datum": "2025-12-01",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Die Zahlen für 2025 stammen aus dem ZDFheute-Bericht über die neuen SIPRI-Daten; der SIPRI-Bericht selbst war nicht abrufbar. Der SIPRI-Link belegt nur den Vorjahreswert (2024).",
+      "vertiefung": {
+        "text": "SIPRI veröffentlicht die Liste jährlich. Seit 2022 steigen die Umsätze der Branche stark. Europa will unabhängiger von US-Waffen werden, ist aber bei Systemen wie F-35 und Luftabwehr weiter abhängig; Deutschland erhielt im September 2026 seinen ersten F-35.",
+        "links": [
+          {
+            "titel": "SIPRI Top 100 arms producers see combined revenues surge (Vorjahresbericht, Daten 2024)",
+            "medium": "SIPRI",
+            "url": "https://www.sipri.org/media/press-release/2025/sipri-top-100-arms-producers-see-combined-revenues-surge-states-rush-modernize-and-expand-arsenals",
+            "datum": "2025-12-01",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Was zeigt der neue SIPRI-Bericht vom Dezember 2026 zu den 100 größten Rüstungskonzernen der Welt, welche Rolle spielen Europa, Russland und Firmen wie Anduril und Palantir?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-07-ki_tech-03",
+      "bereich": "ki_tech",
+      "schlagzeile": "Bitcoin fällt unter 42.000 Dollar – Auslöser sind NSA-Warnung und KI-Kryptografie-Sorgen",
+      "kurz": "Bitcoin fiel in der Nacht zum 5. Dezember kurz unter 42.000 US-Dollar und erholte sich auf rund 44.800. Auslöser ist laut Berichten eine NSA-Warnung zu KI-Entdeckungen, die einzelne Verschlüsselungsverfahren betreffen.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-05",
+      "stand": "2026-12-07T07:00:00+01:00",
+      "hintergrund": "Am 2. Dezember sprach die NSA von einer „erheblichen Bedrohung“ und forderte Betreiber von Sicherheitssystemen auf, den Umstieg auf Post-Quanten-Kryptografie zu beschleunigen. Eine gemeinsame Erklärung von NSA, Weißem Haus (Cyberbüro) und CISA nennt die Fortschritte dagegen keine „unmittelbare und breite Bedrohung“. Laut Euronews fiel Bitcoin am 3. Dezember um rund 12 % auf etwa 51.600 Dollar; mehr als 1 Mrd. Dollar an gehebelten Positionen wurden liquidiert. Das Rekordhoch lag im Oktober 2025 über 126.000 Dollar; 2026 hat Bitcoin fast die Hälfte seines Werts verloren. Binance legte ein 10-Mio.-Dollar-Programm gegen KI-Risiken auf.",
+      "warum_wichtig": "Der Kurssturz zeigt, wie stark KI-Fortschritte in der Kryptografie inzwischen Finanzmärkte bewegen.",
+      "quellen": [
+        {
+          "titel": "Bitcoin unter 42.000 Dollar: „Absolute Ausverkaufsstimmung“",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/bitcoin-finanzmarkt-kryptowaehrung-verfall-auswirkung-100.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        },
+        {
+          "titel": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography",
+          "medium": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
+          "datum": "2026-12-03",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Kursangaben sind Momentaufnahmen und ändern sich stark; ZDFheute nennt das Tief unter 42.000 Dollar (5. Dezember), Euronews rund 51.600 Dollar (3. Dezember) – unterschiedliche Zeitpunkte, kein Widerspruch. Euronews zählt als ergänzende Quelle.",
+      "vertiefung": {
+        "text": "Anthropic hatte wenige Tage zuvor Forschung zu einem theoretischen Angriff auf die Mathematik hinter zwei Post-Quanten-Standards veröffentlicht und erklärt, dies habe keine praktischen Folgen für heutige Systeme. Anthropic und OpenAI unterstützten laut Euronews zudem die Post-Quanten-Leitlinien der US-Regierung.",
+        "links": [
+          {
+            "titel": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography",
+            "medium": "Euronews",
+            "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
+            "datum": "2026-12-03",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Warum ist Bitcoin Anfang Dezember 2026 nach einer NSA-Warnung zu KI und Kryptografie eingebrochen, und was sagen NSA, CISA und Experten zur tatsächlichen Gefahr für Bitcoin?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-07-welt-04",
+      "bereich": "welt",
+      "schlagzeile": "Eisenkot meldet Regierungsbildung – Minderheitsregierung ohne gesicherte Mehrheit",
+      "kurz": "Gadi Eisenkot hat Präsident Herzog kurz vor Fristende mitgeteilt, eine Regierung gebildet zu haben. Seine Koalition kommt auf knapp 50 von 120 Sitzen; für die Vertrauensabstimmung braucht er 61 Stimmen oder Enthaltungen.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-06",
+      "stand": "2026-12-07T07:00:00+01:00",
+      "hintergrund": "Eisenkot (Jaschar) führt eine Minderheitsregierung aus Jaschar, Israel Beitenu, Demokraten und Lapids Partei. Laut Times of Israel unterstützt Raam sie von außen, die Gemeinsame Liste würde sie notfalls stützen; die Haredi-Partei UTJ ist nicht dabei. Die Knesset muss binnen sieben Tagen nach der Mitteilung im Plenum abstimmen, eine einfache Mehrheit genügt. Herzog hatte Eisenkot am 8. November beauftragt. Netanjahus Block kritisiert die Zusammenarbeit mit Parteien, die er als „Terror-Unterstützer“ bezeichnet.",
+      "warum_wichtig": "Gelingt die Vertrauensabstimmung, endet die Amtszeit Netanjahus als Regierungschef.",
+      "quellen": [
+        {
+          "titel": "Eisenkot will Israel mit Minderheitsregierung führen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/eisenkot-minderheitsregierung-netanjahu-israel-nahost-100.html",
+          "datum": "2026-12-06",
+          "primaer": false
+        },
+        {
+          "titel": "With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu",
+          "medium": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
+          "datum": "2026-12-06",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Sitzzahlen der Koalition weichen ab (ZDFheute: knapp 50; Times of Israel: 47 plus Unterstützung von 19 arabischen Abgeordneten) – Zählweise, kein Widerspruch. Der Termin der Vertrauensabstimmung ist noch offen. Times of Israel zählt als ergänzende Quelle.",
+      "vertiefung": {
+        "text": "Bei der Wahl am 27. Oktober 2026 gab es keine klare Mehrheit. Eisenkot sagt, es gebe „keine Wahl“ als eine Notstandsregierung zu bilden und später zu erweitern. Scheitert er, könnte Israel laut Times of Israel neu wählen.",
+        "links": [
+          {
+            "titel": "Eisenkot will Israel mit Minderheitsregierung führen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/eisenkot-minderheitsregierung-netanjahu-israel-nahost-100.html",
+            "datum": "2026-12-06",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie ist die Lage nach Gadi Eisenkots Mitteilung vom 6. Dezember 2026, eine Minderheitsregierung gebildet zu haben, und welche Hürden hat die Vertrauensabstimmung in der Knesset?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-07-welt-05",
+      "bereich": "welt",
+      "schlagzeile": "Israel tötet Hamas-Militärchef Nafez Sabih bei Luftangriff in Gaza-Stadt",
+      "kurz": "Israel hat nach eigenen Angaben am 6. Dezember den Chef des militärischen Hamas-Arms im Gazastreifen, Nafez Sabih, bei einem Luftangriff getötet. Hamas bestätigte seinen Tod; die Zahl weiterer Toter wird unterschiedlich angegeben.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-06",
+      "stand": "2026-12-07T07:00:00+01:00",
+      "hintergrund": "Der Angriff traf gegen 5 Uhr eine Wohnung in einem Hochhaus in Gaza-Stadt. Hamas bestätigte den Tod Sabihs und dreier weiterer Kämpfer; die palästinensische Agentur Wafa meldet sechs Tote und zehn Verletzte, darunter Frauen und Kinder. Armee und Shin Bet nannten Sabih ein Hindernis für die Entwaffnung der Hamas. Netanjahu und Verteidigungsminister Katz kündigten an, mit allen Hamas-Anführern „abzurechnen“. Sabih war nach Angaben der Times of Israel seit etwa sechs Monaten im Amt.",
+      "warum_wichtig": "Der Angriff belastet die seit Oktober 2025 geltende Waffenruhe, die beide Seiten sich gegenseitig vorwerfen zu verletzen.",
+      "quellen": [
+        {
+          "titel": "Israel: Militärchef der Hamas in Gaza getötet",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/gazastreifen-hamas-militaerchef-israel-nahost-100.html",
+          "datum": "2026-12-06",
+          "primaer": false
+        },
+        {
+          "titel": "Israel says it killed latest chief of Hamas military wing in Gaza City strike",
+          "medium": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/",
+          "datum": "2026-12-06",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Opferzahlen weichen ab (Wafa/ZDFheute: sechs Tote; Times of Israel nennt im Text vier Tote, in der Überschrift sechs laut palästinensischen Medien). Zahlen sind Angaben der Konfliktparteien.",
+      "vertiefung": {
+        "text": "Israel greift Gaza laut ZDFheute seit der von den USA vermittelten Waffenruhe im Oktober 2025 fast täglich an. Der Beauftragte des Friedensrats, Nickolay Mladenov, forderte vor dem UN-Sicherheitsrat ein Ende der Angriffe.",
+        "links": [
+          {
+            "titel": "Israel says it killed latest chief of Hamas military wing in Gaza City strike",
+            "medium": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/",
+            "datum": "2026-12-06",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was ist über die Tötung des Hamas-Militärchefs Nafez Sabih am 6. Dezember 2026 bekannt und wie wirkt sich der Angriff auf die Waffenruhe im Gazastreifen aus?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-07-sport-06",
+      "bereich": "sport",
+      "schlagzeile": "Revierderby: Dortmund gewinnt 1:0 auf Schalke, Guirassy trifft",
+      "kurz": "Borussia Dortmund hat das 101. Revierderby bei Schalke 04 mit 1:0 gewonnen. Serhou Guirassy traf in der 19. Minute nach Vorlage von Maximilian Beier.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-06",
+      "stand": "2026-12-07T07:00:00+01:00",
+      "hintergrund": "Dortmund führte zur Pause 1:0; Schalkes einziger nennenswerter Schuss in Halbzeit eins war ein Freistoß von Adil Aouchiche. In der 82. Minute traf Hee-Chan Hwang den Pfosten, Torwart Gregor Kobel hielt später gegen Karaman. Schalke blieb im zehnten Pflichtspiel in Folge ohne Sieg. Vor dem Spiel durchbrachen Dortmunder Ultras eine Ordnerkette, laut Polizei gab es fünf Verletzte, darunter ein Ordner.",
+      "warum_wichtig": "Das Derby ist eines der meistbeachteten Spiele der Bundesliga-Saison.",
+      "quellen": [
+        {
+          "titel": "Blasse Dortmunder gewinnen auf Schalke",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html",
+          "datum": "2026-12-06",
+          "primaer": false
+        },
+        {
+          "titel": "Bundesliga: Nachrichten – Revierderby, Dortmund gewinnt auf Schalke",
+          "medium": "bundesliga.com",
+          "url": "https://www.bundesliga.com/de/bundesliga/news",
+          "datum": "2026-12-06",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Das genaue Ergebnis und die Torschützen stammen aus ZDFheute; die Bundesliga-Seite bestätigt nur den Dortmunder Sieg und Guirassy als Entscheidenden (Teaser).",
+      "vertiefung": {
+        "text": "Es war das 101. Revierderby. Schalke steht laut ZDFheute auf einem Relegationsplatz und ist seit zehn Pflichtspielen ohne Sieg.",
+        "links": [
+          {
+            "titel": "Blasse Dortmunder gewinnen auf Schalke",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html",
+            "datum": "2026-12-06",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie verlief das Revierderby Schalke gegen Dortmund am 6. Dezember 2026 und welche Vorfälle gab es vor dem Spiel?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-07-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Sachsen-Anhalt: Bei 39:39 im dritten Wahlgang ist niemand gewählt",
+      "text": "Im dritten Wahlgang der Ministerpräsidentenwahl genügt die einfache Mehrheit der abgegebenen Stimmen; Enthaltungen zählen nicht. Bei Stimmengleichheit (39:39) ist niemand gewählt (Stand 6. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "AfD in Sachsen-Anhalt: Fakten zur Wahl des Ministerpräsidenten",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html",
+          "datum": "2026-12-06",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-fact-02",
+      "art": "aktuell",
+      "thema": "KI & Tech",
+      "titel": "Bitcoin: seit Oktober 2025 fast zwei Drittel Verlust",
+      "text": "Bitcoin erreichte im Oktober 2025 über 126.000 Dollar. Nach dem Kurssturz auf unter 42.000 Dollar (5. Dezember 2026) ist der Kurs seitdem um etwa zwei Drittel gefallen und hat 2026 fast die Hälfte seines Werts verloren.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Bitcoin unter 42.000 Dollar: „Absolute Ausverkaufsstimmung“",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/bitcoin-finanzmarkt-kryptowaehrung-verfall-auswirkung-100.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-fact-03",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "Zirkelfinanzierung im KI-Boom",
+      "text": "Bei Zirkelfinanzierung investiert ein Chiphersteller wie Nvidia in KI-Labore, die das Geld für Rechenleistung ausgeben – bei Anbietern, die wiederum Nvidia-Chips nutzen. Versiegt die Finanzierung, kann der Kreislauf ins Stocken geraten. ZDFheute nennt das als eines von fünf Risiken für Anleger.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Nvidia und Co.: Fünf Risiken für Anleger im KI-Boom",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/ki-aktien-anleger-tipps-risiken-100.html",
+          "datum": "2026-11-26",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-07-extra-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Europas Rüstungsfirmen: +13 % auf 182 Mrd. Dollar",
+      "text": "Alle 27 europäischen Firmen in den SIPRI-Top-100 steigerten 2025 ihren Umsatz; zusammen um 13 % auf 182 Mrd. US-Dollar, knapp ein Viertel der Top-100-Umsätze.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Die Welt im Aufrüstungsrausch: Rekord bei Umsätzen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/sipri-bericht-rekord-ruestungsindustrie-umsaetze-deutschland-welt-100.html",
+          "datum": "2026-12-07",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-extra-02",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Russische Rüstungsfirmen: 45,5 Mrd. Dollar (+21 %)",
+      "text": "Die russischen Unternehmen in der SIPRI-Liste kamen 2025 auf 45,5 Mrd. US-Dollar, ein Plus von 21 %.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Die Welt im Aufrüstungsrausch: Rekord bei Umsätzen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/sipri-bericht-rekord-ruestungsindustrie-umsaetze-deutschland-welt-100.html",
+          "datum": "2026-12-07",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-extra-03",
+      "art": "aktuell",
+      "thema": "KI & Tech",
+      "titel": "Anduril und Palantir erstmals in den Top 100",
+      "text": "Die beiden auf Militär-KI spezialisierten Firmen Anduril Industries und Palantir Technologies kamen erstmals in die SIPRI-Liste und hatten das höchste Umsatzwachstum.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Die Welt im Aufrüstungsrausch: Rekord bei Umsätzen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/sipri-bericht-rekord-ruestungsindustrie-umsaetze-deutschland-welt-100.html",
+          "datum": "2026-12-07",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-extra-04",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Schalke: zehn Pflichtspiele ohne Sieg",
+      "text": "Nach dem 0:1 im Revierderby am 6. Dezember 2026 ist Schalke 04 seit zehn Pflichtspielen sieglos und steht laut ZDFheute auf einem Relegationsplatz.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Blasse Dortmunder gewinnen auf Schalke",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fussball-schalke-dortmund-derby-100.html",
+          "datum": "2026-12-06",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-extra-05",
+      "art": "aktuell",
+      "thema": "Körper & Recht",
+      "titel": "Knesset: 61 von 120 Stimmen für eine absolute Mehrheit",
+      "text": "Die Knesset hat 120 Sitze; eine absolute Mehrheit braucht 61. Eisenkots Koalition kommt laut ZDFheute auf knapp 50 Sitze und ist auf Unterstützung oder Enthaltungen angewiesen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Eisenkot will Israel mit Minderheitsregierung führen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/eisenkot-minderheitsregierung-netanjahu-israel-nahost-100.html",
+          "datum": "2026-12-06",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-minderheitsregierung",
+    "wort": "Minderheitsregierung",
+    "erklaerung": "Eine Regierung, deren Parteien im Parlament keine eigene Mehrheit haben. Sie kann trotzdem regieren, wenn andere Parteien sie dulden oder sich bei der Abstimmung enthalten.",
+    "meldung_id": "2026-12-07-welt-04",
+    "status": "bestaetigt",
+    "quellen": [
+      {
+        "titel": "Eisenkot will Israel mit Minderheitsregierung führen",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/ausland/eisenkot-minderheitsregierung-netanjahu-israel-nahost-100.html",
+        "datum": "2026-12-06",
+        "primaer": false
+      },
+      {
+        "titel": "With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu",
+        "medium": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
+        "datum": "2026-12-06",
+        "primaer": false
+      }
+    ]
+  }
+}
