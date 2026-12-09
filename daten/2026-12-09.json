@@ -1,0 +1,461 @@
+{
+  "version": 2,
+  "datum": "2026-12-09",
+  "erstellt_um": "2026-12-09T07:00:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-09-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Sachsen-Anhalt: Siegmund (AfD) im zweiten Wahlgang zum Ministerpräsidenten gewählt",
+      "kurz": "Der Landtag in Magdeburg hat am 8. Dezember Ulrich Siegmund (AfD) mit 44 Stimmen zum Ministerpräsidenten gewählt, zwei mehr als die nötigen 42. Die AfD hat 39 Sitze, fünf Stimmen kamen also von anderen Abgeordneten; wer das war, ist wegen der geheimen Wahl unbekannt.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-08",
+      "stand": "2026-12-09T07:00:00+01:00",
+      "hintergrund": "Es ist der erste AfD-Ministerpräsident in Deutschland. Der Landtag hat 83 Sitze (AfD 39, CDU 15, SPD, Grüne und Linke je 8, BSW 5). Bei der Vereidigung wurde Feueralarm ausgelöst, SPD-Abgeordnete drehten Siegmund den Rücken zu; vor dem Landtag demonstrierten laut ZDFheute 2.000 Menschen. Siegmund stellte noch am Nachmittag sein Kabinett vor, darunter die früheren CDU-Politiker Peter Kurth (Finanzminister) und Mike Mohring (Staatssekretär). Kanzler Merz kündigte an, Mohring aus der CDU ausschließen zu lassen.",
+      "warum_wichtig": "Nach der Wahl wird die Debatte über den Umgang der CDU mit der AfD und über ein mögliches AfD-Verbotsverfahren neu geführt.",
+      "quellen": [
+        {
+          "titel": "Saalverweise und Feueralarm: Die Siegmund-Wahl im Protokoll",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/siegmund-wahl-sachsen-anhalt-landtag-100.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        },
+        {
+          "titel": "Friedrich Merz: „Es bringt unsere Demokratie nicht um“",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-was-nun-siegmund-wahl-100.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        },
+        {
+          "titel": "Ulrich Siegmund von rechtsextremer AfD zum Ministerpräsidenten gewählt",
+          "medium": "Blick",
+          "url": "https://www.blick.ch/ausland/gewinnt-ulrich-siegmund-sachsen-anhalt-waehlt-ministerpraesidenten/2hwlbq6",
+          "datum": "2026-12-08",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Zahl 44 und der zweite Wahlgang stammen aus ZDFheute und Blick (dort mit Verweis auf Reuters); ZDFheute-Artikel sind untereinander nicht unabhängig. Wer die fünf zusätzlichen Stimmen abgab, ist nicht belegt – Vermutungen (CDU, BSW) sind unbestätigt.",
+      "vertiefung": {
+        "text": "Siegmund führt als Ministerpräsident die Landesregierung und nimmt an der Ministerpräsidentenkonferenz am 10. Dezember teil, Merz sagte, er werde dort wie jeder andere begrüßt. Bundespräsident Steinmeier gratulierte nicht, sondern erinnerte Siegmund schriftlich an seine Pflicht zur Verfassungstreue. Die Landes-AfD gilt als gesichert rechtsextrem. Reaktionen: Weidel sprach von einem historischen Tag, Pistorius hält ein Verbotsverfahren für überfällig, Söder fordert den Parteiaustritt jedes CDU-Mitglieds, das mitgewirkt hat.",
+        "links": [
+          {
+            "titel": "AfD-Ministerpräsident: So reagiert die Bundespolitik",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/afd-sachsen-anhalt-siegmund-reaktionen-berlin-100.html",
+            "datum": "2026-12-08",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Ulrich Siegmund (AfD) wurde am 8. Dezember 2026 im zweiten Wahlgang zum Ministerpräsidenten von Sachsen-Anhalt gewählt. Wie lief die Wahl ab, welche Mehrheiten waren nötig und welche politischen Folgen hat das für CDU und Bundesregierung?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-09-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Koalition verschiebt Rentenreform auf 2027",
+      "kurz": "Union und SPD vertagen die Entscheidung über die Rentenreform auf 2027; Kanzler Merz wollte sie vor Weihnachten beschließen. Grund ist vor allem der Streit, ob die Kapitalrente zusammen mit der Reform der „Rente mit 63“ entschieden wird.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-08",
+      "stand": "2026-12-09T07:00:00+01:00",
+      "hintergrund": "Die Junge Gruppe der Union wollte die Kapitalrente gemeinsam mit den Änderungen beim vorzeitigen Ruhestand beschließen; die Koalition einigte sich auf ein Gesamtpaket. SPD-Fraktionschef Miersch nennt das Vorhaben ein „Riesenprojekt“ und betont, die Reform sei nicht gestoppt. Unionsfraktionschef Frei sagt, ein gutes Ergebnis sei wichtiger als Tempo. Laut Regierungskreisen soll die Kapitalrente am 1. Januar 2028 starten. Die Rente mit 63 soll bleiben, der Vorruhestand aber schrittweise bis 2047 von zwei auf ein Jahr vor der Regelaltersgrenze schrumpfen.",
+      "warum_wichtig": "Die Reform betrifft Millionen Beschäftigte und Rentner; ZDF wertet die Verschiebung als weiteren Autoritätsverlust für Merz.",
+      "quellen": [
+        {
+          "titel": "Koalition verschiebt Rentenreform",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur ein Artikel (ZDFheute) wurde vollständig gelesen; Suchtreffer anderer Medien (z. B. cash-online) waren nur Ausschnitte und zählen nicht. Die Angaben zum Start der Kapitalrente stammen aus Regierungskreisen.",
+      "vertiefung": {
+        "text": "Eine Alterssicherungskommission hatte am 23. Juni 2026 33 Vorschläge vorgelegt. Laut ZDF-Politbarometer lehnen 69 Prozent die Abschaffung der abschlagsfreien Rente nach 45 Beitragsjahren ab, was zu monatelangen Verhandlungen führte.",
+        "links": [
+          {
+            "titel": "Koalition verschiebt Rentenreform",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html",
+            "datum": "2026-12-08",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Warum hat die schwarz-rote Koalition die Rentenreform am 8. Dezember 2026 auf 2027 verschoben, was ist bei der Kapitalrente und der Rente mit 63 geplant, und wie positionieren sich Union und SPD?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-09-wirtschaft-03",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Wall Street fällt: Nvidia und Tesla-SpaceX-Aus belasten Technologiewerte",
+      "kurz": "Die US-Börsen schlossen am Montag, 7. Dezember, im Minus: S&P 500 −1 % auf 7.222,54 Punkte, Nasdaq −1,5 % auf 23.826,04, Dow −0,7 % auf 50.420,61. Größter Belastungsfaktor im S&P 500 war Nvidia nach der verschobenen Vorlage des Quartalsberichts; Tesla beendete zudem die Gespräche mit SpaceX über eine Fusion.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-07",
+      "stand": "2026-12-09T07:00:00+01:00",
+      "hintergrund": "Der Kurs von Nvidia stand nach Berichten über eine Verzögerung des Quartalsberichts (Form 10-Q) unter Druck; Nvidia steckt zugleich im Skandal um Konzernchef Jensen Huang. Tesla hatte noch Ende November auf der Hauptversammlung von „Fortschritten“ in den Gesprächen mit SpaceX gesprochen. Die Fusion wäre laut der Quelle die größte der Geschichte gewesen. Der Ölpreis fiel, Bitcoin stabilisierte sich nach dem jüngsten Absturz. Seit Jahresbeginn liegt der S&P 500 noch 5,5 % im Plus.",
+      "warum_wichtig": "Nvidia gilt als Schwergewicht des KI-Booms; Rückschläge dort bewegen den gesamten Markt und damit auch Altersvorsorge und Fonds.",
+      "quellen": [
+        {
+          "titel": "How major US stock indexes fared Monday, 12/7/2026 (AP-Tabelle)",
+          "medium": "AP (via La Nación)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/",
+          "datum": "2026-12-07",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Zahlen stammen aus einer AP-Tabelle, veröffentlicht bei La Nación; eine zweite, voll gelesene Quelle fehlt. Gründe (Nvidia-Verzögerung, Tesla/SpaceX) nennt nur diese Quelle; Berichte über die Nvidia-Verzögerung selbst lagen nur als Suchausschnitt vor (Datum der Meldung dort 4. Dezember).",
+      "vertiefung": {
+        "text": "Die Indexstände sind Tagesschlusskurse. Die Angaben zu Nvidias Bericht und zur Tesla-Entscheidung sollten nach weiteren Bestätigungen (Nvidia/SEC, Tesla) geprüft werden.",
+        "links": [
+          {
+            "titel": "How major US stock indexes fared Monday, 12/7/2026 (AP-Tabelle)",
+            "medium": "AP (via La Nación)",
+            "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/",
+            "datum": "2026-12-07",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie haben die US-Börsen am 7. Dezember 2026 reagiert, welche Rolle spielten Nvidias verschobener Quartalsbericht und das Ende der Tesla-SpaceX-Fusionsgespräche, und was bedeutet das für Anleger?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-09-ki_tech-04",
+      "bereich": "ki_tech",
+      "schlagzeile": "Nvidia-Skandal: Chefjurist widerspricht Huang, Quartalsbericht verzögert",
+      "kurz": "Nvidias Chefjurist Tim Teter hat im US-Kongress laut Abgeordneten mehreren Aussagen von Konzernchef Jensen Huang widersprochen, beide unter Eid. Nvidia legte den Quartalsbericht zudem nicht wie geplant vor, was am 7. Dezember die Wall Street belastete.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-07",
+      "stand": "2026-12-09T07:00:00+01:00",
+      "hintergrund": "Huang trat Mitte November nach Bekanntwerden von Affären zurück und kehrte nach elf Tagen zurück. Eine Beziehung betraf eine Managerin des Kunden Megaspeed (Singapur), der im Verdacht steht, Nvidia-Chips unter Umgehung von US-Verboten nach China zu liefern. Teter sagte laut ZDFheute, er habe Huang über den Megaspeed-Lieferstopp „sofort“ informiert; Huang sagte, er habe erst später davon erfahren. Teters Befragung dauerte laut Al Jazeera neun Stunden, Huangs zwölf. Nvidia erklärte, Teters Antworten seien Teil des Engagements für Sicherheit; Nvidia nannte neue Schutzmaßnahmen.",
+      "warum_wichtig": "Der Fall zeigt, wie Compliance-Fragen bei einem der wertvollsten KI-Konzerne Börse und Exportkontrollen gegenüber China berühren.",
+      "quellen": [
+        {
+          "titel": "Nvidia-Chefjurist widerspricht Huang in wichtigen Punkten",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/nvidia-huang-chefjurist-widerspricht-megaspeed-100.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        },
+        {
+          "titel": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
+          "medium": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say",
+          "datum": "2026-12-03",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Aussagen Teters sind durch Abgeordnete wiedergegeben, das Protokoll wurde nicht eingesehen; Aktiendaten stammen aus Meldung wirtschaft-03. Teters Befragung war am 2. Dezember, Huangs Auftritt davor/danach laut Berichten uneinheitlich (ZDFheute nennt 3. Dezember, Al Jazeera 1. Dezember); das neue Ereignis vom 7. Dezember ist die Marktreaktion.",
+      "vertiefung": {
+        "text": "Am 17. Dezember steht laut Al Jazeera eine Befragung von Handelsminister Lutnick an. Im Raum stehen Fragen zu Exportkontrollen und zur möglichen Spionage-Verbindung zu China. Zu den Vorwürfen liegen bislang nur Aussagen vor Kongressausschüssen vor, keine Gerichtsentscheidung.",
+        "links": [
+          {
+            "titel": "Nvidia-Chefjurist widerspricht Huang in wichtigen Punkten",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/unternehmen/nvidia-huang-chefjurist-widerspricht-megaspeed-100.html",
+            "datum": "2026-12-08",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was hat Nvidias Chefjurist Tim Teter im Dezember 2026 im US-Kongress ausgesagt, wo widerspricht er Konzernchef Jensen Huang, und was bedeutet die verzögerte Vorlage des Quartalsberichts für Nvidia?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-09-welt-05",
+      "bereich": "welt",
+      "schlagzeile": "Trump droht bei US-Shutdown mit Truppenabzug und Stopp der Ukraine-Hilfe",
+      "kurz": "US-Präsident Trump hat am 7. Dezember gedroht, bei einem Shutdown Truppen aus Europa, Asien und Afrika abzuziehen und keine Auslandshilfe mehr zu leisten, auch nicht für die Ukraine. Die Finanzierung läuft laut Euronews am 11. Dezember aus. Selenskyj warnte vor einem Abzug.",
+      "status": "bestaetigt",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-07",
+      "stand": "2026-12-09T07:00:00+01:00",
+      "hintergrund": "Trump schrieb auf Truth Social: „If the Democrats force a Shutdown, we will be forced to move our Troops“. Die Demokraten, die laut Euronews die Zwischenwahlen im November gewonnen haben, nutzen das Finanzierungsgesetz als Druckmittel wegen des Iran-Kriegs. Trump nannte es „ironisch“, dass der Kongress der Ukraine Waffen gebe, aber nicht sein Verteidigungsbudget stütze. Selenskyj sagte am 8. Dezember, US-Truppen in Europa seien für die Abschreckung Russlands wichtig. US-Gesandter Kushner kündigte laut ZDFheute-Ticker für die kommenden Tage Gespräche in Brüssel über Sicherheitsvereinbarungen nach dem Krieg an.",
+      "warum_wichtig": "Die Drohung betrifft die Sicherheitsarchitektur Europas und die Unterstützung der Ukraine; ob sie umgesetzt würde, ist unklar.",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg im Liveticker",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        },
+        {
+          "titel": "Trump threatens troop and Ukraine cuts if US government shuts down",
+          "medium": "Euronews",
+          "url": "https://euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
+          "datum": "2026-12-07",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Der genaue Ablauf der Haushaltsfrist (11. oder 12. Dezember) wird in Berichten uneinheitlich angegeben; die Drohung selbst stammt von Trump (Truth Social). Medwedews Zahl zu Vertragssoldaten im Ticker ist eine nicht überprüfbare Behauptung und nicht verwendet.",
+      "vertiefung": {
+        "text": "Das Pentagon überprüft laut Euronews die US-Truppenpräsenz in Europa; NATO-Verbündete warten auf das Ergebnis. Die Drohung kommt kurz nach Selenskyjs Besuch in London. Eine tatsächliche Verlegung hängt von Kongress und Pentagon ab.",
+        "links": [
+          {
+            "titel": "Selenskyj: Russland so schwach wie seit Jahren nicht",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/selenskyj-schwaeche-russland-ukraine-krieg-100.html",
+            "datum": "2026-12-07",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Was hat Trump am 7. Dezember 2026 für den Fall eines US-Shutdowns angedroht, wie realistisch ist ein Abzug von US-Truppen aus Europa und welche Folgen hätte ein Stopp der Ukraine-Hilfe?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-09-sport-06",
+      "bereich": "sport",
+      "schlagzeile": "Champions League: Bayern verliert zu Hause 3:5 gegen Slavia Prag",
+      "kurz": "Der FC Bayern hat am 8. Dezember sein Heimspiel gegen Slavia Prag 3:5 (1:3) verloren. Es ist die zweite Niederlage in Serie und die erste Heimniederlage in der Ligaphase seit Dezember 2013.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-08",
+      "stand": "2026-12-09T07:00:00+01:00",
+      "hintergrund": "Tore für Bayern: Ito (5.), Karl (49.), Olise (76.); für Slavia: Jurasek (19., 45.+1), Kubiak (40., 64.), Suleiman (78.). Bayern hat nach sechs Spielen sechs Punkte, die direkte Qualifikation fürs Achtelfinale ist laut ZDFheute minimal wahrscheinlich; für einen Playoff-Platz braucht das Team mindestens einen Sieg aus den Spielen bei Manchester United (20. Januar) und gegen Betis Sevilla (27. Januar). Vorher hatte Bayern 1:2 bei Lille verloren. Trainer Kompany sagte, das Team habe in allen Bereichen nicht genügt.",
+      "warum_wichtig": "Das Ergebnis gefährdet Bayerns Platz unter den besten acht der Ligaphase und damit den direkten Einzug ins Achtelfinale.",
+      "quellen": [
+        {
+          "titel": "FC Bayern blamiert sich gegen Slavia Prag",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-bayern-muenchen-slavia-prag-tore-ergebnis-100.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        },
+        {
+          "titel": "FC Bayern München – Slavia Praha, 6. Spieltag Champions League",
+          "medium": "Sportschau",
+          "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/ma12517821/bayern-muenchen_slavia-praha/spiel-spiele-und-ergebnisse",
+          "datum": "2026-12-08",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Sportschau bestätigt den Endstand 3:5; Torschützen, Minuten und Tabelle stammen aus ZDFheute (Matchbericht der Sportschau lag nicht vor).",
+      "vertiefung": {
+        "text": "In der Ligaphase der Champions League spielen 36 Teams je acht Spiele; die besten acht kommen direkt ins Achtelfinale, die Plätze 9 bis 24 spielen Playoffs.",
+        "links": [
+          {
+            "titel": "FC Bayern blamiert sich gegen Slavia Prag",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-bayern-muenchen-slavia-prag-tore-ergebnis-100.html",
+            "datum": "2026-12-08",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie ist Bayern Münchens 3:5 gegen Slavia Prag am 8. Dezember 2026 zustande gekommen und wie stehen die Chancen auf das Achtelfinale der Champions League nach der Niederlage?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-09-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Rente mit 63: Vorruhestand soll bis 2047 von zwei auf ein Jahr schrumpfen",
+      "text": "Nach dem Reformplan bleibt die Rente mit 63 (abschlagsfrei nach 45 Beitragsjahren) erhalten, der Vorruhestand soll aber schrittweise bis 2047 von zwei Jahren auf ein Jahr vor der Regelaltersgrenze sinken. Die Kapitalrente soll laut Regierungskreisen am 1. Januar 2028 starten (Stand 8. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Koalition verschiebt Rentenreform",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-fact-02",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "US-Börsen 2026: Russell 2000 vorn, Nasdaq nur knapp im Plus",
+      "text": "Seit Jahresbeginn lagen die US-Indizes nach dem Handel am 7. Dezember 2026 so: Russell 2000 +9,8 %, S&P 500 +5,5 %, Dow +4,9 %, Nasdaq Composite +2,5 %. Der Nasdaq bleibt damit trotz KI-Boom hinter den anderen zurück.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "How major US stock indexes fared Monday, 12/7/2026 (AP-Tabelle)",
+          "medium": "AP (via La Nación)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/",
+          "datum": "2026-12-07",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-fact-03",
+      "art": "zeitlos",
+      "thema": "KI",
+      "titel": "Hybridverschlüsselung: zwei Verfahren statt einem",
+      "text": "Bei hybrider Verschlüsselung werden ein klassisches und ein Post-Quanten-Verfahren kombiniert; bricht eines davon, schützt das andere weiter. Fachleute (u. a. MIT) raten laut Fortune zu Hybridlösungen und zu Systemen, in denen sich Verfahren schnell austauschen lassen. Hinweis: Anthropic ist an der zugrunde liegenden Forschung beteiligt (Interessenkonflikt).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Days after Anthropic’s cryptography breakthrough, the NSA urges national security systems to speed up quantum-safe upgrades",
+          "medium": "Fortune",
+          "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+          "datum": "2026-12-02",
+          "primaer": false
+        },
+        {
+          "titel": "Bitcoin im Sinkflug: „Absolute Ausverkaufsstimmung“",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/bitcoin-finanzmarkt-kryptowaehrung-verfall-auswirkung-100.html",
+          "datum": "2026-12-05",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-09-extra-01",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Bayern: erste Heimniederlage der Ligaphase seit Dezember 2013",
+      "text": "Mit dem 3:5 gegen Slavia Prag verlor Bayern zum ersten Mal ein Heimspiel der Champions-League-Ligaphase seit dem 2:3 gegen Manchester City im Dezember 2013 (Stand 8. Dezember 2026).",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "FC Bayern blamiert sich gegen Slavia Prag",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-champions-league/fussball-champions-league-bayern-muenchen-slavia-prag-tore-ergebnis-100.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        },
+        {
+          "titel": "FC Bayern München – Slavia Praha, 6. Spieltag Champions League",
+          "medium": "Sportschau",
+          "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/ma12517821/bayern-muenchen_slavia-praha/spiel-spiele-und-ergebnisse",
+          "datum": "2026-12-08",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-extra-02",
+      "art": "aktuell",
+      "thema": "Welt",
+      "titel": "EU: 12 Millionen Euro Winterhilfe für die Ukraine",
+      "text": "Die EU kündigte am 8. Dezember 2026 laut ZDFheute-Ticker 12 Millionen Euro humanitäre Winterhilfe für die Ukraine an.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg im Liveticker",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-extra-03",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Steinmeier gratuliert Siegmund nicht",
+      "text": "Bundespräsident Steinmeier gratulierte dem neuen Ministerpräsidenten Siegmund nicht, sondern erinnerte ihn in einem Brief an die Pflicht zur Verfassungstreue und kündigte an, die Einhaltung der Verfassung zu beobachten (Stand 8. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "AfD-Ministerpräsident: So reagiert die Bundespolitik",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/afd-sachsen-anhalt-siegmund-reaktionen-berlin-100.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-extra-04",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Tesla und SpaceX: Fusionsgespräche beendet",
+      "text": "Tesla beendete laut AP-Tabelle am 7. Dezember 2026 die Gespräche mit SpaceX über eine Fusion, die als größte der Geschichte gegolten hätte. Noch Ende November hatte Tesla von „Fortschritten“ gesprochen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "How major US stock indexes fared Monday, 12/7/2026 (AP-Tabelle)",
+          "medium": "AP (via La Nación)",
+          "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1272026-nid07122026/",
+          "datum": "2026-12-07",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-extra-05",
+      "art": "aktuell",
+      "thema": "Welt",
+      "titel": "Wadephul in Peking: China soll auf Russland einwirken",
+      "text": "Außenminister Wadephul forderte am 7. Dezember 2026 in Peking, China möge seinen Einfluss auf Russland nutzen, um den Krieg zu beenden; wer Russland unterstütze, könne kaum als neutral gelten (laut ZDFheute-Ticker).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg im Liveticker",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-shutdown",
+    "wort": "Shutdown (US-Haushaltssperre)",
+    "erklaerung": "Beschließt der US-Kongress bis zur Frist kein Gesetz zur Finanzierung der Regierung, darf der Staat vorerst kein Geld mehr ausgeben. Viele Bundesbehörden müssen dann ihre Arbeit einschränken, bis eine Einigung steht.",
+    "meldung_id": "2026-12-09-welt-05",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Ukraine-Krieg im Liveticker",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+        "datum": "2026-12-08",
+        "primaer": false
+      },
+      {
+        "titel": "Trump threatens troop and Ukraine cuts if US government shuts down",
+        "medium": "Euronews",
+        "url": "https://euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
+        "datum": "2026-12-07",
+        "primaer": false
+      }
+    ]
+  }
+}

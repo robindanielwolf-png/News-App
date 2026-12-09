@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-07T04:45:06.368Z",
+  "aktualisiert": "2026-12-09T04:41:22.357Z",
   "tage": [
+    {
+      "datum": "2026-12-09",
+      "datei": "2026-12-09.json",
+      "meldungen": 6,
+      "schlagzeile": "Sachsen-Anhalt: Siegmund (AfD) im zweiten Wahlgang zum Ministerpräsidenten gewählt",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-07",
       "datei": "2026-12-07.json",
