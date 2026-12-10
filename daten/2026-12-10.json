@@ -1,0 +1,501 @@
+{
+  "version": 2,
+  "datum": "2026-12-10",
+  "erstellt_um": "2026-12-10T05:41:26+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-10-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Bundestag beschließt Widerspruchsregelung bei der Organspende",
+      "kurz": "Der Bundestag hat am 9. Dezember mit 354 Ja-, 212 Nein-Stimmen und 14 Enthaltungen eine Widerspruchsregelung beschlossen: Erwachsene gelten künftig als Organspender, wenn sie nicht widersprochen haben. Ein Widerspruch soll etwa im Organspenderegister hinterlegt werden.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-09",
+      "stand": "2026-12-10T05:41:26+01:00",
+      "hintergrund": "Bisher dürfen Organe nur mit vorheriger Zustimmung entnommen werden, sonst entscheiden Angehörige. Nach dem Gesetzentwurf von 254 Abgeordneten aus CDU/CSU, SPD, Grünen und Linken haben Angehörige kein eigenes Entscheidungsrecht mehr, sie werden aber gefragt, ob ihnen eine Erklärung bekannt ist. Vor Inkrafttreten soll die Bevölkerung umfassend informiert werden. Laut ZDFheute stehen über 8.000 Menschen auf der Warteliste, weniger als 1.000 pro Jahr werden Spender. Ein ähnliches Modell fand 2020 keine Mehrheit im Bundestag.",
+      "warum_wichtig": "Die Reform soll die Zahl der Spenderorgane erhöhen, greift aber in eine ethisch umstrittene Frage ein, bei der Abgeordnete ohne Fraktionszwang abstimmten.",
+      "quellen": [
+        {
+          "titel": "Bundestag beschließt Widerspruchsregelung bei der Organspende",
+          "medium": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+          "datum": "2026-12-09",
+          "primaer": true
+        },
+        {
+          "titel": "Bundestag beschließt Widerspruchsregelung bei Organspende",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/organspende-bundestag-widerspruch-einverstaendnis-100.html",
+          "datum": "2026-12-09",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Stimmenzahl weicht ab: Bundestag 354/212/14, ZDFheute 355/211/14; hier gilt die Angabe des Bundestags. Ein Inkrafttretens-Datum nennt der Bundestagstext nicht; die ZDFheute-Schlagzeile spricht von 2030 (nur dort belegt).",
+      "vertiefung": {
+        "text": "Das Organspenderegister läuft seit März 2024. Der Gesetzentwurf des Bundesrates (21/2738) wurde für erledigt erklärt, ein fraktionsübergreifender Antrag für mehr Aufklärung und ein AfD-Antrag wurden nach dem Beschluss nicht mehr abgestimmt. Unterstützung kam u. a. von der Bundesärztekammer (Reinhardt: wichtiges Signal), Kritik etwa vom CDU-Abgeordneten Brand (Schweigen sei keine Zustimmung).",
+        "links": [
+          {
+            "titel": "Bundestag beschließt Widerspruchsregelung bei der Organspende",
+            "medium": "Deutscher Bundestag",
+            "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+            "datum": "2026-12-09",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Der Bundestag hat am 9. Dezember 2026 die Widerspruchsregelung bei der Organspende beschlossen. Wie funktioniert sie genau, welche Rolle spielen Angehörige und das Organspenderegister, und welche Argumente gab es dafür und dagegen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-10-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Pistorius stellt Neuaufstellung der Bundeswehr vor: 150 neue Verbände bis 2029",
+      "kurz": "Verteidigungsminister Pistorius hat Pläne für die Neuaufstellung der Bundeswehr vorgestellt: In drei Jahren sollen 150 neue Verbände und Dienststellen entstehen, bis 2029 bis zu 230.000 Dienstposten in Uniform. Ende Oktober zählte die Truppe 190.600 Soldaten.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-09",
+      "stand": "2026-12-10T05:41:26+01:00",
+      "hintergrund": "Fünf neue Liegenschaften sind zunächst geplant: Gütersloh, Ehra-Lessien, Emden, Sigmaringen und Friedberg; an 15 bestehenden Standorten soll die Truppe wachsen. Das Heer erhält 54 neue Verbände, die Luftwaffe 28, darunter ein zweites Flugabwehrraketengeschwader. In Emden soll ein neuer Marinehafen entstehen. Laut Gesetz liegt der obere Zielwert von 230.000 bisher bei 2032. Kosten nennt der Artikel nicht.",
+      "warum_wichtig": "Die Pläne legen fest, wo und wie schnell die Bundeswehr wächst, und berühren Standortregionen und Haushalt.",
+      "quellen": [
+        {
+          "titel": "Bundeswehr-Neuaufstellung: Waffen, Verbände, Standorte",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/bundeswehr-neuaufstellung-waffen-verbaende-100.html",
+          "datum": "2026-12-09",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); eine zweite Quelle zur Vorstellung am 9. Dezember war nicht auffindbar. Der Artikel nennt widersprüchliche Zeitstempel (9. Dezember 17:30 Uhr und Hinweis auf 7. Dezember); Datum daher mit Vorbehalt.",
+      "vertiefung": {
+        "text": "Die Bundeswehr baut seit 2025 Verbände auf, im November meldete dpa neue Heimatschutzbataillone und Stationierungsorte. Die Luftwaffe soll zudem ein Luftkampfsystem der sechsten Generation als Alternative zum gescheiterten FCAS vorbereiten.",
+        "links": [
+          {
+            "titel": "Bundeswehr-Neuaufstellung: Waffen, Verbände, Standorte",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/bundeswehr-neuaufstellung-waffen-verbaende-100.html",
+            "datum": "2026-12-09",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Verteidigungsminister Pistorius hat im Dezember 2026 die Neuaufstellung der Bundeswehr vorgestellt (150 neue Verbände, bis zu 230.000 Dienstposten bis 2029). Was ist geplant, wo entstehen neue Standorte und welche Fragen sind offen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-10-wirtschaft-03",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Fed erhöht Leitzins einstimmig auf 4,00 bis 4,25 Prozent",
+      "kurz": "Die US-Notenbank Fed hat den Leitzins am 9. Dezember um 0,25 Punkte auf 4,00 bis 4,25 Prozent angehoben, die zweite Erhöhung dieses Jahres. Alle zwölf stimmberechtigten Mitglieder stimmten zu; 17 von 18 Mitgliedern signalisieren laut dpa-AFX weitere Erhöhungen.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-09",
+      "stand": "2026-12-10T05:41:26+01:00",
+      "hintergrund": "Fed-Chef Kevin Warsh sagte laut dpa-AFX, die Inflation sei weiterhin hoch, und er erwarte eine „synchrone Straffung“ der Notenbanken. Präsident Trump kritisierte die Fed auf Truth Social. Die EZB tagt am 17. Dezember, ihr Einlagensatz liegt bei 2,5 Prozent. Die Fed hatte im September erstmals seit 2023 angehoben.",
+      "warum_wichtig": "Der US-Leitzins beeinflusst Kredite, Wechselkurse und Aktienmärkte weltweit.",
+      "quellen": [
+        {
+          "titel": "Fed hebt Leitzins im Kampf gegen Inflation abermals an (dpa-AFX)",
+          "medium": "dpa-AFX via ARIVA.DE",
+          "url": "https://ariva.de/news/roundup-3-fed-hebt-leitzins-im-kampf-gegen-inflation-12236437",
+          "datum": "2026-12-09",
+          "primaer": false
+        },
+        {
+          "titel": "Fed hebt Leitzins im Kampf gegen Inflation abermals an (AWP)",
+          "medium": "AWP via cash.ch",
+          "url": "https://www.cash.ch/news/fed-hebt-leitzins-im-kampf-gegen-inflation-abermals-an-991774",
+          "datum": "2026-12-09",
+          "primaer": false
+        },
+        {
+          "titel": "Fed-Zinsentscheid im Live-Ticker 9. Dezember 2026",
+          "medium": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/fed-zinsentscheid-heute-live-ticker-9-dezember-2026",
+          "datum": "2026-12-09",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Zahlen (Zielspanne, 12:0) stammen von dpa-AFX (Klasse A) und stimmen mit AWP überein. Der Ausblick weicht ab: dpa-AFX nennt bis 4,75–5,00 Prozent, aktiencheck.de einen Median von 4,6 Prozent Ende 2027 – deshalb hier nur „weitere Erhöhungen signalisiert“. Die Dax-Reaktion folgt erst am 10. Dezember.",
+      "vertiefung": {
+        "text": "US-Verbraucherpreise für November erscheinen am 10. Dezember (Erwartung laut aktiencheck.de: 3,7 Prozent). Warsh kündigte an, die Kommunikation der Fed einschließlich der Zinsprognosen 2027 zu ändern.",
+        "links": [
+          {
+            "titel": "Fed hebt Leitzins im Kampf gegen Inflation abermals an (dpa-AFX)",
+            "medium": "dpa-AFX via ARIVA.DE",
+            "url": "https://ariva.de/news/roundup-3-fed-hebt-leitzins-im-kampf-gegen-inflation-12236437",
+            "datum": "2026-12-09",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die US-Notenbank Fed hat am 9. Dezember 2026 den Leitzins auf 4,00 bis 4,25 Prozent erhöht und weitere Erhöhungen signalisiert. Was bedeutet das für Inflation, Aktienmärkte und die EZB-Entscheidung am 17. Dezember?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-10-wirtschaft-04",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Digitaler Euro: EU-Verhandler einigen sich auf rechtlichen Rahmen",
+      "kurz": "Vertreter der EU-Staaten und des Europaparlaments haben sich laut dpa vorläufig auf den rechtlichen Rahmen für einen digitalen Euro geeinigt. Die EZB will ihn 2029 einführen; er soll Bargeld ergänzen, nicht ersetzen.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-10",
+      "stand": "2026-12-10T05:41:26+01:00",
+      "hintergrund": "Der digitale Euro soll in einer Wallet (z. B. auf dem Smartphone) kostenlos nutzbar sein, Händler sollen ihn grundsätzlich akzeptieren müssen, einige Kleinstbetriebe ausgenommen. Zahlungen sollen auch ohne Internet und teilweise anonym möglich sein. Er ist eine Verbindlichkeit der EZB, kein Bankguthaben, und wird nicht verzinst. Die Haltegrenze nennt der Artikel nicht.",
+      "warum_wichtig": "Die Einigung bringt ein staatlich gestütztes europäisches Zahlungsmittel näher und soll die Abhängigkeit von US-Zahlungsdienstleistern verringern.",
+      "quellen": [
+        {
+          "titel": "Digitaler Euro: EU-Einigung auf rechtlichen Rahmen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/eu-digitaler-euro-rechtsrahmen-einigung-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute mit Verweis auf dpa; Ratspräsidentschaft laut Artikel). Eine Pressemitteilung des Rates oder des Parlaments war nicht auffindbar. Die Einigung ist vorläufig; Rat und Parlament müssen noch formal zustimmen.",
+      "vertiefung": {
+        "text": "EZB-Direktoriumsmitglied Cipollone warnt, US-Konzerne kontrollierten wichtige Zahlungsinfrastruktur und könnten Europa theoretisch abschneiden. Separat sieht ein Papier von Finanzminister Klingbeil eine Pflicht für Läden und Gastronomie vor, neben Bargeld Karten- oder Mobilzahlung anzubieten.",
+        "links": [
+          {
+            "titel": "Digitaler Euro: EU-Einigung auf rechtlichen Rahmen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/eu-digitaler-euro-rechtsrahmen-einigung-100.html",
+            "datum": "2026-12-10",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die EU hat sich im Dezember 2026 vorläufig auf den rechtlichen Rahmen für einen digitalen Euro geeinigt (EZB-Start 2029). Wie soll er funktionieren, was unterscheidet ihn von Bargeld und Bankguthaben, und was sind die offenen Punkte?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-10-ki_tech-05",
+      "bereich": "ki_tech",
+      "schlagzeile": "Nvidia: Huangs Gehalt sinkt auf einen Dollar, keine Boni und Aktienzusagen",
+      "kurz": "Nvidia-Chef Jensen Huang erhält laut ZDFheute künftig ein Jahresgehalt von einem Dollar, für das kommende Jahr keine neuen Aktienzusagen und keine Boni. Wegen seines zeitweisen Rücktritts verfielen Aktienzusagen im Wert von 189 Millionen Dollar.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-10",
+      "stand": "2026-12-10T05:41:26+01:00",
+      "hintergrund": "Im vorigen Geschäftsjahr bekam Huang 1,5 Mio. Dollar Gehalt, 3 Mio. Bonus und Aktienoptionen über 31 Mio. Dollar. Er trat Mitte November nach Bekanntwerden von Affären zurück und kehrte nach elf Tagen zurück. Eine Beziehung betraf eine Managerin des Kunden Megaspeed, den US-Behörden verdächtigen, Nvidia-Chips unter Umgehung von Verboten nach China zu liefern. Der US-Kongress untersucht die Lieferungen. Bloomberg schätzt Huangs Vermögen auf 111 Mrd. Dollar.",
+      "warum_wichtig": "Der Fall zeigt den Druck auf den wertvollsten KI-Chipkonzern, Compliance- und Exportkontrollfragen zu klären.",
+      "quellen": [
+        {
+          "titel": "Jahresgehalt von Nvidia-Chef Huang sinkt auf einen Dollar",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/nvidia-jensen-huang-jahresgehalt-ein-dollar-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        },
+        {
+          "titel": "Nvidia-Chefjurist widerspricht Huang in wichtigen Punkten",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/nvidia-huang-chefjurist-widerspricht-megaspeed-100.html",
+          "datum": "2026-12-08",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine gelesene Quelle zur Gehaltsmeldung (ZDFheute, beruft sich auf Nvidias Ankündigung). Suchausschnitte von dpa (via Yahoo/t-online) und CNBC bestätigen Gehalt und 189 Mio. Dollar, wurden aber nicht abgerufen und zählen nicht als Beleg. Dauer („bis 2028“) wird nur von Sekundärportalen genannt und hier nicht übernommen.",
+      "vertiefung": {
+        "text": "Zuletzt hatte Nvidias Chefjurist laut Abgeordneten vor dem Kongress Aussagen Huangs widersprochen; der Quartalsbericht wurde nicht wie geplant vorgelegt. Die Vorwürfe gegen Megaspeed sind nicht gerichtlich entschieden; Megaspeed weist Fehlverhalten zurück.",
+        "links": [
+          {
+            "titel": "Jahresgehalt von Nvidia-Chef Huang sinkt auf einen Dollar",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/nvidia-jensen-huang-jahresgehalt-ein-dollar-100.html",
+            "datum": "2026-12-10",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Nvidia-Chef Jensen Huang bekommt ab Dezember 2026 nur noch einen Dollar Jahresgehalt und verliert Aktienzusagen über 189 Millionen Dollar. Was steckt hinter dem Megaspeed-Skandal und den Chip-Lieferungen nach China, und was bedeutet das für Nvidia?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-10-welt-06",
+      "bereich": "welt",
+      "schlagzeile": "Ukraine-Krieg: Rubio erwartet kein baldiges Ende, Moskau nennt keinen Gesprächstermin",
+      "kurz": "US-Außenminister Rubio rechnet laut ZDFheute-Ticker nicht mit einem baldigen Ende des Ukraine-Kriegs; beim G20-Gipfel kommende Woche gehe es um Wirtschaft, Selenskyj nehme nicht teil. Laut Moskau gibt es noch keinen Termin für neue US-vermittelte Gespräche.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-09",
+      "stand": "2026-12-10T05:41:26+01:00",
+      "hintergrund": "Laut dem Ticker fordert Putin die vollständige Einnahme von Donezk und Saporischschja (russische Angabe; die Ukraine bestreitet russische Gebietsgewinne). Bei einem ukrainischen Angriff auf Taganrog starben laut Behörden mindestens acht Menschen, 77 wurden verletzt. Merz kündigte schärfere Kontrollen russischer Schattenflotten in der Ostsee an. Der ukrainische Verteidigungshaushalt 2027 hat laut Ticker eine Lücke von 40 Mrd. Euro bei 150 Mrd. Euro Bedarf. Das Treffen Macron–Selenskyj wurde verschoben.",
+      "warum_wichtig": "Ohne Gesprächstermin und mit Rubios Skepsis bleibt offen, wann Verhandlungen wieder beginnen.",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg im Liveticker",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        },
+        {
+          "titel": "Putin vor seiner Pressekonferenz: Analyse",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/putin-kreml-chef-russland-pressekonferenz-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle für die Einzelangaben (ZDFheute-Liveticker, Stand 10. Dezember 01:21 Uhr); Aussagen sind den jeweiligen Akteuren zugeordnet, Opferzahlen stammen von russischen Behörden. Eine zweite Quelle war nicht auffindbar. Putins jährliche Pressekonferenz stand am 10. Dezember an.",
+      "vertiefung": {
+        "text": "Die Gespräche zwischen USA, Russland und der Ukraine stockten laut früheren Berichten seit Monaten. Ein ZDFheute-Beitrag beschreibt 2026 als schwieriges Jahr für Putin mit Angriffen auf Raffinerien und Engpässen bei Benzin; Opferzahlen des Krieges sind Schätzungen.",
+        "links": [
+          {
+            "titel": "Putin vor seiner Pressekonferenz: Analyse",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/putin-kreml-chef-russland-pressekonferenz-100.html",
+            "datum": "2026-12-10",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie ist die Lage im Ukraine-Krieg und bei den Friedensgesprächen am 9./10. Dezember 2026: Was sagte Außenminister Rubio, was fordert Putin und wann könnten Verhandlungen weitergehen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-10-sport-07",
+      "bereich": "sport",
+      "schlagzeile": "Champions League: Dortmund schlägt Inter Mailand 2:1 in der Nachspielzeit",
+      "kurz": "Borussia Dortmund hat am 6. Spieltag der Champions-League-Ligaphase zu Hause Inter Mailand 2:1 geschlagen; laut BVB fiel das Siegtor in letzter Minute. Zudem gewann Real Madrid 4:2 bei Arsenal, Porto 2:1 in Liverpool und Lille 1:0 in Stuttgart.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-09",
+      "stand": "2026-12-10T05:41:26+01:00",
+      "hintergrund": "Das Spiel fand am Mittwoch, 9. Dezember 2026, statt. Laut Spielberichten von Sportportalen (Klasse B) traf Dimarco für Inter vor der Pause, Guirassy glich per Elfmeter aus, Maximilian Beier erzielte in der Nachspielzeit das 2:1. Am Vortag verlor Bayern 3:5 gegen Slavia Prag. Die Ligaphase endet am 27. Januar 2027; der 7. Spieltag steht am 19./20. Januar an, dann mit Aston Villa gegen Dortmund.",
+      "warum_wichtig": "Der Sieg hält Dortmunds Chancen auf einen Platz in der K.-o.-Phase offen.",
+      "quellen": [
+        {
+          "titel": "Champions League 2026/27: alle Spiele und Ergebnisse der Ligaphase",
+          "medium": "UEFA",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-21767f4e5e55-bd27f9adffd3-1000--champions-league-2026-27-alle-spiele-und-ergebnisse-der-liga/",
+          "datum": "2026-12-09",
+          "primaer": true
+        },
+        {
+          "titel": "Champions League, 6. Spieltag 2026/27: Spiele und Ergebnisse",
+          "medium": "Sportschau",
+          "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/gm6/spiele-und-ergebnisse",
+          "datum": "2026-12-09",
+          "primaer": false
+        },
+        {
+          "titel": "Borussia feiert spektakulären Last-Minute-Sieg gegen Inter Mailand",
+          "medium": "Borussia Dortmund (bvb.de)",
+          "url": "https://bvb.de/de/de/aktuelles/news/news.html/2026/12/9/Borussia-feiert-spektakulaeren-Last-Minute-Sieg-gegen-Inter-Mailand.html",
+          "datum": "2026-12-09",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Endergebnisse stammen von UEFA und Sportschau; die BVB-Seite bestätigt den Last-Minute-Sieg. Torschützen und Spielminuten sind nur aus Sportportalen (Klasse B, in Suchausschnitten) belegt, die Quellen nennen die Minute des Siegtors unterschiedlich. Tabellenplatz wird nicht genannt, weil nur Sekundärquellen vorliegen.",
+      "vertiefung": {
+        "text": "Dortmund trifft am 7. Spieltag auswärts auf Aston Villa. Arsenal verlor gegen Real Madrid zu Hause 2:4.",
+        "links": [
+          {
+            "titel": "Champions League 2026/27: alle Spiele und Ergebnisse der Ligaphase",
+            "medium": "UEFA",
+            "url": "https://www.uefa.com/uefachampionsleague/news/02a8-21767f4e5e55-bd27f9adffd3-1000--champions-league-2026-27-alle-spiele-und-ergebnisse-der-liga/",
+            "datum": "2026-12-09",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Borussia Dortmund hat am 9. Dezember 2026 in der Champions League Inter Mailand 2:1 geschlagen. Wie lief das Spiel, wie steht Dortmund in der Ligaphase und wie geht es weiter?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-10-fact-01",
+      "art": "aktuell",
+      "thema": "Gesundheit",
+      "titel": "Organspende: über 8.000 auf der Warteliste, unter 1.000 Spender im Jahr",
+      "text": "Laut ZDFheute stehen in Deutschland mehr als 8.000 Menschen auf der Warteliste für ein Organ, während weniger als 1.000 Menschen pro Jahr zu Spendern werden; im Schnitt sterben drei Menschen pro Tag auf der Warteliste (Stand 9. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Bundestag beschließt Widerspruchsregelung bei Organspende",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/organspende-bundestag-widerspruch-einverstaendnis-100.html",
+          "datum": "2026-12-09",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-fact-02",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Digitaler Euro: EZB peilt 2029 an, keine Verzinsung",
+      "text": "Der digitale Euro soll laut ZDFheute (dpa) 2029 starten. Er wäre eine Verbindlichkeit der EZB, kein Bankguthaben, und würde nicht verzinst (Stand 10. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Digitaler Euro: EU-Einigung auf rechtlichen Rahmen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/eu-digitaler-euro-rechtsrahmen-einigung-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-fact-03",
+      "art": "zeitlos",
+      "thema": "Gesundheit",
+      "titel": "Das Organspenderegister läuft seit März 2024",
+      "text": "Das zentrale Organspenderegister ist laut Bundestag seit März 2024 in Betrieb. Dort lässt sich eine Erklärung zur Organspende, auch ein Widerspruch, hinterlegen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Bundestag beschließt Widerspruchsregelung bei der Organspende",
+          "medium": "Deutscher Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+          "datum": "2026-12-09",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-10-fact-04",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "EZB tagt am 17. Dezember, Einlagensatz 2,5 %",
+      "text": "Laut dpa-AFX tagt die EZB am 17. Dezember; ihr Einlagensatz liegt derzeit bei 2,5 Prozent (Stand 9. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Fed hebt Leitzins im Kampf gegen Inflation abermals an (dpa-AFX)",
+          "medium": "dpa-AFX via ARIVA.DE",
+          "url": "https://ariva.de/news/roundup-3-fed-hebt-leitzins-im-kampf-gegen-inflation-12236437",
+          "datum": "2026-12-09",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-fact-05",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Ukraine: 40 Mrd. Euro Lücke im Verteidigungshaushalt 2027",
+      "text": "Der ukrainische Verteidigungshaushalt für 2027 hat laut ZDFheute-Ticker eine Lücke von 40 Mrd. Euro bei einem Gesamtbedarf von 150 Mrd. Euro (Stand 9. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg im Liveticker",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-fact-06",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Champions-League-Ligaphase läuft bis 27. Januar 2027",
+      "text": "Die Ligaphase 2026/27 läuft laut UEFA vom 8. September 2026 bis 27. Januar 2027; der 7. Spieltag ist am 19./20. Januar 2027 (Stand 9. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Champions League 2026/27: alle Spiele und Ergebnisse der Ligaphase",
+          "medium": "UEFA",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-21767f4e5e55-bd27f9adffd3-1000--champions-league-2026-27-alle-spiele-und-ergebnisse-der-liga/",
+          "datum": "2026-12-09",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-fact-07",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Huangs Vermögen: Bloomberg schätzt 111 Mrd. Dollar",
+      "text": "Laut ZDFheute schätzt Bloomberg das Vermögen von Nvidia-Chef Jensen Huang auf 111 Mrd. Dollar, überwiegend aus Nvidia-Aktien; das ist Platz 16 der reichsten Menschen (Stand 10. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Jahresgehalt von Nvidia-Chef Huang sinkt auf einen Dollar",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/nvidia-jensen-huang-jahresgehalt-ein-dollar-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-fact-08",
+      "art": "aktuell",
+      "thema": "Verteidigung",
+      "titel": "Bundeswehr: 190.600 Soldaten Ende Oktober, Ziel bis 230.000",
+      "text": "Ende Oktober 2026 zählte die Bundeswehr laut ZDFheute 190.600 Soldaten; bis 2029 sind bis zu 230.000 Dienstposten in Uniform geplant (Stand 9. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Bundeswehr-Neuaufstellung: Waffen, Verbände, Standorte",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/bundeswehr-neuaufstellung-waffen-verbaende-100.html",
+          "datum": "2026-12-09",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-widerspruchsregelung",
+    "wort": "Widerspruchsregelung",
+    "erklaerung": "Bei der Organspende gilt dann jeder Erwachsene als möglicher Spender, wenn er zu Lebzeiten nicht ausdrücklich widersprochen hat. Bisher müssen Menschen oder ihre Angehörigen einer Entnahme aktiv zustimmen.",
+    "meldung_id": "2026-12-10-de_eu-01",
+    "status": "bestaetigt",
+    "quellen": [
+      {
+        "titel": "Bundestag beschließt Widerspruchsregelung bei der Organspende",
+        "medium": "Deutscher Bundestag",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512",
+        "datum": "2026-12-09",
+        "primaer": true
+      },
+      {
+        "titel": "Bundestag beschließt Widerspruchsregelung bei Organspende",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/organspende-bundestag-widerspruch-einverstaendnis-100.html",
+        "datum": "2026-12-09",
+        "primaer": false
+      }
+    ]
+  }
+}

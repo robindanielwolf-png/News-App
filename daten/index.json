@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-09T04:41:22.357Z",
+  "aktualisiert": "2026-12-10T04:41:27.066Z",
   "tage": [
+    {
+      "datum": "2026-12-10",
+      "datei": "2026-12-10.json",
+      "meldungen": 7,
+      "schlagzeile": "Bundestag beschließt Widerspruchsregelung bei der Organspende",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-09",
       "datei": "2026-12-09.json",
