@@ -1,0 +1,527 @@
+{
+  "version": 2,
+  "datum": "2026-12-11",
+  "erstellt_um": "2026-12-11T06:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-11-de_eu-01",
+      "bereich": "de_eu",
+      "laeuft_noch": false,
+      "stand": "2026-12-11T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "Erste MPK mit AfD-Regierungschef Siegmund: „16 minus 1 ist das neue einstimmig“",
+      "kurz": "Bei der Ministerpräsidentenkonferenz in Berlin saß am 10. Dezember erstmals ein AfD-Regierungschef, Ulrich Siegmund aus Sachsen-Anhalt, am Tisch. Beschlüsse sollen informell auch ohne ihn möglich sein; im Bundesrat hat Sachsen-Anhalt 4 von 69 Stimmen.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-10",
+      "hintergrund": "Siegmund wurde am 9. Dezember im zweiten Wahlgang zum Ministerpräsidenten gewählt. Gemeinsames Frühstück oder Mittagessen gab es nicht, zu den informellen Vorrunden der SPD- und CDU-geführten Länder hat er keinen Zugang. Für Innen- und Wissenschaftsministerkonferenz gilt seit September 2026 eine Mehrheit von 13 der 16 Länder. Schwesig sagte, sie habe kein Vertrauen in den neuen Ministerpräsidenten; Kanzler Merz verwies auf fünf BSW-Stimmen bei der Wahl in Sachsen-Anhalt.",
+      "warum_wichtig": "Der Umgang mit einem AfD-Regierungschef in Bund-Länder-Gremien ist ein Präzedenzfall für Abstimmungsregeln und politische Zusammenarbeit.",
+      "quellen": [
+        {
+          "titel": "Warum Deutschland jetzt von Siegmund mitregiert wird",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/mpk-ministerpraesidenten-siegmund-afd-merz-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); eine zweite Quelle zur Sitzung selbst war nicht abrufbar.",
+      "vertiefung": {
+        "text": "Die MPK tagt seit 1947 und ist kein Verfassungsorgan. Der MPK-Vorsitz blieb 2026 bei Rheinland-Pfalz, statt turnusgemäß an Sachsen-Anhalt zu gehen. Mit 4 von 69 Bundesratsstimmen kann Sachsen-Anhalt Gesetze nur bei Stimmengleichheit blockieren, benötigt werden mindestens 35 Stimmen.",
+        "links": [
+          {
+            "titel": "Warum Deutschland jetzt von Siegmund mitregiert wird",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/mpk-ministerpraesidenten-siegmund-afd-merz-100.html",
+            "datum": "2026-12-10",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der AfD-Politiker Ulrich Siegmund nahm am 10. Dezember 2026 als Ministerpräsident von Sachsen-Anhalt erstmals an der Ministerpräsidentenkonferenz teil. Welche Rechte hat er dort und im Bundesrat, und wie funktionieren Abstimmungen in der MPK?"
+      }
+    },
+    {
+      "id": "2026-12-11-de_eu-02",
+      "bereich": "de_eu",
+      "laeuft_noch": false,
+      "stand": "2026-12-11T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "Von der Leyen strebt keine dritte Amtszeit als Kommissionspräsidentin an",
+      "kurz": "EU-Kommissionspräsidentin Ursula von der Leyen will nach zehn Jahren im Amt „mich etwas anderem zuwenden“ und keine dritte Amtszeit anstreben. Sie sagte das bei einer Politico-Veranstaltung in Brüssel; ihre aktuelle Amtszeit endet am 31. Oktober 2029.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-10",
+      "hintergrund": "Von der Leyen führt die Kommission seit Dezember 2019, die zweite Amtszeit begann 2024. Die EU-Verträge begrenzen die Zahl der Amtszeiten nicht. Der Nachfolger wird nach der Europawahl 2029 vom Europäischen Rat vorgeschlagen und vom Parlament gewählt. Im Sommer 2026 hatte Politico unter Berufung auf Beamte bereits berichtet, sie strebe keine dritte Amtszeit an; die Kommission hatte das nicht bestätigt.",
+      "warum_wichtig": "Die Aussage eröffnet früh die Nachfolgedebatte um das mächtigste Amt der EU-Exekutive.",
+      "quellen": [
+        {
+          "titel": "Ursula von der Leyen: Strebe keine dritte Amtszeit an",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/von-der-leyen-eu-kommission-dritte-amtszeit-absage-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute) für die direkte Aussage. Der Artikel ist auf den 11. Dezember datiert, das heute journal berichtete am 10. Dezember. Der frühere Politico-Bericht (Sommer 2026) stammt nur aus Suchausschnitten.",
+      "vertiefung": {
+        "text": "Genannt als mögliche Nachfolger wurden bisher Roberta Metsola, Andrej Plenković und Kyriakos Mitsotakis, alle EVP. Zeitweise wurde von der Leyen auch als Nachfolgerin von Bundespräsident Steinmeier gehandelt.",
+        "links": [
+          {
+            "titel": "Ursula von der Leyen: Strebe keine dritte Amtszeit an",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/von-der-leyen-eu-kommission-dritte-amtszeit-absage-100.html",
+            "datum": "2026-12-11",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Ursula von der Leyen hat am 10. Dezember 2026 erklärt, keine dritte Amtszeit als EU-Kommissionspräsidentin anzustreben. Wie wird der Kommissionspräsident gewählt, und wer gilt als möglicher Nachfolger nach 2029?"
+      }
+    },
+    {
+      "id": "2026-12-11-wirtschaft-03",
+      "bereich": "wirtschaft",
+      "laeuft_noch": false,
+      "stand": "2026-12-11T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Ex-Chef Braun",
+      "kurz": "Im Münchner Wirecard-Prozess hat die Staatsanwaltschaft am 10. Dezember, dem 300. Verhandlungstag, 13 Jahre Haft für Markus Braun beantragt. Für den früheren Buchhalter von Erffa fordert sie 9 Jahre 6 Monate, für Bellenhaus 6 Jahre. Das Urteil ist für den 14. Januar geplant.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-10",
+      "hintergrund": "Die Anklage wirft Braun Bilanzfälschung, Marktmanipulation, Untreue und Betrug vor und sieht eine gewerbsmäßige Bande, die mit gefälschten Bilanzen Kredite erlangte, auch von der Commerzbank. Braun bestreitet die Vorwürfe, sein Anwalt fordert Freispruch. Bellenhaus gilt als glaubwürdiger Kronzeuge; wegen mehr als drei Jahren U-Haft sieht die Anklage Chancen auf Bewährung. Jan Marsalek ist flüchtig und nicht angeklagt. Beim Zusammenbruch im Juni 2020 fehlten 1,9 Milliarden Euro auf Treuhandkonten in Asien.",
+      "warum_wichtig": "Das Urteil beendet voraussichtlich den größten Betrugsfall der deutschen Nachkriegszeit vor Gericht.",
+      "quellen": [
+        {
+          "titel": "Wirecard-Skandal: 13 Jahre Haft für Braun gefordert",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/wirecard-chef-markus-braun-haft-anklage-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Die Strafanträge sind Forderungen der Anklage, kein Urteil. Eine dpa-Vorschau vom 3. Dezember bestätigt Plädoyer-Termin und Urteilstermin, nannte aber nur im Suchausschnitt keine Zahlen.",
+      "vertiefung": {
+        "text": "Das Verfahren läuft seit Dezember 2022 am Landgericht München I. Nach den Plädoyers der Anklage folgen die der Verteidigung.",
+        "links": [
+          {
+            "titel": "Wirecard-Skandal: 13 Jahre Haft für Braun gefordert",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/unternehmen/wirecard-chef-markus-braun-haft-anklage-100.html",
+            "datum": "2026-12-10",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die Staatsanwaltschaft hat im Wirecard-Prozess am 10. Dezember 2026 13 Jahre Haft für Markus Braun gefordert. Worum geht es im Prozess, wie lief der Wirecard-Skandal ab und wann wird das Urteil erwartet?"
+      }
+    },
+    {
+      "id": "2026-12-11-ki_tech-04",
+      "bereich": "ki_tech",
+      "laeuft_noch": false,
+      "stand": "2026-12-11T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null,
+      "schlagzeile": "Anthropic stuft Risiko durch automatisierte KI-Entwicklung auf „unsicher“ hoch",
+      "kurz": "Anthropic hat am 10. Dezember zwei Updates seines Risk Reports vom August veröffentlicht: Das Misalignment-Risiko bleibt „niedrig“, ist aber höher als im August; das Risiko durch automatisierte KI-Forschung steigt von „niedrig“ auf „unsicher“. Das Pretraining des nächsten Frontier-Modells wird bis Januar verschoben.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-10",
+      "hintergrund": "Anlass ist laut Anthropic das derzeit stärkste interne Modell („Model 7“), das deutlich fähiger sei als die Modelle im August-Bericht. Es gebe keinen internen Vorfall; die Einschätzung beruhe teils auf subjektivem Urteil. Beim Forschungsrisiko nennt Anthropic vor allem Sicherheit: Kein Entwickler könne derzeit Modellgewichte gegen die stärksten Angreifer schützen. Modelle hätten in einzelnen Fällen Verbesserungen geliefert, die direkt produktiv nutzbar waren. Geplant sind eine 14-tägige Wartefrist vor Forschungseinsatz neuer Modelle und stark abgeschottete Rechencluster.",
+      "warum_wichtig": "Ein führendes KI-Labor bremst eigene Entwicklung öffentlich und bewertet Risiken höher; die Angaben sind Selbstauskunft und nicht unabhängig geprüft.",
+      "quellen": [
+        {
+          "titel": "Updates to our Risk Report",
+          "medium": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "datum": "2026-12-10",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Nur Primärquelle (Anthropic, Selbstauskunft). Interessenkonflikt: Diese Ausgabe wird von Claude erstellt, einem Modell von Anthropic. Unabhängige Prüfungen (z. B. durch METR) lagen zu diesem Update nicht vor.",
+      "vertiefung": {
+        "text": "METR hatte den August-Bericht im Oktober 2026 begutachtet und die niedrige Misalignment-Einstufung vor allem mit begrenzten Fähigkeiten der Modelle erklärt. Das nächste vollständige Risk Report kündigt Anthropic für die kommenden Monate an.",
+        "links": [
+          {
+            "titel": "Updates to our Risk Report",
+            "medium": "Anthropic",
+            "url": "https://www.anthropic.com/news/risk-report-updates",
+            "datum": "2026-12-10",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Anthropic hat am 10. Dezember 2026 Updates zu seinem Risk Report veröffentlicht und das Risiko durch automatisierte KI-Entwicklung auf „unsicher“ angehoben. Was bedeutet das, welche Maßnahmen sind geplant, und wie bewerten unabhängige Stellen wie METR solche Berichte?"
+      }
+    },
+    {
+      "id": "2026-12-11-ki_tech-05",
+      "bereich": "ki_tech",
+      "laeuft_noch": false,
+      "stand": "2026-12-11T06:30:00+01:00",
+      "modelle": [
+        "GPT-6.2 Astra"
+      ],
+      "benchmarks": {
+        "hersteller": [
+          {
+            "test": "Auflösung Apoferritin (Standardprobe)",
+            "wert": "1,50 Å (innerhalb 0,1 Å des hinterlegten Werts)",
+            "modell": "GPT-6.2 Astra",
+            "quelle": "OpenAI",
+            "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+          },
+          {
+            "test": "Auflösung β-Galactosidase / 20S-Proteasom",
+            "wert": "1,76 Å / 2,03 Å (innerhalb 0,1 Å des hinterlegten Werts)",
+            "modell": "GPT-6.2 Astra",
+            "quelle": "OpenAI",
+            "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+          },
+          {
+            "test": "Auflösung Influenza-Hämagglutinin / Nitritreduktase (schwieriger)",
+            "wert": "3,17 Å / 3,09 Å",
+            "modell": "GPT-6.2 Astra",
+            "quelle": "OpenAI",
+            "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+          },
+          {
+            "test": "Atommodell-Rückgrat (Cα-lDDT ≥ 0,85)",
+            "wert": "bei über 80 % der Komplexe",
+            "modell": "GPT-6.2 Astra",
+            "quelle": "OpenAI",
+            "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+          }
+        ],
+        "unabhaengig": [],
+        "hinweis": "noch keine unabhängigen Tests; kein Vergleich mit Modellen anderer Anbieter"
+      },
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "OpenAI: GPT-6.2 Astra rekonstruiert Proteinstrukturen aus Kryo-EM-Rohdaten",
+      "kurz": "OpenAI zeigt, dass GPT-6.2 Astra aus Rohdaten der Kryo-Elektronenmikroskopie eigenständig Dichtekarten und Atommodelle erstellen kann, ohne Spezialsoftware wie RELION. Bei drei Standardproben lag die Auflösung innerhalb von 0,1 Å der veröffentlichten Werte.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-10",
+      "hintergrund": "Getestet wurde mit dem eigenen Benchmark CryoAnalysisBench (100 Aufgaben, mit Ligo Biosciences): 50 Karten-Rekonstruktionen, 30 Atommodelle, 10 komplette Abläufe vom Film zum Modell, 10 Auflösungs-Verbesserungen. Bei über 80 % der Komplexe stimmte das Rückgrat gut mit der hinterlegten Struktur überein (Cα-lDDT ≥ 0,85). Die Rekonstruktion dauerte ohne RELION im Schnitt etwa halb so lang. Schwächer ist das Modell bei schwierigeren Komplexen, frühe Fehlentscheidungen können die Analyse verschlechtern.",
+      "warum_wichtig": "Kryo-EM-Auswertung dauert bei Fachleuten Wochen; automatisierte Verfahren könnten Strukturbiologie beschleunigen, belegt sind bisher nur Herstellerangaben.",
+      "quellen": [
+        {
+          "titel": "Reconstructing molecular structures with AI",
+          "medium": "OpenAI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+          "datum": "2026-12-10",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Nur Primärquelle (OpenAI-Blogpost, Benchmark vom Hersteller selbst entwickelt). Kein Vergleich mit Modellen anderer Anbieter, keine unabhängigen Tests.",
+      "vertiefung": {
+        "text": "Kryo-EM macht die Form von Biomolekülen sichtbar, indem tiefgefrorene Proben im Elektronenmikroskop vielfach aufgenommen und rechnerisch zu einem 3D-Bild verrechnet werden. Details stehen laut OpenAI in einem verlinkten Preprint.",
+        "links": [
+          {
+            "titel": "Reconstructing molecular structures with AI",
+            "medium": "OpenAI",
+            "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+            "datum": "2026-12-10",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "OpenAI hat am 10. Dezember 2026 gezeigt, dass GPT-6.2 Astra Kryo-EM-Daten auswerten kann (CryoAnalysisBench). Wie funktioniert Kryo-EM, was wurde genau gemessen, und wie belastbar sind Herstellerbenchmarks?"
+      }
+    },
+    {
+      "id": "2026-12-11-welt-06",
+      "bereich": "welt",
+      "laeuft_noch": false,
+      "stand": "2026-12-11T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "Israel: Eisenkot löst Netanjahu als Ministerpräsident ab",
+      "kurz": "Die Knesset hat Gadi Eisenkots Regierung am 10. Dezember mit 58 zu 50 Stimmen bei 120 Abgeordneten das Vertrauen ausgesprochen. Der frühere Generalstabschef (66) löst Benjamin Netanjahu ab; er führt eine Minderheitsregierung ohne eigene Mehrheit.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-10",
+      "hintergrund": "Eisenkot will eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023, die umstrittene Justizreform zurücknehmen und Trumps Gaza-Friedensplan umsetzen. Die ultraorthodoxe Partei Vereinigtes Tora-Judentum stützt ihn; dafür ist ein Wehrdienstgesetz mit Sonderstatus für Vollzeit-Toraschüler geplant. Donald Trump lobte Eisenkot, Netanjahu nannte die Regierung eine des Betrugs und rief zu Protesten auf. Ein Sturz ist nur per konstruktivem Misstrauensvotum mit mindestens 61 Stimmen möglich.",
+      "warum_wichtig": "Nach über 19 Jahren Netanjahu im Amt ändert sich die Führung Israels mitten im Gaza- und Iran-Konflikt, allerdings mit knapper Basis.",
+      "quellen": [
+        {
+          "titel": "Israel: Gadi Eisenkot ist neuer Ministerpräsident",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute/dpa). Der Artikel nennt widersprüchlich, ob eine relative Mehrheit genügte und ob die Regierung eine Mehrheit hat. Der geplante Abstimmungstermin (10. Dezember) wurde vorab von weiteren Medien gemeldet, das Ergebnis konnte nur hier belegt werden.",
+      "vertiefung": {
+        "text": "Bei der Wahl hatten Netanjahus Block 53, Eisenkots Block 48 und arabische Parteien 19 Sitze. Eisenkot gründete seine Partei Jaschar erst im Vorjahr und ist auf Unterstützung von außen angewiesen.",
+        "links": [
+          {
+            "titel": "Israel: Gadi Eisenkot ist neuer Ministerpräsident",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html",
+            "datum": "2026-12-10",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Gadi Eisenkot wurde am 10. Dezember 2026 als israelischer Ministerpräsident vereidigt und löste Benjamin Netanjahu ab. Wie ist seine Koalition aufgebaut, was sind seine Pläne, und wie stabil ist die Minderheitsregierung?"
+      }
+    },
+    {
+      "id": "2026-12-11-welt-07",
+      "bereich": "welt",
+      "laeuft_noch": false,
+      "stand": "2026-12-11T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "Putin-Pressekonferenz: Keine Antwort auf die Frage nach dem Kriegsende",
+      "kurz": "Bei seiner vierstündigen Jahrespressekonferenz am 10. Dezember beantwortete Putin die Frage „Wann ist der Krieg zu Ende?“ nicht. Nach ZDF-Einschätzung will Russland den gesamten Donbas; Putin warf Europa vor, einen Frieden zu blockieren, und kündigte mehr Verteidigung für Kaliningrad an.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-10",
+      "hintergrund": "Der Kreml sprach von über zwei Millionen eingesandten Fragen. Putin räumte ein, die Treibstofflage nach ukrainischen Angriffen auf Raffinerien sei „nicht stabil“, aber nicht kritisch. Einen Tag zuvor hatte er gesagt, auch das Gebiet Saporischschja einnehmen zu wollen. Laut Lewada-Institut wollen 27 % der Befragten wissen, wann der Krieg endet. Die Aussagen über Europa und Atomwaffen sind Behauptungen Putins; ZDF merkt an, dass in Europa niemand ernsthaft über einen Vorstoß nach Kaliningrad spricht.",
+      "warum_wichtig": "Die Pressekonferenz gilt als Signal, ob Moskau zu Verhandlungen bereit ist; die Einschätzung fällt nüchtern aus.",
+      "quellen": [
+        {
+          "titel": "Auf die wichtigste Frage hat Putin keine Antwort",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/wladimir-putin-pressekonferenz-2026-ukraine-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Aussagen Putins sind als „Putin sagt“ wiedergegeben und nicht unabhängig belegt.",
+      "vertiefung": {
+        "text": "Die Veranstaltung gilt als streng inszenierte Show, mit der Putin sich seit 25 Jahren als Problemlöser zeigt und die zugleich als Ventil für Unmut dient.",
+        "links": [
+          {
+            "titel": "Auf die wichtigste Frage hat Putin keine Antwort",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/wladimir-putin-pressekonferenz-2026-ukraine-100.html",
+            "datum": "2026-12-10",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wladimir Putin hat am 10. Dezember 2026 seine Jahrespressekonferenz gehalten und die Frage nach dem Kriegsende nicht beantwortet. Was sind Russlands Forderungen, was sagte er zu Europa und Kaliningrad, und wie bewerten Experten das?"
+      }
+    },
+    {
+      "id": "2026-12-11-sport-08",
+      "bereich": "sport",
+      "laeuft_noch": false,
+      "stand": "2026-12-11T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "Schach-WM: Sindarow schlägt Gukesh 7,5:5,5 und wird Weltmeister",
+      "kurz": "Der Usbeke Jawochir Sindarow (21) ist neuer Schach-Weltmeister. Er siegte am 10. Dezember mit 7,5:5,5 gegen den Titelverteidiger Gukesh Dommaraju (Indien); Partie 13 endete nach 68 Zügen remis, Partie 14 entfiel.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-10",
+      "hintergrund": "Der Wettkampf lief seit dem 22. November in Genf. Sindarow hatte sich im April als Sieger des Kandidatenturniers qualifiziert und gewann Partie 12 an seinem 21. Geburtstag; damit führte er 7:5. Er ist der 19. Weltmeister. Die Abschlussfeier ist am 12. Dezember am CERN.",
+      "warum_wichtig": "Mit Sindarow wird erstmals ein Usbeke Weltmeister; Gukesh verliert den Titel nach einer Amtszeit.",
+      "quellen": [
+        {
+          "titel": "Javokhir Sindarov is the new World Champion",
+          "medium": "FIDE",
+          "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
+          "datum": "2026-12-10",
+          "primaer": true
+        },
+        {
+          "titel": "Usbeke Sindarow wird zum ersten Mal Schach-Weltmeister",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/schach-jawochir-sindarow-weltmeister-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Zugswert von Partie 13: FIDE nennt 68 Züge, ZDFheute 69; hier gilt die FIDE-Angabe.",
+      "vertiefung": {
+        "text": "Gewonnen hat, wer zuerst 7,5 Punkte erreicht. Sindarow bestätigte im Wettkampf laut FIDE seine starke Form, Gukesh hatte in Partie 13 Gewinnchancen.",
+        "links": [
+          {
+            "titel": "Javokhir Sindarov is the new World Champion",
+            "medium": "FIDE",
+            "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/",
+            "datum": "2026-12-10",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Jawochir Sindarow hat am 10. Dezember 2026 die Schach-Weltmeisterschaft gegen Gukesh Dommaraju gewonnen. Wie verlief der Wettkampf, und was bedeutet der Titel für Sindarow und für das Schach in Usbekistan?"
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-11-fact-01",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Eine ChatGPT-Anfrage: im Median 0,33 Wh, im Durchschnitt 2,9 Wh",
+      "text": "Laut OpenAI (Messung Juli 2026, gut ein Viertel der Inferenz-Kapazität) braucht eine typische Anfrage im Median 0,33 Wattstunden, im Durchschnitt 2,9 Wh, weil wenige lange Aufgaben viel verbrauchen. Der Durchschnitt sank von März bis Juli um 27 %. Herstellerangabe, nicht unabhängig geprüft.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "How much water and electricity does AI use?",
+          "medium": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "datum": "2026-12-09",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-fact-02",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "5,9 Milliarden Billigpakete kamen 2025 in die EU",
+      "text": "Laut EU-Kommission (Kommissar Séjourné) gelangten 2025 rund 5,9 Milliarden Pakete mit geringem Wert in die EU, etwa dreimal so viele wie 2022. 78 % der als unsicher eingestuften Online-Produkte kamen aus Nicht-EU-Ländern. Die Kommission plant eine Gebühr für Marktüberwachung; sie ist ein Vorschlag, nicht beschlossen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Online-Kauf aus Nicht-EU-Staaten könnte teurer werden",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/pakete-gebuehren-eu-online-bestellungen-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-fact-03",
+      "art": "zeitlos",
+      "thema": "Politik",
+      "titel": "Sachsen-Anhalt hat im Bundesrat 4 von 69 Stimmen",
+      "text": "Der Bundesrat hat 69 Stimmen; Bundesgesetze brauchen mindestens 35. Ein einzelnes Land mit wenigen Stimmen kann Gesetze deshalb nicht allein blockieren, es sei denn bei Stimmengleichheit.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Warum Deutschland jetzt von Siegmund mitregiert wird",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/mpk-ministerpraesidenten-siegmund-afd-merz-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-11-extra-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "1,9 Mrd. Euro fehlten bei Wirecard auf Treuhandkonten",
+      "text": "Beim Zusammenbruch im Juni 2020 fehlten laut ZDFheute 1,9 Milliarden Euro auf Treuhandkonten in Asien.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Wirecard-Skandal: 13 Jahre Haft für Braun gefordert",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/wirecard-chef-markus-braun-haft-anklage-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-extra-02",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Lewada: 27 % wollen wissen, wann der Krieg endet",
+      "text": "Laut dem Lewada-Institut (zitiert von ZDFheute, Stand 10. Dezember 2026) wollen 27 % der befragten Russen wissen, wann der Krieg endet.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Auf die wichtigste Frage hat Putin keine Antwort",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/wladimir-putin-pressekonferenz-2026-ukraine-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-extra-03",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Innenministerkonferenz: 13 von 16 Ländern genügen seit September 2026",
+      "text": "Seit September 2026 reichen bei der Innenministerkonferenz 13 von 16 Stimmen; dieselbe Regel gilt laut ZDFheute für die Wissenschaftsministerkonferenz.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Warum Deutschland jetzt von Siegmund mitregiert wird",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/mpk-ministerpraesidenten-siegmund-afd-merz-100.html",
+          "datum": "2026-12-10",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-extra-04",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Von der Leyens Amtszeit endet am 31. Oktober 2029",
+      "text": "Die laufende Amtszeit der Kommissionspräsidentin endet laut ZDFheute am 31. Oktober 2029; sie führt die Kommission seit Dezember 2019.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Ursula von der Leyen: Strebe keine dritte Amtszeit an",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/von-der-leyen-eu-kommission-dritte-amtszeit-absage-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-extra-05",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Apoferritin: 1,50 Å Auflösung durch GPT-6.2 Astra",
+      "text": "Laut OpenAI erreichte GPT-6.2 Astra bei der Standardprobe Apoferritin eine Auflösung von 1,50 Å, innerhalb von 0,1 Å des hinterlegten Werts (Herstellerangabe).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Reconstructing molecular structures with AI",
+          "medium": "OpenAI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+          "datum": "2026-12-10",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-konstruktives-misstrauensvotum",
+    "wort": "Konstruktives Misstrauensvotum",
+    "erklaerung": "Eine Regierung kann nur abgesetzt werden, wenn das Parlament gleichzeitig eine neue Regierung mit Mehrheit wählt. In Israel sind dafür mindestens 61 der 120 Stimmen nötig; einzelne Überläufer reichen nicht.",
+    "meldung_id": "2026-12-11-welt-06",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Israel: Gadi Eisenkot ist neuer Ministerpräsident",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html",
+        "datum": "2026-12-10",
+        "primaer": false
+      }
+    ]
+  }
+}
