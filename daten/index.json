@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-11T04:41:40.962Z",
+  "aktualisiert": "2026-12-12T04:36:32.605Z",
   "tage": [
+    {
+      "datum": "2026-12-12",
+      "datei": "2026-12-12.json",
+      "meldungen": 6,
+      "schlagzeile": "Klingbeil tritt nicht erneut als SPD-Vorsitzender an",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-11",
       "datei": "2026-12-11.json",

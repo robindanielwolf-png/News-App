@@ -1,0 +1,517 @@
+{
+  "version": 2,
+  "datum": "2026-12-12",
+  "erstellt_um": "2026-12-12T06:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "laeuft_noch": false,
+      "stand": "2026-12-12T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-12-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Klingbeil tritt nicht erneut als SPD-Vorsitzender an",
+      "kurz": "Lars Klingbeil kandidiert beim SPD-Parteitag im Januar in Bremen nicht wieder für den Parteivorsitz. Er bleibt Finanzminister und Vizekanzler und unterstützt Manuela Schwesig, die kandidiert.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-11",
+      "hintergrund": "Klingbeil gab den Schritt in einem Instagram-Video bekannt. Anlass der Neuwahl ist der Rücktritt von Parteichefin Bärbel Bas; die gesamte Parteispitze wird neu gewählt. Hubertus Heil hatte seine Kandidatur am 15. November erklärt, Schwesig kandidiert ebenfalls. Klingbeil war intern wegen der Doppelrolle als Minister und Parteichef kritisiert worden. Beim Parteitag im Juni 2025 hatte er ohne Gegenkandidaten 64,9 Prozent erhalten.",
+      "warum_wichtig": "Die SPD stellt ihre Führung neu auf; wer sie übernimmt, prägt auch das Verhältnis zur Union in der Koalition.",
+      "quellen": [
+        {
+          "titel": "Klingbeil kandidiert nicht wieder als SPD-Chef",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/klingbeil-spd-chef-keine-kandidatur-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute, nach dpa/Reuters). Ältere dpa-Berichte vom 9./10. Dezember hielten Klingbeils Entscheidung noch für offen; eine zweite Bestätigung des Verzichts war nicht abrufbar.",
+      "vertiefung": {
+        "text": "Die SPD wählt im Januar in Bremen ihre gesamte Spitze neu. Klingbeil begründete den Verzicht mit der Geschlossenheit der Partei und warnte vor „Macht- und Flügelkämpfen“. Fraktionschef Matthias Miersch sprach sich dafür aus, dass Klingbeil Vizekanzler bleibt.",
+        "links": [
+          {
+            "titel": "Klingbeil kandidiert nicht wieder als SPD-Chef",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/klingbeil-spd-chef-keine-kandidatur-100.html",
+            "datum": "2026-12-11",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Lars Klingbeil hat am 11. Dezember 2026 angekündigt, beim SPD-Parteitag im Januar in Bremen nicht erneut für den Parteivorsitz zu kandidieren. Wer kandidiert bisher, wie wird die SPD-Spitze gewählt und was bedeutet das für die Koalition?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "stand": "2026-12-12T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-12-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Bundestag beschließt erste Stufe der Pflegereform",
+      "kurz": "Der Bundestag hat am 11. Dezember das Pflegeneuordnungsgesetz beschlossen. Der Zuschlag für Kinderlose steigt um 0,3 Punkte auf 0,9 Prozent (rund 3,3 Mrd. Euro), neue Fälle mit Pflegegrad 1 entfallen ab 2027.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-11",
+      "hintergrund": "Ziel ist, die Pflegeversicherung finanziell zu stabilisieren. Ohne Gegenmaßnahmen könnte die Lücke 2027 bis zu 10 Milliarden Euro erreichen. Die Beitragsbemessungsgrenze steigt um 300 Euro im Monat. Ab 2028 wird die beitragsfreie Familienversicherung eingeschränkt (0,52 Prozent Zuschlag für betroffene Ehe- oder Lebenspartner). Pflegegrad 1: Bestandsfälle behalten den Anspruch bis 30. Juni 2028. Eine Strukturreform soll im nächsten Jahr folgen.",
+      "warum_wichtig": "Die Reform betrifft Millionen Pflegebedürftige und Beitragszahler und verschiebt die große Strukturreform ins nächste Jahr.",
+      "quellen": [
+        {
+          "titel": "Das ändert sich mit der Pflegereform",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-bundestag-erste-stufe-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); keine zweite Quelle abrufbar. Einzelne Details (z. B. Quartalsleistung von 393 Euro) sind im Artikel nur knapp erläutert.",
+      "vertiefung": {
+        "text": "Die Zahl der Leistungsbezieher hat sich seit 2015 (rund 2,6 Millionen) mehr als verdoppelt; die Ausgaben stiegen von etwa 24 Mrd. Euro (2013) auf über 73,8 Mrd. Euro im Vorjahr. Verbände und Opposition kritisieren Kürzungen und Mehrbelastungen, die SPD fordert eine Deckelung der Eigenanteile im Pflegeheim.",
+        "links": [
+          {
+            "titel": "Das ändert sich mit der Pflegereform",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-bundestag-erste-stufe-100.html",
+            "datum": "2026-12-11",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der Bundestag hat am 11. Dezember 2026 die erste Stufe der Pflegereform (Pflegeneuordnungsgesetz) beschlossen. Was ändert sich für Pflegebedürftige und Beitragszahler, und was soll die Strukturreform im nächsten Jahr bringen?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "stand": "2026-12-12T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-12-wirtschaft-03",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Bundestag beschließt Spritpreisdeckel: Höchstpreise ab Januar",
+      "kurz": "Der Bundestag hat am 11. Dezember den Spritpreisdeckel beschlossen; er soll ab Januar 2027 gelten und löst den Tankrabatt ab. Täglich berechnete bundesweite Höchstpreise gelten für Super E5, E10 und Diesel.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-11",
+      "hintergrund": "Die Markttransparenzstelle für Kraftstoffe berechnet die Höchstpreise aus regionalen Großhandelspreisen der letzten sieben Tage, einer festen Tankstellenmarge und der Mehrwertsteuer. Laut Kabinettsbeschluss vom 2. Dezember (Reuters) gilt das Gesetz ab 1. Januar, erste Höchstpreise ab 5. Januar, zunächst befristet bis Ende März; Autobahntankstellen dürfen 35 Cent je Liter mehr verlangen. Die befristete Energiesteuersenkung (rund 17 Cent je Liter) läuft Ende Dezember aus.",
+      "warum_wichtig": "Der Deckel soll Preissprünge an der Zapfsäule dämpfen, bringt laut Modellrechnung aber kaum Entlastung.",
+      "quellen": [
+        {
+          "titel": "Spritpreisdeckel kommt: Was er bringen kann",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        },
+        {
+          "titel": "Deutschland beschliesst Spritpreisdeckel ab Januar (Kabinett, Reuters)",
+          "medium": "Reuters (über cash.ch)",
+          "url": "https://www.cash.ch/news/top-news/deutschland-beschliesst-spritpreisdeckel-ab-januar-989825",
+          "datum": "2026-12-02",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Der Bundestagsbeschluss vom 11. Dezember stammt nur aus ZDFheute. Die Reuters-Meldung (über cash.ch) belegt den Kabinettsbeschluss vom 2. Dezember und die Eckdaten, nicht die Abstimmung.",
+      "vertiefung": {
+        "text": "Eine RWI-Modellrechnung nennt zehn bis 15 Euro Entlastung pro Jahr; der ADAC erwartet mehr Preisstabilität, aber keine flächendeckend niedrigeren Preise. Wirtschaftsministerin Reiche (CDU) warnte vor Versorgungsengpässen bei einem zu strengen Modell, Vizekanzler Klingbeil (SPD) begrüßte das Instrument.",
+        "links": [
+          {
+            "titel": "Spritpreisdeckel kommt: Was er bringen kann",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html",
+            "datum": "2026-12-11",
+            "primaer": false
+          },
+          {
+            "titel": "Deutschland beschliesst Spritpreisdeckel ab Januar (Kabinett, Reuters)",
+            "medium": "Reuters (über cash.ch)",
+            "url": "https://www.cash.ch/news/top-news/deutschland-beschliesst-spritpreisdeckel-ab-januar-989825",
+            "datum": "2026-12-02",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der Bundestag hat am 11. Dezember 2026 den Spritpreisdeckel beschlossen, der ab Januar 2027 gelten soll. Wie funktionieren die täglichen Höchstpreise, was kostet der Autofahrer und wie wirkt der Deckel im Vergleich zum Tankrabatt?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "stand": "2026-12-12T06:30:00+01:00",
+      "modelle": [
+        "GPT-6.3 Astra",
+        "Claude Fable 5.2",
+        "Gemini 4 Neon"
+      ],
+      "benchmarks": {
+        "hersteller": [
+          {
+            "test": "Vals Index v2.3 (Berufsarbeit)",
+            "wert": "71,7 % (Fable 5.2: 70,4 %; Gemini 4 Neon: 69,8 %)",
+            "modell": "GPT-6.3 Astra",
+            "quelle": "OpenAI",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          },
+          {
+            "test": "Terminal-Bench 4.1 (agentisches Coding)",
+            "wert": "67,3 % (Fable 5.2: 65,8 %; Gemini 4 Neon: 61,2 %)",
+            "modell": "GPT-6.3 Astra",
+            "quelle": "OpenAI",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          },
+          {
+            "test": "Harvey Legal Agent Benchmark-AA v1.1",
+            "wert": "17,5 % (Fable 5.2: 7,2 %)",
+            "modell": "GPT-6.3 Astra",
+            "quelle": "OpenAI",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          },
+          {
+            "test": "FrontierCode-AA 2.0",
+            "wert": "48,4 % (Fable 5.2: 48,8 %)",
+            "modell": "GPT-6.3 Astra",
+            "quelle": "OpenAI",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          }
+        ],
+        "unabhaengig": [
+          {
+            "test": "Artificial Analysis Intelligence Index v5 (Leaderboard, max. Aufwand)",
+            "wert": "Astra 64, Fable 5.2 65, Gemini 4 Neon 62",
+            "vorn": "Claude Fable 5.2",
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/leaderboards/models"
+          },
+          {
+            "test": "Artificial Analysis: Kosten pro Index-Aufgabe (OpenAI-Tabelle)",
+            "wert": "Astra rund 6,13 $, Fable 5.2 rund 26,54 $",
+            "vorn": "GPT-6.3 Astra",
+            "vergleich_mit": null,
+            "nur_eine_quelle": true,
+            "quelle": "OpenAI (Wert von Artificial Analysis zitiert)",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          }
+        ],
+        "hinweis": "Je nach Test liegt Astra (Vals, Terminal-Bench laut Hersteller) oder Fable 5.2 (Intelligence Index, FrontierCode) vorn; die Werte liegen oft nur wenige Punkte auseinander."
+      },
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null,
+      "id": "2026-12-12-ki_tech-04",
+      "bereich": "ki_tech",
+      "schlagzeile": "OpenAI bringt GPT-6.3 Astra: knapp hinter Fable 5.2 im Intelligence Index",
+      "kurz": "OpenAI hat am 11. Dezember GPT-6.3 Astra veröffentlicht, Preise unverändert (8 $ Input / 40 $ Output je Million Tokens). Im unabhängigen Artificial-Analysis-Index liegt es mit 64 auf Platz 2 hinter Claude Fable 5.2 (65).",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-11",
+      "hintergrund": "Neu sind laut OpenAI direkte Verarbeitung von Ton und Video als Tokens, bessere Frontend- und 3D-Fähigkeiten sowie ein „persistenter Modus“, in dem das Modell Stunden bis zu einem Tag an einer Aufgabe arbeitet. Das Modell ist in ChatGPT, Codex und der API verfügbar. OpenAI stuft es im Preparedness Framework bei Cybersicherheit als „Critical“, bei Biologie/Chemie und KI-Selbstverbesserung als „High“ ein. Die Vergleichstabelle stammt vom Hersteller; die unabhängigen Werte kommen von Artificial Analysis.",
+      "warum_wichtig": "Das Rennen an der Spitze ist eng: Je nach Test liegt ein anderes Modell vorn, und die Kosten pro Aufgabe unterscheiden sich stark.",
+      "quellen": [
+        {
+          "titel": "Introducing GPT-6.3 Astra",
+          "medium": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "datum": "2026-12-11",
+          "primaer": true
+        },
+        {
+          "titel": "GPT-6.3 Astra – Modellseite",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+          "datum": "2026-12-11",
+          "primaer": true
+        },
+        {
+          "titel": "Artificial Analysis – Leaderboard",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "datum": "2026-12-11",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Hersteller-Benchmarks sind Angaben von OpenAI. Die Claude-Zahlen stammen aus OpenAIs Tabelle und dem Artificial-Analysis-Leaderboard; Meldung berührt Anthropic (Interessenkonflikt). Unabhängige Tests außer Artificial Analysis lagen noch nicht vor.",
+      "vertiefung": {
+        "text": "Artificial Analysis führt Astra auf Platz 2 von 111 Modellen, mit rund 64 Token pro Sekunde, 1 Million Token Kontext und Eingabe von Text, Bild, Sprache und Video. Die Halluzinationsrate bleibt ein Schwachpunkt: Laut AA liegt die Rate „nicht halluziniert“ bei 33,66 Prozent.",
+        "links": [
+          {
+            "titel": "Introducing GPT-6.3 Astra",
+            "medium": "OpenAI",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "datum": "2026-12-11",
+            "primaer": true
+          },
+          {
+            "titel": "GPT-6.3 Astra – Modellseite",
+            "medium": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+            "datum": "2026-12-11",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "OpenAI hat am 11. Dezember 2026 GPT-6.3 Astra veröffentlicht. Wie schneidet es im Vergleich zu Claude Fable 5.2 und Gemini 4 Neon bei unabhängigen Benchmarks wie dem Artificial Analysis Intelligence Index ab, und was ist neu?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "stand": "2026-12-12T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-12-welt-05",
+      "bereich": "welt",
+      "schlagzeile": "Trump: Putin stimmt zwei kurzen Feuerpausen und Gefangenenaustausch zu",
+      "kurz": "US-Präsident Trump sagt, Putin habe Waffenruhen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar zugestimmt. Zudem sei ein Austausch von 3.404 Gefangenen vereinbart; Selenskyj unterstützt die Vorschläge, vom Kreml liegt keine Stellungnahme vor.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-11",
+      "hintergrund": "Trump schrieb auf Truth Social; die US-Regierung hatte außerdem eine Waffenruhe vom 24. bis 26. Dezember erbeten, ob Russland zustimmte, ist offen. Der Gefangenenaustausch (je zur Hälfte Russland und Ukraine) war zuvor in Gesprächen in Abu Dhabi vereinbart worden. Die letzte landesweite Waffenruhe im Mai dauerte einige Tage; beide Seiten warfen sich Verstöße vor. Am selben Tag wurden bei russischen Angriffen auf Busse in der Region Saporischschja mindestens 20 Menschen getötet.",
+      "warum_wichtig": "Es wären die ersten Feuerpausen seit Mai, doch ohne Bestätigung aus Moskau bleibt die Zusage eine Behauptung.",
+      "quellen": [
+        {
+          "titel": "Trump: Putin stimmt zwei kurzen Feuerpausen zu",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Alle Angaben sind Aussagen Trumps, wiedergegeben von ZDFheute; keine Bestätigung des Kremls, keine zweite Quelle abrufbar.",
+      "vertiefung": {
+        "text": "Trump nannte den Krieg „absurd“ und „blutig“ und hoffte, dass Menschen in Russland und der Ukraine das neue Jahr und das orthodoxe Weihnachtsfest in Frieden begehen können. Selenskyj hatte zuvor mit Trump telefoniert.",
+        "links": [
+          {
+            "titel": "Trump: Putin stimmt zwei kurzen Feuerpausen zu",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html",
+            "datum": "2026-12-11",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Donald Trump hat am 11. Dezember 2026 erklärt, Putin stimme zwei kurzen Waffenruhen um Silvester und das orthodoxe Weihnachten sowie einem Gefangenenaustausch von 3.404 Personen zu. Was ist belegt, was fehlt noch, und wie verliefen frühere Waffenruhen?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "stand": "2026-12-12T06:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-12-sport-06",
+      "bereich": "sport",
+      "schlagzeile": "Handball-EM: DHB-Frauen schlagen Polen 36:24 und führen die Hauptrunde an",
+      "kurz": "Die deutschen Handballerinnen haben in der EM-Hauptrunde in Kattowitz Polen 36:24 (Halbzeit 23:12) geschlagen, den vierten Sieg im vierten Turnierspiel. Beste Werferin war Kapitänin Antje Döll mit 9 Toren.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-11",
+      "hintergrund": "Es war das torreichste EM-Spiel in der Geschichte der deutschen Frauen. Die besten zwei der sechs Hauptrundenteams erreichen das Halbfinale. Am Sonntag (13. Dezember, 18 Uhr) wartet Frankreich, der Olympia-Zweite, am 15. Dezember Kroatien, am 16. Dezember die Niederlande. Das Halbfinale steht am 18. Dezember in Kattowitz an; Deutschland wäre bei Erfolg erstmals seit 2008 wieder dabei.",
+      "warum_wichtig": "Der Sieg bringt das Team in gute Ausgangslage für das erste EM-Halbfinale seit 2008.",
+      "quellen": [
+        {
+          "titel": "Deutschland mit Kantersieg gegen Polen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-hauptrunde-deutschland-polen-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); ein zweiter Ergebnisbericht war nicht abrufbar. Die Angabe „Halbfinale seit 2008“ stammt aus dem Artikel.",
+      "vertiefung": {
+        "text": "Das DHB-Team blieb in der Vorrunde ungeschlagen (u. a. 33:13 gegen Serbien) und musste mit mehreren Ausfällen durch eine Krankheitswelle umgehen. Torhüterin Nicole Roth wurde nachnominiert.",
+        "links": [
+          {
+            "titel": "Deutschland mit Kantersieg gegen Polen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-hauptrunde-deutschland-polen-100.html",
+            "datum": "2026-12-11",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die deutschen Handballerinnen haben bei der EM 2026 in der Hauptrunde Polen 36:24 besiegt. Wie ist die Tabelle, welche Spiele stehen noch an und was braucht Deutschland für das Halbfinale?"
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-12-fact-01",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "GPT-6.3 Astra: Preise unverändert, API 25 % schneller",
+      "text": "Laut OpenAI kostet GPT-6.3 Astra wie der Vorgänger 8 $ je Million Eingabe-Tokens und 40 $ je Million Ausgabe-Tokens; die API-Geschwindigkeit ist im Standard- und Fast-Modus um 25 % höher (Stand 11. Dezember 2026). Artificial Analysis nennt dieselben Preise.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Introducing GPT-6.3 Astra",
+          "medium": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "datum": "2026-12-11",
+          "primaer": true
+        },
+        {
+          "titel": "GPT-6.3 Astra – Modellseite",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+          "datum": "2026-12-11",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-fact-02",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Spritpreisdeckel: Autobahntankstellen dürfen 35 Cent mehr",
+      "text": "Im Spritpreisdeckel gelten feste Margen von 0,153 €/l (E5), 0,122 € (E10) und 0,161 € (Diesel); Autobahntankstellen dürfen 35 Cent je Liter mehr verlangen (Stand 11. Dezember 2026). Die 35 Cent bestätigt auch die Reuters-Meldung zum Kabinettsbeschluss.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Spritpreisdeckel kommt: Was er bringen kann",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        },
+        {
+          "titel": "Deutschland beschliesst Spritpreisdeckel ab Januar (Kabinett, Reuters)",
+          "medium": "Reuters (über cash.ch)",
+          "url": "https://www.cash.ch/news/top-news/deutschland-beschliesst-spritpreisdeckel-ab-januar-989825",
+          "datum": "2026-12-02",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-fact-03",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "Auch zu niedrige Inflation gilt als Problem",
+      "text": "Der EZB-Rat peilt seit der Strategieüberprüfung im Juli 2021 mittelfristig 2 % Inflation an. Abweichungen nach oben und unten sind gleichermaßen unerwünscht; das Ziel von 2 % lässt zugleich einen Puffer gegen Deflation.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Preisstabilität",
+          "medium": "Europäische Zentralbank",
+          "url": "https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.de.html",
+          "datum": "2026-12-12",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-12-extra-01",
+      "art": "aktuell",
+      "thema": "Gesundheit",
+      "titel": "Pflegeausgaben von 24 auf über 73,8 Mrd. Euro",
+      "text": "Die Ausgaben der Pflegeversicherung stiegen von rund 24 Mrd. Euro (2013) auf über 73,8 Mrd. Euro im Vorjahr (Stand 11. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Das ändert sich mit der Pflegereform",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-bundestag-erste-stufe-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-extra-02",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "36:24: torreichstes EM-Spiel der DHB-Frauen",
+      "text": "Beim 36:24 gegen Polen am 11. Dezember 2026 erzielte Antje Döll 9 Tore; es war das torreichste EM-Spiel der deutschen Frauen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Deutschland mit Kantersieg gegen Polen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-hauptrunde-deutschland-polen-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-extra-03",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "AA-Omniscience: Rate „nicht halluziniert“ nur 33,66 %",
+      "text": "Laut Artificial Analysis liegt GPT-6.3 Astra beim AA-Omniscience-Test bei 66,23 % Genauigkeit; die Rate „nicht halluziniert“ beträgt 33,66 % (Stand 11. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "GPT-6.3 Astra – Modellseite",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+          "datum": "2026-12-11",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-extra-04",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "64,9 %: Klingbeils Ergebnis beim Parteitag 2025",
+      "text": "Klingbeil wurde im Juni 2025 ohne Gegenkandidaten mit 64,9 % als SPD-Chef bestätigt, laut ZDFheute das schlechteste Ergebnis eines SPD-Chefs ohne Gegenkandidaten.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Klingbeil kandidiert nicht wieder als SPD-Chef",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/klingbeil-spd-chef-keine-kandidatur-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-extra-05",
+      "art": "aktuell",
+      "thema": "Ukraine",
+      "titel": "3.404 Gefangene sollen ausgetauscht werden",
+      "text": "Nach Trumps Angabe sollen 3.404 Gefangene ausgetauscht werden, je zur Hälfte aus Russland und der Ukraine (Stand 11. Dezember 2026, nicht vom Kreml bestätigt).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Trump: Putin stimmt zwei kurzen Feuerpausen zu",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-11",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-persistenter-modus",
+    "wort": "Persistenter Modus",
+    "erklaerung": "Ein Betriebsmodus, in dem ein KI-Modell nicht nach Sekunden antwortet, sondern Stunden bis zu einem Tag an einer Aufgabe weiterarbeitet und dabei Ergebnisse prüft und verbessert. OpenAI nutzt ihn für GPT-6.3 Astra in Codex und der Responses API.",
+    "meldung_id": "2026-12-12-ki_tech-04",
+    "status": "bestaetigt",
+    "quellen": [
+      {
+        "titel": "Introducing GPT-6.3 Astra",
+        "medium": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "datum": "2026-12-11",
+        "primaer": true
+      },
+      {
+        "titel": "GPT-6.3 Astra – Modellseite",
+        "medium": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+        "datum": "2026-12-11",
+        "primaer": true
+      }
+    ]
+  }
+}
