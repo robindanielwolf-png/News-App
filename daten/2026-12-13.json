@@ -1,0 +1,597 @@
+{
+  "version": 2,
+  "datum": "2026-12-13",
+  "erstellt_um": "2026-12-13T05:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-13-de_eu-01",
+      "bereich": "de_eu",
+      "laeuft_noch": true,
+      "stand": "2026-12-13T05:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "SPD nominiert Schwesig für Doppelspitze – Klingbeil tritt nicht mehr an",
+      "kurz": "Präsidium und Parteivorstand der SPD haben Manuela Schwesig einstimmig als „Teil einer Doppelspitze“ nominiert. Wer neben ihr antritt, ist offen; Hubertus Heil will ebenfalls kandidieren.",
+      "status": "unklar",
+      "ereignis_datum": "2026-12-12",
+      "hintergrund": "Nach einer außerplanmäßigen Präsidiumssitzung am Samstag soll Schwesig mit dem amtierenden Parteichef Lars Klingbeil Gespräche über ein Team führen; das Vorschlagsrecht für den Partner liegt bei ihr. Klingbeil tritt nicht erneut an und führt die Partei seit dem Rücktritt von Bärbel Bas im Oktober allein. Verteidigungsminister Boris Pistorius und Bremens Bürgermeister Andreas Bovenschulte haben abgewinkt. Mehrere SPD-Oberbürgermeister bringen Leipzigs Oberbürgermeister Burkhard Jung (68) als Co-Vorsitzenden ins Gespräch; ob er antreten würde, ist offen. Gewählt wird auf einem zweitägigen Parteitag in Bremen Mitte Januar.",
+      "warum_wichtig": "Die SPD stellt ihre Führung neu auf; die Besetzung der Doppelspitze prägt auch das Verhältnis zur Union in der Koalition.",
+      "quellen": [
+        {
+          "titel": "SPD nominiert Schwesig als „Teil einer Doppelspitze“",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        },
+        {
+          "titel": "Mehrere SPD-Oberbürgermeister wollen Burkhard Jung als SPD-Co-Vorsitzenden",
+          "medium": "Tagesspiegel (dpa)",
+          "url": "https://www.tagesspiegel.de/politik/dpa-mehrere-spd-oberburgermeister-wollen-burkhard-jung-als-spd-co-vorsitzenden-16401226.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Lage entwickelt sich: Ein Partner für Schwesig ist nicht benannt, gesichert ist nur die Nominierung. Die Gremien kommen laut ZDFheute am Mittwoch erneut zusammen.",
+      "vertiefung": {
+        "text": "Die gesamte SPD-Spitze wird neu gewählt, nachdem Bärbel Bas im Oktober zurückgetreten war. Klingbeil hatte seinen Verzicht am 11. Dezember erklärt (siehe Ausgabe vom 12. Dezember). Schwesig regiert Mecklenburg-Vorpommern und will das Amt nach ZDFheute-Angaben behalten.",
+        "links": [
+          {
+            "titel": "SPD nominiert Schwesig als „Teil einer Doppelspitze“",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html",
+            "datum": "2026-12-12",
+            "primaer": false
+          },
+          {
+            "titel": "Mehrere SPD-Oberbürgermeister wollen Burkhard Jung als SPD-Co-Vorsitzenden",
+            "medium": "Tagesspiegel (dpa)",
+            "url": "https://www.tagesspiegel.de/politik/dpa-mehrere-spd-oberburgermeister-wollen-burkhard-jung-als-spd-co-vorsitzenden-16401226.html",
+            "datum": "2026-12-12",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die SPD hat am 12. Dezember 2026 Manuela Schwesig als Teil einer Doppelspitze für den Parteivorsitz nominiert; Lars Klingbeil tritt nicht mehr an, Hubertus Heil will kandidieren und Burkhard Jung wird als Co-Vorsitzender ins Gespräch gebracht. Wie läuft die Wahl der neuen SPD-Spitze beim Parteitag in Bremen im Januar ab, und welche Folgen hat sie für die Koalition?"
+      }
+    },
+    {
+      "id": "2026-12-13-de_eu-02",
+      "bereich": "de_eu",
+      "laeuft_noch": false,
+      "stand": "2026-12-13T05:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "Belgiens Regierung tritt zurück: König nimmt Rücktritt von De Wever an",
+      "kurz": "Premier Bart De Wever hat am 12. Dezember nach gescheiterten Haushaltsverhandlungen den Rücktritt angeboten; König Philippe nahm ihn an. Die Regierung führt vorerst geschäftsführend weiter, ob es Neuwahlen gibt, ist offen.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-12",
+      "hintergrund": "Die fünf Koalitionsparteien konnten sich nicht auf Steuerreformen und Ausgabenkürzungen für den Haushalt 2027 einigen; es geht um ein Sparziel von rund 10 Milliarden Euro bis 2029. De Wever hatte schon Anfang November seinen Rücktritt angeboten, der König lehnte damals ab und setzte eine Frist. Die Parteichefs verhandelten zuletzt in einem abgeschirmten Konklave. Die Regierung wurde im Februar 2025 vereidigt, fast acht Monate nach der Wahl. Belgien ist stark verschuldet; die EU-Kommission erwartet laut Euronews einen Schuldenstand von 110 % des BIP in diesem Jahr.",
+      "warum_wichtig": "Ein EU-Gründungsstaat steht ohne handlungsfähige Regierung da, während Sparzwang und höhere Verteidigungsausgaben anstehen.",
+      "quellen": [
+        {
+          "titel": "Streit über Haushalt: Belgiens Premier tritt zurück",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/belgien-ministerpraesident-de-wever-ruecktritt-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        },
+        {
+          "titel": "Belgian government collapses as king accepts PM Bart De Wever's resignation",
+          "medium": "Euronews (AFP/AP)",
+          "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Wie es weitergeht (Neuwahl, neuer Regierungsbildner), ist in beiden Quellen offen.",
+      "vertiefung": {
+        "text": "Eine geschäftsführende Regierung darf laufende Geschäfte erledigen, aber keine großen neuen Vorhaben beschließen. Belgien brauchte nach der Wahl 2024 fast acht Monate, bis die Regierung stand.",
+        "links": [
+          {
+            "titel": "Streit über Haushalt: Belgiens Premier tritt zurück",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/belgien-ministerpraesident-de-wever-ruecktritt-100.html",
+            "datum": "2026-12-12",
+            "primaer": false
+          },
+          {
+            "titel": "Belgian government collapses as king accepts PM Bart De Wever's resignation",
+            "medium": "Euronews (AFP/AP)",
+            "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+            "datum": "2026-12-12",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der belgische Premier Bart De Wever ist am 12. Dezember 2026 nach dem Scheitern der Haushaltsverhandlungen zurückgetreten, und König Philippe hat den Rücktritt angenommen. Wie geht es in Belgien jetzt weiter (Regierungsbildung, mögliche Neuwahl), und worum ging es im Haushaltsstreit?"
+      }
+    },
+    {
+      "id": "2026-12-13-wirtschaft-03",
+      "bereich": "wirtschaft",
+      "laeuft_noch": false,
+      "stand": "2026-12-13T05:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "Gasspeicher zu Winterbeginn nur etwa halb voll – Versorgung laut Experten stabil",
+      "kurz": "Deutschlands Gasspeicher waren zum 1. November nur zu 61 % gefüllt (Ziel: 80 %) und liegen nun unter 50 %. Experten sehen eine Warnung, aber noch keine Versorgungskrise.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-12",
+      "hintergrund": "ZDFheute zufolge ist der Füllstand der niedrigste zu Winterbeginn seit Beginn der Datenerhebung 2011. Der Verbrauch lag zuletzt wegen früher Kälte Ende November über dem Durchschnitt. Norwegen liefert etwa die Hälfte der importierten Menge, Flüssiggas kommt über Terminals im Norden. Selbst bei vollen Speichern reichte das Gas ohne Zulieferung nur für rund zwei durchschnittliche Wintermonate. Die gesetzliche Vorgabe nennt 80 % zum 1. November und 30 % zum 1. Februar.",
+      "warum_wichtig": "Ein kalter Winter bei schwacher Pufferwirkung der Speicher kann Preise treiben und Nachfragen nach Vorsorge auslösen.",
+      "quellen": [
+        {
+          "titel": "Gasspeicher und Gasverbrauch: Wie es um unsere Gasversorgung steht",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/gasversorgung-energiesicherheit-deutschland-pipelines-russland-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        },
+        {
+          "titel": "Gasspeicherfüllstände (Zielvorgaben und Datenreihe)",
+          "medium": "Bundesnetzagentur",
+          "url": "https://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/_svg/Gasspeicher_Fuellstand/Speicherfuellstand.html",
+          "datum": "2026-12-12",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Die Bundesnetzagentur-Seite belegt die Zielvorgaben, nennt den aktuellen Prozentwert aber nur in der Grafik. Der genaue aktuelle Füllstand ist im ZDFheute-Artikel nicht beziffert („unter der Hälfte“); Pressebericht nannte 47,4 % am 9. Dezember (nicht Klasse A).",
+      "vertiefung": {
+        "text": "Datenquelle ist die europäische Plattform AGSI+. Einzelne Speicher können über 100 % melden, weil das Arbeitsgasvolumen je nach Druck und Temperatur schwankt. Ein Forscher der Universität Oxford fordert langfristig weniger Gasverbrauch durch Elektrifizierung.",
+        "links": [
+          {
+            "titel": "Gasspeicher und Gasverbrauch: Wie es um unsere Gasversorgung steht",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/gasversorgung-energiesicherheit-deutschland-pipelines-russland-100.html",
+            "datum": "2026-12-12",
+            "primaer": false
+          },
+          {
+            "titel": "Gasspeicherfüllstände (Zielvorgaben und Datenreihe)",
+            "medium": "Bundesnetzagentur",
+            "url": "https://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/_svg/Gasspeicher_Fuellstand/Speicherfuellstand.html",
+            "datum": "2026-12-12",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Die deutschen Gasspeicher sind Mitte Dezember 2026 nur noch etwa halb voll; das Ziel von 80 % zum 1. November wurde verfehlt. Wie riskant ist das für diesen Winter, wie stark hängt Deutschland von Importen ab, und was steht in der Gasspeicherfüllstandsverordnung?"
+      }
+    },
+    {
+      "id": "2026-12-13-ki_tech-04",
+      "bereich": "ki_tech",
+      "laeuft_noch": false,
+      "stand": "2026-12-13T05:30:00+01:00",
+      "modelle": [
+        "Beam 2.0 (Pre-RL)",
+        "Kimi K3.1 Pro",
+        "Amazon Ergo",
+        "Claude Fable 5.2"
+      ],
+      "benchmarks": {
+        "hersteller": [],
+        "unabhaengig": [
+          {
+            "test": "Artificial Analysis Intelligence Index (Beam 2.0 Pre-RL gegen Beam 1.0)",
+            "wert": "31 gegenüber rund 18",
+            "vorn": "Beam 2.0 (Pre-RL)",
+            "vergleich_mit": "Beam 1.0",
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint"
+          },
+          {
+            "test": "Terminal-Bench-Science (offene Modelle)",
+            "wert": "Beam 2.0 23 %, Kimi K3.1 Pro 34 %",
+            "vorn": "Kimi K3.1 Pro",
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint"
+          },
+          {
+            "test": "Terminal-Bench 4.1 (US-offene Modelle)",
+            "wert": "Beam 2.0 36 %, Amazon Ergo 49 %",
+            "vorn": "Amazon Ergo",
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint"
+          },
+          {
+            "test": "AA-Briefcase Elo (offene Modelle)",
+            "wert": "Beam 2.0 1595, Kimi K3.1 Pro 1667, Amazon Ergo 1630",
+            "vorn": "Kimi K3.1 Pro",
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint"
+          }
+        ],
+        "hinweis": "noch keine Herstellerangaben; Vergleich mit Claude Fable 5.2 (Index 65) nur grob, da Pre-RL-Stand und andere Modellklasse. Die offenen Konkurrenten liegen bei mehreren Tests vorn."
+      },
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "Reflection Beam 2.0 (Vorabversion): Offenes Modell legt im Test stark zu, bleibt hinter Spitze",
+      "kurz": "Artificial Analysis hat einen Pre-RL-Checkpoint von Reflections kommendem Modell Beam 2.0 getestet: 31 Punkte im Intelligence Index (Beam 1.0: rund 18). Unter offenen Modellen liegt er bei mehreren Tests hinter Kimi K3.1 Pro und Amazon Ergo.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-11",
+      "hintergrund": "Es ist ein Zwischenstand vor dem abschließenden Reinforcement-Learning, keine fertige Veröffentlichung. Terminal-Bench 4.1 (agentisches Coding): 36 % nach 3 % bei Beam 1.0. Terminal-Bench-Science: 23 % (zuvor unter 1 %). AA-Briefcase (Wissensarbeit): Elo 1595 nach 976. Der Cyber Index stieg von 34 auf 47. Zum Vergleich: Claude Fable 5.2 steht laut Artificial Analysis bei 65 Punkten im Index.",
+      "warum_wichtig": "Zeigt, wie schnell offene US-Modelle aufholen – die endgültigen Werte nach dem RL-Training stehen aber noch aus.",
+      "quellen": [
+        {
+          "titel": "Evaluating a Beam 2.0 Pre-RL Checkpoint",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint",
+          "datum": "2026-12-11",
+          "primaer": true
+        },
+        {
+          "titel": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "datum": "2026-12-11",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Nur eine Testquelle (Artificial Analysis selbst), keine zweite Bestätigung. Artikeldatum 11. Dezember ohne Uhrzeit. Frühere Berichte nannten für Beam 1.0 einen Index-Wert von 30; AA nennt jetzt rund 18 (vermutlich andere Indexversion) – daher Wert unsicher.",
+      "vertiefung": {
+        "text": "Reflection ist ein US-Labor, das im Oktober 2026 sein erstes offenes Modell Beam (Apache 2.0) veröffentlichte. Offene Modelle stellen die Gewichte öffentlich zur Verfügung, sodass sie selbst betrieben werden können.",
+        "links": [
+          {
+            "titel": "Evaluating a Beam 2.0 Pre-RL Checkpoint",
+            "medium": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint",
+            "datum": "2026-12-11",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Artificial Analysis hat am 11. Dezember 2026 einen Pre-RL-Checkpoint des offenen Modells Beam 2.0 von Reflection getestet (Intelligence Index 31, Terminal-Bench 4.1 36 %). Wie gut ist das im Vergleich zu Kimi K3.1 Pro, Amazon Ergo und den geschlossenen Spitzenmodellen, und was bedeutet „Pre-RL“?"
+      }
+    },
+    {
+      "id": "2026-12-13-welt-05",
+      "bereich": "welt",
+      "laeuft_noch": true,
+      "stand": "2026-12-13T05:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "Serbien: Explosionen in Sprengstofffabrik bei Belgrad – mind. 11 Tote, fast 1.800 Verletzte",
+      "kurz": "Bei Explosionen in der Fabrik Prva Iskra in Barič, rund 30 km von Belgrad entfernt, starben in der Nacht zum 12. Dezember mindestens 11 Menschen; knapp 1.800 wurden verletzt. Die Ursache ist unklar, Sabotage wird nicht ausgeschlossen.",
+      "status": "unklar",
+      "ereignis_datum": "2026-12-12",
+      "hintergrund": "Die erste Explosion ereignete sich kurz nach 3 Uhr. Laut Behörden wurde der Ort mit rund 6.000 Einwohnern evakuiert (ZDFheute nennt 6.600 evakuierte Anwohner), Häuser stürzten ein, rund 340 Menschen verloren ihr Zuhause. Der Werksleiter sprach von einer Detonation im Bereich mit großen Sprengstoffmengen bzw. im Trocknungsprozess. Verteidigungsminister Bratislav Gašić schloss Sabotage nicht aus, belegte sie aber nicht; Präsident Vučić nannte die Explosionen laut AP „sehr verdächtig“. Unter den Verletzten sind 41 Kinder und 14 chinesische Staatsbürger.",
+      "warum_wichtig": "Eine der schwersten Industrieexplosionen Europas der letzten Jahre; ob ein Unfall oder ein Anschlag dahintersteckt, hat sicherheitspolitische Folgen.",
+      "quellen": [
+        {
+          "titel": "Explosion in Serbien: Elf Tote und fast 1.800 Verletzte",
+          "medium": "ZDFheute (AP, AFP, dpa, Reuters)",
+          "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        },
+        {
+          "titel": "Serbia explosion: Prva Iskra Baric factory near Belgrade kills at least 11",
+          "medium": "ABC7 San Francisco (AP)",
+          "url": "https://abc7news.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/",
+          "datum": "2026-12-12",
+          "primaer": false
+        },
+        {
+          "titel": "Sabotage in Serbien? Was bekannt ist – und was nicht",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/explosion-serbien-sabotage-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Opferzahlen vorläufig und je nach Quelle leicht unterschiedlich (ZDFheute: fast 1.800, AP: über 1.770); Ermittler konnten laut ZDFheute erst am Sonntag vor Ort beginnen. Spekulationen über russische Sabotage sind nicht belegt.",
+      "vertiefung": {
+        "text": "Prva Iskra wurde 1938 gegründet und stellt hochexplosive Stoffe wie TNT her. Ein Chemiker warnt, dass reaktive Sprengstoffe noch im Schutt liegen könnten. Trinkwasser und Strom fielen in der Umgebung aus.",
+        "links": [
+          {
+            "titel": "Explosion in Serbien: Elf Tote und fast 1.800 Verletzte",
+            "medium": "ZDFheute (AP, AFP, dpa, Reuters)",
+            "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html",
+            "datum": "2026-12-12",
+            "primaer": false
+          },
+          {
+            "titel": "Sabotage in Serbien? Was bekannt ist – und was nicht",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/explosion-serbien-sabotage-100.html",
+            "datum": "2026-12-12",
+            "primaer": false
+          },
+          {
+            "titel": "Serbia explosion: Prva Iskra Baric factory near Belgrade kills at least 11",
+            "medium": "ABC7 San Francisco (AP)",
+            "url": "https://abc7news.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/",
+            "datum": "2026-12-12",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Bei Explosionen in der Sprengstofffabrik Prva Iskra in Barič bei Belgrad starben am 12. Dezember 2026 mindestens 11 Menschen, fast 1.800 wurden verletzt. Was ist über die Ursache bekannt, welche Hinweise gibt es auf Sabotage, und wie läuft die Ermittlung?"
+      }
+    },
+    {
+      "id": "2026-12-13-welt-06",
+      "bereich": "welt",
+      "laeuft_noch": true,
+      "stand": "2026-12-13T05:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "US-Kongress billigt Übergangshaushalt – Shutdown vorerst abgewendet",
+      "kurz": "Der US-Senat stimmte am Abend des 11. Dezember dem Übergangshaushalt zu, das Repräsentantenhaus hatte zuvor zugestimmt. Die Finanzierung der meisten Regierungsgeschäfte gilt bis zum 19. März.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-11",
+      "hintergrund": "Die Abstimmung fiel wenige Stunden vor Ablauf der bisherigen Finanzierung. Die Legislative, militärische Bauvorhaben und Veteranenangelegenheiten sind für das ganze Haushaltsjahr finanziert. Trumps Unterschrift war zum Redaktionsschluss laut ZDFheute noch nicht bestätigt. Das Haushaltsjahr endet in den USA Ende September; der vorige Shutdown war der längste der US-Geschichte.",
+      "warum_wichtig": "Ein Shutdown hätte Bundesbehörden lahmgelegt; die nächste Frist im März birgt neuen Streit.",
+      "quellen": [
+        {
+          "titel": "Shutdown abgewendet: US-Kongress billigt Haushalt",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/usa-kongress-haushalt-einigung-102.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); Stimmenzahl, Gesamtsumme und Unterschrift nicht genannt bzw. nicht bestätigt.",
+      "vertiefung": {
+        "text": "Ein Übergangshaushalt schreibt Ausgaben meist auf dem alten Niveau fort. Läuft er aus, ohne dass ein neuer Haushalt steht, droht ein Shutdown.",
+        "links": [
+          {
+            "titel": "Shutdown abgewendet: US-Kongress billigt Haushalt",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/usa-kongress-haushalt-einigung-102.html",
+            "datum": "2026-12-12",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der US-Kongress hat am 11. Dezember 2026 einen Übergangshaushalt beschlossen, der die Finanzierung der meisten Regierungsgeschäfte bis zum 19. März sichert. Wie funktioniert so ein Übergangshaushalt, und wie wahrscheinlich ist ein neuer Shutdown im März?"
+      }
+    },
+    {
+      "id": "2026-12-13-sport-07",
+      "bereich": "sport",
+      "laeuft_noch": false,
+      "stand": "2026-12-13T05:30:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "schlagzeile": "BVB schlägt Augsburg 4:2 – alle vier Tore nach Standards, 30 Punkte",
+      "kurz": "Borussia Dortmund gewann am 13. Spieltag 4:2 (4:0) gegen Augsburg und führt mit 30 Punkten, vier vor Bayern, das am Samstag noch in Hoffenheim spielte. Alle Dortmunder Tore fielen nach ruhenden Bällen.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-12",
+      "hintergrund": "Tore: Eigentor Juma Bah (17.), Fábio Silva (27.), Felix Nmecha (36.), Serhou Guirassy (41.); für Augsburg trafen Anton Kade (46.) und Fabian Rieder (69.). Nach ZDFheute waren es erstmals seit Beginn der Datenerhebung 1992 drei Dortmunder Ligatore nach Ecken in einem Spiel. Torwart Gregor Kobel fehlte nach einer Knie-OP, Alexander Meyer vertrat ihn. Augsburgs Serie von vier Siegen riss. Gladbach spielte am selben Tag 2:2 gegen Frankfurt und bleibt Letzter.",
+      "warum_wichtig": "Dortmund festigt die Tabellenführung vor dem Bayern-Spiel und der Winterpause.",
+      "quellen": [
+        {
+          "titel": "BVB knackt Augsburg mit Standard-Festival",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-13-spieltag-borussia-dortmund-augsburg-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        },
+        {
+          "titel": "BVB schlägt Augsburg und sichert Tabellenführung",
+          "medium": "Tagesspiegel (dpa)",
+          "url": "https://www.tagesspiegel.de/sport/dpa-fussball-bundesliga-bvb-schlagt-augsburg-und-sichert-tabellenfuhrung-16401121.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ],
+      "vertiefung": {
+        "text": "Bayern lag vor seinem Samstagsspiel vier Punkte hinter dem BVB. Gladbach ist mit sechs Punkten aus 13 Spielen Tabellenletzter (ZDFheute).",
+        "links": [
+          {
+            "titel": "BVB knackt Augsburg mit Standard-Festival",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-13-spieltag-borussia-dortmund-augsburg-100.html",
+            "datum": "2026-12-12",
+            "primaer": false
+          },
+          {
+            "titel": "BVB schlägt Augsburg und sichert Tabellenführung",
+            "medium": "Tagesspiegel (dpa)",
+            "url": "https://www.tagesspiegel.de/sport/dpa-fussball-bundesliga-bvb-schlagt-augsburg-und-sichert-tabellenfuhrung-16401121.html",
+            "datum": "2026-12-12",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Borussia Dortmund hat am 12. Dezember 2026 den FC Augsburg 4:2 geschlagen und führt die Bundesliga mit 30 Punkten an. Wie ist der Stand im Titelrennen mit Bayern München, und wie ungewöhnlich ist es, dass alle Tore nach Standardsituationen fielen?"
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-13-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Belgien: 10 Mrd. Euro Sparziel bis 2029",
+      "text": "Belgiens Koalition scheiterte am 12. Dezember 2026 daran, bis 2029 rund 10 Milliarden Euro im Haushalt einzusparen. Die EU-Kommission erwartet laut Euronews für dieses Jahr einen Schuldenstand von 110 % des BIP.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Streit über Haushalt: Belgiens Premier tritt zurück",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/belgien-ministerpraesident-de-wever-ruecktritt-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        },
+        {
+          "titel": "Belgian government collapses as king accepts PM Bart De Wever's resignation",
+          "medium": "Euronews (AFP/AP)",
+          "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-fact-02",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "BVB: erstmals drei Ligatore nach Ecken in einem Spiel",
+      "text": "Dortmund erzielte beim 4:2 gegen Augsburg am 12. Dezember 2026 drei Tore nach Ecken – laut ZDFheute erstmals seit Beginn der Datenerhebung 1992 in einem Bundesliga-Spiel.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "BVB knackt Augsburg mit Standard-Festival",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-13-spieltag-borussia-dortmund-augsburg-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-fact-03",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "Gasspeicher: bei vollem Tank nur rund zwei Wintermonate Puffer",
+      "text": "Selbst bei vollen Speichern käme Deutschland laut ZDFheute ohne zusätzliche Lieferungen nur etwa zwei durchschnittliche Wintermonate aus; Gas wird überwiegend importiert, rund die Hälfte aus Norwegen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Gasspeicher und Gasverbrauch: Wie es um unsere Gasversorgung steht",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/gasversorgung-energiesicherheit-deutschland-pipelines-russland-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-13-extra-01",
+      "thema": "Welt",
+      "titel": "Prva Iskra wurde 1938 gegründet",
+      "text": "Die Fabrik in Barič, in der am 12. Dezember 2026 die Explosionen stattfanden, besteht seit 1938 und stellt hochexplosive Stoffe wie TNT her.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Sabotage in Serbien? Was bekannt ist – und was nicht",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/explosion-serbien-sabotage-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        },
+        {
+          "titel": "Serbia explosion: Prva Iskra Baric factory near Belgrade kills at least 11",
+          "medium": "ABC7 San Francisco (AP)",
+          "url": "https://abc7news.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-extra-02",
+      "thema": "Wirtschaft",
+      "titel": "Gasspeicher: 80 % zum 1. November, 30 % zum 1. Februar",
+      "text": "Die gesetzlichen Füllstandsziele lauten 80 % zum 1. November und 30 % zum 1. Februar (Ausnahmen für einzelne Speicher). Zum 1. November 2026 lagen die Speicher laut ZDFheute bei 61 %.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Gasspeicherfüllstände (Zielvorgaben und Datenreihe)",
+          "medium": "Bundesnetzagentur",
+          "url": "https://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/_svg/Gasspeicher_Fuellstand/Speicherfuellstand.html",
+          "datum": "2026-12-12",
+          "primaer": true
+        },
+        {
+          "titel": "Gasspeicher und Gasverbrauch: Wie es um unsere Gasversorgung steht",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/gasversorgung-energiesicherheit-deutschland-pipelines-russland-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-extra-03",
+      "thema": "Politik",
+      "titel": "Burkhard Jung: Leipzigs OB seit 2006",
+      "text": "Der 68-Jährige ist Präsident des Deutschen Städtetags; mehrere SPD-Oberbürgermeister wollen ihn als Co-Vorsitzenden neben Schwesig.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Mehrere SPD-Oberbürgermeister wollen Burkhard Jung als SPD-Co-Vorsitzenden",
+          "medium": "Tagesspiegel (dpa)",
+          "url": "https://www.tagesspiegel.de/politik/dpa-mehrere-spd-oberburgermeister-wollen-burkhard-jung-als-spd-co-vorsitzenden-16401226.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-extra-04",
+      "thema": "Welt",
+      "titel": "US-Übergangshaushalt gilt bis 19. März",
+      "text": "Die Finanzierung der meisten US-Regierungsgeschäfte ist laut ZDFheute bis zum 19. März gesichert; Legislative, Militärbauten und Veteranenangelegenheiten sind für das ganze Haushaltsjahr finanziert.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Shutdown abgewendet: US-Kongress billigt Haushalt",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/usa-kongress-haushalt-einigung-102.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-extra-05",
+      "thema": "KI",
+      "titel": "Beam 2.0 (Pre-RL): Cyber Index von 34 auf 47",
+      "text": "Laut Artificial Analysis stieg der Cyber Index von Reflections Beam von 34 (Beam 1.0) auf 47 beim Pre-RL-Checkpoint von Beam 2.0; CyberGym-E2E-AA von 45 % auf 64 %.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Evaluating a Beam 2.0 Pre-RL Checkpoint",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint",
+          "datum": "2026-12-11",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-pre-rl-checkpoint",
+    "wort": "Pre-RL-Checkpoint",
+    "erklaerung": "Ein Zwischenstand eines KI-Modells, bevor das abschließende Training durch Belohnung (Reinforcement Learning) erfolgt ist. Die Werte können sich bis zur fertigen Version noch deutlich ändern.",
+    "meldung_id": "2026-12-13-ki_tech-04",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Evaluating a Beam 2.0 Pre-RL Checkpoint",
+        "medium": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint",
+        "datum": "2026-12-11",
+        "primaer": true
+      }
+    ]
+  }
+}

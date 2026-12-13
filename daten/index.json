@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-12T04:36:32.605Z",
+  "aktualisiert": "2026-12-13T04:38:06.276Z",
   "tage": [
+    {
+      "datum": "2026-12-13",
+      "datei": "2026-12-13.json",
+      "meldungen": 7,
+      "schlagzeile": "SPD nominiert Schwesig für Doppelspitze – Klingbeil tritt nicht mehr an",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-12",
       "datei": "2026-12-12.json",
