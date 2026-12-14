@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-13T04:38:06.276Z",
+  "aktualisiert": "2026-12-14T04:36:16.154Z",
   "tage": [
+    {
+      "datum": "2026-12-14",
+      "datei": "2026-12-14.json",
+      "meldungen": 7,
+      "schlagzeile": "Bundesweite Proteste gegen AfD-Regierung in Sachsen-Anhalt: Veranstalter nennen über 130.000",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-13",
       "datei": "2026-12-13.json",

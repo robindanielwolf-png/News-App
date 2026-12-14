@@ -1,0 +1,556 @@
+{
+  "version": 2,
+  "datum": "2026-12-14",
+  "erstellt_um": "2026-12-14T05:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-14-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Bundesweite Proteste gegen AfD-Regierung in Sachsen-Anhalt: Veranstalter nennen über 130.000",
+      "kurz": "Am 12. Dezember demonstrierten laut Veranstaltern über 130.000 Menschen in mehr als 40 Städten gegen die erste AfD-geführte Landesregierung. Die Polizei zählte in Hamburg über 20.000 und in Berlin etwa 8.000 Teilnehmer.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-12",
+      "stand": "2026-12-14T05:30:00+01:00",
+      "hintergrund": "Ulrich Siegmund (AfD) wurde am 8. Dezember zum Ministerpräsidenten von Sachsen-Anhalt gewählt. Aufgerufen hatten unter anderem Campact, Fridays for Future und das Bündnis „Zeit zum Handeln“. Die Gesamtzahl stammt von den Veranstaltern; die Polizei nannte für Hamburg über 20.000 (Veranstalter: rund 30.000) und für Berlin etwa 8.000 (Veranstalter: rund 30.000). Die Demonstrierenden fordern, dass die CDU Kooperation mit der AfD ausschließt und ein Verbotsverfahren geprüft wird. Zudem kündigte der DGB an, Landesbedienstete zu unterstützen, die rechtlich fragwürdige Anweisungen verweigern.",
+      "warum_wichtig": "Erstmals führt die AfD in Deutschland eine Landesregierung; die Reaktionen von Zivilgesellschaft, Gewerkschaften und Union prägen die politische Debatte.",
+      "quellen": [
+        {
+          "titel": "Bundesweite Proteste gegen AfD: Zehntausende auf den Straßen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        },
+        {
+          "titel": "DGB kündigt konkreten Widerstand gegen AfD-Politik an (dpa)",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-dgb-kuendigt-konkreten-widerstand-gegen-afd-politik-an/100277284.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Gesamtzahl (über 130.000) nur von den Veranstaltern, laut ZDFheute; die Polizeizahlen weichen deutlich ab (unterschiedliche Zählweise, kein Widerspruch in der Sache). Die dpa-Meldung über den DGB belegt nur die geplanten Proteste, nicht die Teilnehmerzahlen.",
+      "vertiefung": {
+        "text": "Siegmund führt laut dpa eine Minderheitsregierung und will das 100-Tage-Programm der AfD schneller umsetzen. Über ein Parteiverbot entscheidet nach Art. 21 Abs. 4 Grundgesetz allein das Bundesverfassungsgericht; antragsberechtigt sind Bundestag, Bundesrat und Bundesregierung.",
+        "links": [
+          {
+            "titel": "Bundesweite Proteste gegen AfD: Zehntausende auf den Straßen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html",
+            "datum": "2026-12-12",
+            "primaer": false
+          },
+          {
+            "titel": "DGB kündigt konkreten Widerstand gegen AfD-Politik an (dpa)",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-dgb-kuendigt-konkreten-widerstand-gegen-afd-politik-an/100277284.html",
+            "datum": "2026-12-12",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Am 12. Dezember 2026 gab es bundesweit Proteste gegen die erste AfD-geführte Landesregierung in Sachsen-Anhalt unter Ministerpräsident Ulrich Siegmund. Wie unterscheiden sich Veranstalter- und Polizeizahlen bei solchen Demonstrationen, und wie läuft ein AfD-Verbotsverfahren rechtlich ab?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-14-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Weihnachtsgeschäft: 72 % der Händler laut HDE mit der Woche unzufrieden",
+      "kurz": "Laut HDE-Umfrage (11.–13. Dezember, rund 300 Händler) bewerteten 72 % die Geschäfte der vergangenen Woche als nicht gut. Der HDE erwartet 129,2 Mrd. Euro Umsatz im November und Dezember (+2 %, nicht preisbereinigt).",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-13",
+      "stand": "2026-12-14T05:30:00+01:00",
+      "hintergrund": "Nur etwa jeder siebte Händler war mit den Umsätzen zufrieden; bei kleinen Betrieben waren es 80 % Unzufriedene. 76 % berichteten von weniger Besuchern als im Vorjahr, 61 % blicken negativ auf die kommenden Tage. Die Prognose von 129,2 Mrd. Euro umfasst den gesamten Einzelhandel einschließlich Supermärkten und Online-Handel. Nach Abzug der Inflation bleibt kaum Wachstum. Pro Person planen Verbraucher laut HDE im Schnitt rund 262 Euro für Geschenke (2025: 263 Euro).",
+      "warum_wichtig": "Das Weihnachtsgeschäft ist für viele Händler die umsatzstärkste Zeit; schwache Zahlen zeigen die Konsumlaune und die Lage vor allem kleiner Geschäfte.",
+      "quellen": [
+        {
+          "titel": "Vor allem kleine Händler klagen über schwachen Advent",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/handel-weihnachten-weihnachtsgeschaeft-haendler-umsatz-100.html",
+          "datum": "2026-12-13",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Bisher nur ZDFheute (Daten des HDE, Umfrage unter rund 300 Händlern, Verbandsangabe); die HDE-Pressemitteilung selbst war nicht abrufbar.",
+      "vertiefung": {
+        "text": "Der HDE ist der Branchenverband des Einzelhandels; seine Umfragen sind Verbandsangaben unter einer begrenzten Zahl Händler und keine amtliche Statistik. Hauptgeschäftsführer Stefan Genth hofft auf zusätzliche Kaufimpulse in der letzten Woche vor den Feiertagen.",
+        "links": [
+          {
+            "titel": "Vor allem kleine Händler klagen über schwachen Advent",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/handel-weihnachten-weihnachtsgeschaeft-haendler-umsatz-100.html",
+            "datum": "2026-12-13",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der Handelsverband HDE meldet am 13. Dezember 2026, dass 72 % der befragten Einzelhändler mit der Geschäftsentwicklung der Vorwoche unzufrieden sind und 129,2 Mrd. Euro Umsatz für November und Dezember erwartet werden. Wie aussagekräftig sind solche Verbandsumfragen, und was bedeutet nominales Plus von 2 % real?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-14-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "OpenAI-Beweis zur erweiterten Riemann-Hypothese: Lean-Prüfung bestanden, Fachwelt skeptisch",
+      "kurz": "Der MIT-Mathematiker Andrew Sutherland hat OpenAIs Lean-Beweise für die erweiterte Riemann-Hypothese geprüft; alle Prüfungen bestanden. Er betont, dass dies nur die formale Aussage prüft, nicht ob sie die Behauptungen der Manuskripte abbildet.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-12",
+      "stand": "2026-12-14T05:30:00+01:00",
+      "hintergrund": "Laut Sutherlands Seite (Stand 12. Dezember, 21:00 UTC) umfasst die Lösung 1.081 Module und 199.784 Lean-Zeilen auf Basis von Mathlib; alle 2.008 Module wurden von zwei unabhängigen Kernel-Prüfern akzeptiert. Er nutzte dafür Claude Code. Laut The Decoder nannte der Mathematiker Abhishek Saha das rund 150-seitige Manuskript einen „psychedelischen Traum einer Super-KI“. Das OpenAI-Repository „openai/math“ enthält 748 Manuskripte; rund 42 % der Hauptergebnisse sind in Lean formalisiert, einige nicht formalisierte können Fehler enthalten. Konkurrierende Beweisbehauptungen gibt es auch von einem Anthropic-Mathematiker (Levent Alpöge); das Clay Mathematics Institute verlangte, dass formale Korrektheit allein nicht genügt.",
+      "warum_wichtig": "Wenn sich ein KI-Beweis bestätigt, wäre es ein Meilenstein für die Mathematik; zugleich fehlt bislang eine unabhängige menschliche Begutachtung.",
+      "quellen": [
+        {
+          "titel": "Verification of OpenAI's Lean proofs (A. Sutherland)",
+          "medium": "MIT Mathematics",
+          "url": "https://math.mit.edu/~drew/erh/",
+          "datum": "2026-12-12",
+          "primaer": true
+        },
+        {
+          "titel": "openai/math (Repository)",
+          "medium": "OpenAI / GitHub",
+          "url": "https://github.com/openai/math",
+          "datum": "2026-12-12",
+          "primaer": true
+        },
+        {
+          "titel": "Math professor calls OpenAI's new extended Riemann hypothesis proof 'a psychedelic dream conjured up by a superhuman AI'",
+          "medium": "The Decoder",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "datum": "2026-12-13",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Primär: Sutherlands Prüfseite (MIT). Das Repository nennt die erweiterte Riemann-Hypothese nicht ausdrücklich; die Angaben zum 150-seitigen Manuskript und zu Sahas Zitat stammen nur von The Decoder (Klasse B). Prüfung der Fachwelt läuft noch.",
+      "vertiefung": {
+        "text": "Ein Lean-Beweis wird vom Computer Schritt für Schritt kontrolliert, doch die Frage bleibt, ob die formalisierte Aussage der Behauptung im Papier entspricht. Frühere Ausgaben berichteten über den Streit um KI-Beweise zur Riemann-Vermutung.",
+        "links": [
+          {
+            "titel": "Verification of OpenAI's Lean proofs (A. Sutherland)",
+            "medium": "MIT Mathematics",
+            "url": "https://math.mit.edu/~drew/erh/",
+            "datum": "2026-12-12",
+            "primaer": true
+          },
+          {
+            "titel": "Math professor calls OpenAI's new extended Riemann hypothesis proof 'a psychedelic dream conjured up by a superhuman AI'",
+            "medium": "The Decoder",
+            "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+            "datum": "2026-12-13",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "OpenAI hat am 12. Dezember 2026 einen Lean-Beweis der erweiterten Riemann-Hypothese veröffentlicht, den Andrew Sutherland (MIT) mit Claude Code formal geprüft hat. Was genau bedeutet „formal verifiziert“, und warum reicht das allein nicht, um den Beweis als gesichert zu betrachten?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-14-ki_tech-02",
+      "bereich": "ki_tech",
+      "schlagzeile": "Telekom startet KI-Assistenten für Handytelefonate mit Live-Übersetzung",
+      "kurz": "Die Telekom startet am Dienstag den „Magenta AI Assistant“ im Mobilfunknetz: Gespräche werden live in 17 Sprachen übersetzt, auf Wunsch zusammengefasst. Bis Juni 2027 ist der Dienst kostenlos.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-14",
+      "stand": "2026-12-14T05:30:00+01:00",
+      "hintergrund": "Der Assistent läuft ohne App auf jedem Handy, setzt aber einen direkten Telekom-Vertrag voraus; Congstar-Kunden sind ausgeschlossen. Während eines Anrufs kann er auch Recherchefragen beantworten. Nach der Gratisphase kostet er laut Handelsblatt rund 2 Euro pro Tag, 3 Euro pro Woche oder 7 Euro pro Monat. Entwickelt wurde er mit OpenAI und ElevenLabs; Daten werden laut Telekom in der EU verarbeitet und nicht gespeichert. Gespräche ins Ausland können je nach Tarif zusätzlich kosten.",
+      "warum_wichtig": "KI wandert in klassische Telefonie: Ein Netzbetreiber bietet Übersetzung und Zusammenfassung direkt im Gespräch an.",
+      "quellen": [
+        {
+          "titel": "KI: Telekom startet KI-Assistenten für Handytelefonate",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/ki-telekom-startet-ki-assistenten-fuer-handytelefonate/100277471.html",
+          "datum": "2026-12-14",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur Handelsblatt (Klasse A); die Telekom-Pressemitteilung war nicht abrufbar. Angaben zu Datenschutz sind Herstellerangaben.",
+      "vertiefung": {
+        "text": "Die Telekom begründet das Angebot mit dem Rückgang der Gesprächsminuten im Mobilfunk: von 163 Mrd. (2021) auf 132 Mrd. (2025) laut Bundesnetzagentur.",
+        "links": [
+          {
+            "titel": "KI: Telekom startet KI-Assistenten für Handytelefonate",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/unternehmen/ki-telekom-startet-ki-assistenten-fuer-handytelefonate/100277471.html",
+            "datum": "2026-12-14",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die Telekom startet im Dezember 2026 den „Magenta AI Assistant“ für Handytelefonate (Live-Übersetzung in 17 Sprachen, Zusammenfassungen, Recherche im Gespräch), entwickelt mit OpenAI und ElevenLabs. Wie funktioniert so eine KI-Telefonübersetzung technisch, und welche Datenschutzfragen stellen sich, wenn die KI im Netz mithört?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-14-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "G20-Gipfel in Miami beginnt: Merz bittet Xi um Einfluss auf Russland",
+      "kurz": "Am Montag beginnt der zweitägige G20-Gipfel in Doral bei Miami unter Vorsitz von US-Präsident Trump. Kanzler Merz bat Chinas Präsident Xi laut Regierungskreisen, Druck auf Moskau auszuüben.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-14",
+      "stand": "2026-12-14T05:30:00+01:00",
+      "hintergrund": "Selenskyj ist nicht eingeladen, Südafrika bleibt ausgeschlossen, Russland schickt laut ZDFheute Außenminister Lawrow. Eine gemeinsame Abschlusserklärung gilt als unwahrscheinlich, unter anderem, weil Brasilien Erneuerbare Energien im Text will und Washington nicht (Al Jazeera). US-Vizepräsident Vance sagte vor dem Gipfel: „Die Ära des Globalismus ist vorbei“. Merz sprach zudem mit Indiens Premier Modi; beide forderten, dass Russland Friedensgesprächen zustimmt. Xi wünscht sich, dass Deutschland in der EU für Entgegenkommen im Handelsstreit mit China wirbt.",
+      "warum_wichtig": "Der Gipfel zeigt, wie sich die USA unter Trump von multilateraler Zusammenarbeit abwenden und welche Rolle Europa dabei einnimmt.",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg: Merz bittet Xi um Einflussnahme in Moskau",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/g20-gipfel-merz-xi-ukraine-russland-100.html",
+          "datum": "2026-12-14",
+          "primaer": false
+        },
+        {
+          "titel": "Wenn Amerika doch führen würde",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/g20-gipfel-miami-usa-trump-ukraine-100.html",
+          "datum": "2026-12-13",
+          "primaer": false
+        },
+        {
+          "titel": "Die Trump-Show – wie der US-Präsident die G20 zur Farce macht",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/g20-die-trump-show-wie-der-us-praesident-die-g20-zur-farce-macht/100277418.html",
+          "datum": "2026-12-14",
+          "primaer": false
+        },
+        {
+          "titel": "US-Vizepräsident Vance mit deutlichen Worten vor G20-Gipfel",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/g20-us-vizepraesident-vance-die-aera-des-globalismus-ist-vorbei/100277377.html",
+          "datum": "2026-12-13",
+          "primaer": false
+        },
+        {
+          "titel": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump's G20?",
+          "medium": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20",
+          "datum": "2026-12-13",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Widerspruch zu Putin: ZDFheute meldet, Russland entsende Lawrow und Putin nehme nicht teil; das Handelsblatt schreibt, Putin solle kurzfristig per Video zur ersten Arbeitssitzung zugeschaltet werden. Das Gipfelergebnis steht noch aus. Das Merz-Xi-Gespräch beruht auf Angaben der Bundesregierung; Chinas Mitteilung erwähnt nur eine Erörterung der „Ukraine-Krise“.",
+      "vertiefung": {
+        "text": "Die US-Regierung setzt auf Deregulierung, fossile Energien und „Super-Intelligence“ statt klassischer KI-Regeln. Ukraine- und Iran-Krieg dürften nach ZDFheute-Einschätzung ungelöst bleiben.",
+        "links": [
+          {
+            "titel": "Ukraine-Krieg: Merz bittet Xi um Einflussnahme in Moskau",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/g20-gipfel-merz-xi-ukraine-russland-100.html",
+            "datum": "2026-12-14",
+            "primaer": false
+          },
+          {
+            "titel": "Die Trump-Show – wie der US-Präsident die G20 zur Farce macht",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/politik/international/g20-die-trump-show-wie-der-us-praesident-die-g20-zur-farce-macht/100277418.html",
+            "datum": "2026-12-14",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Am 14./15. Dezember 2026 findet der G20-Gipfel in Doral bei Miami unter US-Vorsitz statt; Merz traf vorab Xi und Modi, Selenskyj ist nicht eingeladen. Was sind die Streitpunkte zwischen den USA und den anderen G20-Staaten, und warum ist eine Abschlusserklärung unsicher?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-14-welt-02",
+      "bereich": "welt",
+      "schlagzeile": "Israel: Eisenkots Regierung will Staatskommission zum 7. Oktober – Trump lädt ein",
+      "kurz": "Die neue israelische Regierung unter Gadi Eisenkot wollte am 14. Dezember eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 beschließen. Trump will Eisenkot laut US-Regierungskreisen in der Woche ab 20. Dezember in Mar-a-Lago empfangen.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-14",
+      "stand": "2026-12-14T05:30:00+01:00",
+      "hintergrund": "Die Knesset hatte Eisenkot am 10. Dezember zum Regierungschef gewählt; laut Al Jazeera bekam die Minderheitsregierung 58 Ja-, 50 Nein-Stimmen und 11 Enthaltungen. Eisenkot war 2015–2019 Generalstabschef, die Kommission könnte auch ihn betreffen. Sein Vorgänger Netanjahu hatte eine solche Kommission abgelehnt. Am Wochenende blockierten Netanjahu-Anhänger laut ZDFheute eine Autobahn in Tel Aviv; die Polizei nahm 16 Menschen fest, vier Beamte wurden verletzt. Netanjahu kündigte an, seine Anhänger weiter anzuführen.",
+      "warum_wichtig": "Der Machtwechsel in Israel verändert Aufarbeitung, Gaza-Politik und das Verhältnis zu den USA zugleich.",
+      "quellen": [
+        {
+          "titel": "Israel will Versagen am 7. Oktober umfassend aufklären (dpa)",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/aufarbeitung-und-neuanfang-israel-will-versagen-am-7-oktober-umfassend-aufklaeren/100277460.html",
+          "datum": "2026-12-14",
+          "primaer": false
+        },
+        {
+          "titel": "Israel: Ausschreitungen bei Protesten gegen neue Regierung",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/israel-tel-aviv-wahlen-eisenkot-netanjahu-proteste-100.html",
+          "datum": "2026-12-13",
+          "primaer": false
+        },
+        {
+          "titel": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+          "medium": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+          "datum": "2026-12-14",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Mehrheitsangaben (58/50/11) und der Trump-Termin stammen von Al Jazeera (Klasse B); der Kommissionsbeschluss war zum Zeitpunkt der Meldungen angekündigt, nicht bestätigt.",
+      "vertiefung": {
+        "text": "Ob das Kabinett die Kommission tatsächlich beschlossen hat, geht aus den vorliegenden Quellen nicht hervor. Die Regierung gilt laut ZDFheute-Experte nicht als stabil mehrheitsfähig.",
+        "links": [
+          {
+            "titel": "Israel will Versagen am 7. Oktober umfassend aufklären (dpa)",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/politik/international/aufarbeitung-und-neuanfang-israel-will-versagen-am-7-oktober-umfassend-aufklaeren/100277460.html",
+            "datum": "2026-12-14",
+            "primaer": false
+          },
+          {
+            "titel": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+            "medium": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week",
+            "datum": "2026-12-14",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Israels neuer Ministerpräsident Gadi Eisenkot will eine staatliche Untersuchungskommission zum 7. Oktober 2023 einsetzen und wird Mitte/Ende Dezember 2026 von Trump in Mar-a-Lago empfangen. Wie ist Eisenkots Minderheitsregierung aufgestellt, und welche Folgen hat die Kommission politisch?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-14-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Hoffenheim schlägt Bayern 3:1 – Dortmund enteilt in der Tabelle",
+      "kurz": "Die TSG Hoffenheim gewann am 13. Dezember (13. Spieltag) 3:1 gegen den FC Bayern. Adam Hlozek traf per Elfmeter (19.) und in der 65. Minute, Fisnik Asllani in der 85.; Nathaniel Brown hatte für Bayern ausgeglichen.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-13",
+      "stand": "2026-12-14T05:30:00+01:00",
+      "hintergrund": "Bayern-Torwart Sven Ulreich hielt in der 32. Minute einen Elfmeter von Asllani. Bayern fiel laut ZDFheute auf Rang vier, vier Punkte hinter Spitzenreiter Borussia Dortmund; Freiburg (4:1 in Mainz) und Leverkusen (3:0 in Bremen) zogen vorbei. Michael Olise fehlte mit einer Fußverletzung. Bayern spielt am Freitag gegen Werder Bremen, das letzte Spiel des Jahres.",
+      "warum_wichtig": "Der Ausrutscher des Rekordmeisters lässt Dortmund, Freiburg und Leverkusen im Titelrennen näher heranrücken.",
+      "quellen": [
+        {
+          "titel": "Bundesliga Spieltag 13, 2026/27 – Ergebnisse",
+          "medium": "Bundesliga (DFL)",
+          "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13",
+          "datum": "2026-12-13",
+          "primaer": true
+        },
+        {
+          "titel": "FC Bayern verliert in Hoffenheim",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-tsg-1899-hoffenheim-fc-bayern-muenchen-spieltag-13-26-27-100.html",
+          "datum": "2026-12-13",
+          "primaer": false
+        }
+      ],
+      "vertiefung": {
+        "text": "Dortmund schlug Augsburg am Samstag 4:2 und führt die Tabelle an. Trainer Kompany sprach von einem bitteren Ergebnis, Jonathan Tah sagte: „Wir waren einfach nicht gut genug.“",
+        "links": [
+          {
+            "titel": "Bundesliga Spieltag 13, 2026/27 – Ergebnisse",
+            "medium": "Bundesliga (DFL)",
+            "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13",
+            "datum": "2026-12-13",
+            "primaer": true
+          },
+          {
+            "titel": "FC Bayern verliert in Hoffenheim",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-tsg-1899-hoffenheim-fc-bayern-muenchen-spieltag-13-26-27-100.html",
+            "datum": "2026-12-13",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der FC Bayern hat am 13. Dezember 2026 beim Bundesliga-Spiel in Hoffenheim 1:3 verloren und ist nach dem 13. Spieltag Vierter hinter Dortmund. Wie sieht die Tabellenlage aus, und was bedeutet die Niederlage für das Titelrennen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-14-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "HDE erwartet 129,2 Mrd. Euro Umsatz",
+      "text": "Der Handelsverband HDE prognostiziert für November und Dezember 2026 einen Einzelhandelsumsatz von 129,2 Mrd. Euro, 2 % mehr als im Vorjahr. Die Zahl ist nicht preisbereinigt (Stand: 13. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Vor allem kleine Händler klagen über schwachen Advent",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/handel-weihnachten-weihnachtsgeschaeft-haendler-umsatz-100.html",
+          "datum": "2026-12-13",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-fact-02",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Lean-Prüfung: 199.784 Zeilen, 2.008 Module",
+      "text": "Andrew Sutherland (MIT) prüfte OpenAIs Beweis zur erweiterten Riemann-Hypothese: 1.081 Module mit 199.784 Lean-Zeilen, alle 2.008 Module wurden von zwei Kernel-Prüfern akzeptiert (Stand: 12. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Verification of OpenAI's Lean proofs (A. Sutherland)",
+          "medium": "MIT Mathematics",
+          "url": "https://math.mit.edu/~drew/erh/",
+          "datum": "2026-12-12",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-fact-03",
+      "art": "zeitlos",
+      "thema": "Politik",
+      "titel": "Parteiverbot: nur das Bundesverfassungsgericht entscheidet",
+      "text": "Nach Art. 21 Abs. 4 Grundgesetz entscheidet allein das Bundesverfassungsgericht, ob eine Partei verfassungswidrig ist. Anträge können Bundestag, Bundesrat und Bundesregierung stellen.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Grundgesetz Art. 21",
+          "medium": "Gesetze im Internet (BMJ)",
+          "url": "https://www.gesetze-im-internet.de/gg/art_21.html",
+          "datum": "2026-12-14",
+          "primaer": true
+        },
+        {
+          "titel": "Bundesweite Proteste gegen AfD: Zehntausende auf den Straßen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-14-extra-01",
+      "art": "aktuell",
+      "thema": "Technologie",
+      "titel": "Mobilfunk: Gesprächsminuten gesunken",
+      "text": "Die Zahl der Mobilfunk-Gesprächsminuten in Deutschland fiel laut Bundesnetzagentur von 163 Mrd. (2021) auf 132 Mrd. (2025), berichtet das Handelsblatt.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "KI: Telekom startet KI-Assistenten für Handytelefonate",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/ki-telekom-startet-ki-assistenten-fuer-handytelefonate/100277471.html",
+          "datum": "2026-12-14",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-extra-02",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Telekom-Assistent: ab Juli 2027 rund 7 Euro im Monat",
+      "text": "Der Magenta AI Assistant der Telekom ist bis Juni 2027 kostenlos, danach kostet er etwa 2 Euro pro Tag, 3 Euro pro Woche oder 7 Euro pro Monat. Er übersetzt in 17 Sprachen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "KI: Telekom startet KI-Assistenten für Handytelefonate",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/ki-telekom-startet-ki-assistenten-fuer-handytelefonate/100277471.html",
+          "datum": "2026-12-14",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-extra-03",
+      "art": "aktuell",
+      "thema": "Weltwirtschaft",
+      "titel": "Vance: „Die Ära des Globalismus ist vorbei“",
+      "text": "US-Vizepräsident Vance sagte am 12. Dezember 2026 beim G20 Business Roundtable in Washington, die Ära des Globalismus sei vorbei. Trump hat Staats- und Regierungschefs aus 35 Ländern eingeladen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "US-Vizepräsident Vance mit deutlichen Worten vor G20-Gipfel",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/g20-us-vizepraesident-vance-die-aera-des-globalismus-ist-vorbei/100277377.html",
+          "datum": "2026-12-13",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-extra-04",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Hoffenheim: zwei Elfmeter, einer gehalten",
+      "text": "Beim 3:1 gegen Bayern verwandelte Hlozek in der 19. Minute einen Elfmeter, Ulreich hielt in der 32. Minute einen Elfmeter von Asllani (Stand: 13. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "FC Bayern verliert in Hoffenheim",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-tsg-1899-hoffenheim-fc-bayern-muenchen-spieltag-13-26-27-100.html",
+          "datum": "2026-12-13",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-extra-05",
+      "art": "aktuell",
+      "thema": "Gesellschaft",
+      "titel": "Berlin: Polizei 8.000, Veranstalter 30.000",
+      "text": "Bei der Anti-AfD-Demonstration am Brandenburger Tor am 12. Dezember 2026 zählte die Polizei vorläufig rund 8.000 Teilnehmer, die Veranstalter nannten rund 30.000.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Bundesweite Proteste gegen AfD: Zehntausende auf den Straßen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-staatliche-untersuchungskommission",
+    "wort": "Staatliche Untersuchungskommission",
+    "erklaerung": "Ein von der Regierung eingesetztes unabhängiges Gremium, das ein großes Ereignis offiziell aufklärt und Verantwortlichkeiten benennt. In Israel soll eine solche Kommission die Fehler rund um den Hamas-Angriff vom 7. Oktober 2023 untersuchen.",
+    "meldung_id": "2026-12-14-welt-02",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Israel will Versagen am 7. Oktober umfassend aufklären (dpa)",
+        "medium": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/politik/international/aufarbeitung-und-neuanfang-israel-will-versagen-am-7-oktober-umfassend-aufklaeren/100277460.html",
+        "datum": "2026-12-14",
+        "primaer": false
+      }
+    ]
+  }
+}
