@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-14T04:36:16.154Z",
+  "aktualisiert": "2026-12-15T04:39:08.722Z",
   "tage": [
+    {
+      "datum": "2026-12-15",
+      "datei": "2026-12-15.json",
+      "meldungen": 6,
+      "schlagzeile": "Merz beim G20: Gespräch mit US-Wirtschaft, Ukraine-Appell an Russland",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-14",
       "datei": "2026-12-14.json",

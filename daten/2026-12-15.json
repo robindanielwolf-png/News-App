@@ -1,0 +1,511 @@
+{
+  "version": 2,
+  "datum": "2026-12-15",
+  "erstellt_um": "2026-12-15T05:31:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-15-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Merz beim G20: Gespräch mit US-Wirtschaft, Ukraine-Appell an Russland",
+      "kurz": "Bundeskanzler Merz sprach am Anreisetag in Miami mit dem US Business Roundtable über Investitionen. Am Ende des ersten Gipfeltags (14. Dezember) sagte er, die USA, Europa und die Ukraine seien zu Verhandlungen bereit; nun warte man auf Russland.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-14",
+      "stand": "2026-12-15T05:31:00+01:00",
+      "hintergrund": "Der G20-Gipfel läuft am 14. und 15. Dezember im Trump National Doral bei Miami; die USA haben 2026 den Vorsitz. Die Bundesregierung nennt drei Arbeitssitzungen: Wachstum und Deregulierung, Energie, Innovation. Im Business Roundtable sind die Vorstandschefs von 250 US-Unternehmen vertreten. In einem Gespräch mit Chinas Präsident Xi Jinping ging es laut Bundesregierung um verlässliche Lieferketten, fairen Wettbewerb und offene Märkte. Konkrete Beschlüsse nennt die Quelle nicht.",
+      "warum_wichtig": "Deutschland ist stark vom Welthandel abhängig; Gespräche mit den USA und China sowie die Haltung zum Ukraine-Krieg betreffen Wirtschaft und Sicherheit direkt.",
+      "quellen": [
+        {
+          "titel": "G20: Gemeinsam für Wachstum und globale Stabilität",
+          "medium": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/g20-gipfel-miami-2026-2464756",
+          "datum": "2026-12-14",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (Bundesregierung, Selbstdarstellung des Kanzleramts); keine unabhängige Bestätigung der Wortlaute. Abschlusserklärung oder Beschlüsse des Gipfels liegen noch nicht vor.",
+      "vertiefung": {
+        "text": "Die G20 umfassen 19 Staaten, die EU und seit 2023 die Afrikanische Union. Die USA haben 2026 den Vorsitz und setzen auf wenige Themen: Wachstum und Deregulierung, Energie, Innovation. Die Aussagen des Kanzlers stammen aus der Selbstdarstellung der Bundesregierung; ein Abschlussdokument des Gipfels lag zum Redaktionsschluss nicht vor.",
+        "links": [
+          {
+            "titel": "G20: Gemeinsam für Wachstum und globale Stabilität",
+            "medium": "Bundesregierung",
+            "url": "https://www.bundesregierung.de/breg-de/aktuelles/g20-gipfel-miami-2026-2464756",
+            "datum": "2026-12-14",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Der G20-Gipfel in Miami läuft am 14. und 15. Dezember 2026. Bundeskanzler Merz traf den US Business Roundtable und Chinas Präsident Xi und sagte, man warte darauf, dass Russland an den Verhandlungstisch kommt. Was bedeutet das für die deutsche Wirtschaft und für mögliche Ukraine-Verhandlungen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-15-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "G20 in Miami: Tag 1 ohne Abschlusserklärung, Putin nur per Video",
+      "kurz": "Am ersten Tag des G20-Gipfels im Trump National Doral gab es laut CBS Miami keine gemeinsame Abschlusserklärung. Russlands Präsident Putin war per Video zugeschaltet, der ukrainische Präsident Selenskyj nicht eingeladen.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-14",
+      "stand": "2026-12-15T05:31:00+01:00",
+      "hintergrund": "Gastgeber ist US-Präsident Trump; er traf am Montag den türkischen Präsidenten Erdoğan und Indiens Premier Modi, Xi sollte am Dienstag mit ihm zu Abend essen. Themen sind Handel und Zölle, KI-Regulierung, der Ukraine-Krieg, der Konflikt mit dem Iran und Energiesicherheit. Berichtet wird von einem Handelsabkommen mit Vietnam und einer Bildungsinitiative zur friedlichen Kernenergie-Nutzung (IAEO). Das Weiße Haus hatte keine großen Durchbrüche in Aussicht gestellt; Trump sagte, er wolle Waffenruhen im Ukraine-Krieg vermitteln. Wegen Sperrungen in Südflorida gab es Verkehrsprobleme und Proteste.",
+      "warum_wichtig": "Beim Gipfel treffen die wichtigsten Volkswirtschaften auf einander; Handels- und Kriegsfragen entscheiden über Preise, Lieferketten und Sicherheit in Europa.",
+      "quellen": [
+        {
+          "titel": "G20 Summit in Miami live updates",
+          "medium": "CBS News Miami",
+          "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/",
+          "datum": "2026-12-14",
+          "primaer": false
+        },
+        {
+          "titel": "G20: Gemeinsam für Wachstum und globale Stabilität",
+          "medium": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/g20-gipfel-miami-2026-2464756",
+          "datum": "2026-12-14",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "CBS Miami (Live-Bericht, endet am Abend des 14.12.) ist keine Quelle der Klasse A; Teile stützen sich nur darauf. Ein Handelsabkommen mit Indien wird dort genannt, vor dem Gipfel hatte die US-Seite laut Presseberichten (nur Suchausschnitt) keines in Aussicht gestellt – nicht als Fakt übernommen. Die Lage entwickelt sich am 15.12. weiter.",
+      "vertiefung": {
+        "text": "Die G20 haben keine verbindlichen Beschlüsse; Abschlusserklärungen sind freiwillig und scheitern oft an Streit der Mitglieder. 2026 ist der Gipfel auf drei Arbeitssitzungen verkürzt. Der Gipfel läuft noch, daher können sich Ergebnisse bis zum 15. Dezember ändern.",
+        "links": [
+          {
+            "titel": "G20 Summit in Miami live updates",
+            "medium": "CBS News Miami",
+            "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/",
+            "datum": "2026-12-14",
+            "primaer": false
+          },
+          {
+            "titel": "G20: Gemeinsam für Wachstum und globale Stabilität",
+            "medium": "Bundesregierung",
+            "url": "https://www.bundesregierung.de/breg-de/aktuelles/g20-gipfel-miami-2026-2464756",
+            "datum": "2026-12-14",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Der G20-Gipfel in Miami (14./15. Dezember 2026) ging am ersten Tag ohne Abschlusserklärung zu Ende; Putin war per Video zugeschaltet. Wie läuft ein G20-Gipfel normalerweise ab, wie verbindlich sind seine Beschlüsse, und was ist von Handelsabkommen am Rande zu erwarten?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-15-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Zinswoche: Fed hob auf 4–4,25 %, EZB-Anhebung am Donnerstag erwartet",
+      "kurz": "Zum Wochenstart notierte der Dax laut dpa-AFX am Montagmorgen bei 25.392 Punkten, Brent kostet rund 85 US-Dollar. Für Donnerstag wird an der EZB eine Zinsanhebung um 25 Basispunkte erwartet.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-14",
+      "stand": "2026-12-15T05:31:00+01:00",
+      "hintergrund": "Die US-Notenbank hob am 9. Dezember den Leitzins einstimmig (12:0) um 0,25 Punkte auf 4 bis 4,25 Prozent an. Laut dpa-AFX stellte sie weitere Anhebungen im neuen Jahr in Aussicht, was viele überraschte. Am Freitag schloss der Dax bei 25.316 Punkten, zeitweise lag er unter 25.000. Heute um 11 Uhr erscheint das ZEW-Konjunkturbarometer (erwartet 31,4 nach 35,6), am Donnerstag folgen ifo-Index und EZB-Entscheid. Der EZB-Einlagensatz liegt seit September bei 2,50 Prozent. Helaba-Analyst Reinwand: „Statt Besinnlichkeit herrscht an den Aktienmärkten derzeit eher Unruhe.“",
+      "warum_wichtig": "Zinsentscheidungen beeinflussen Kredite, Sparzinsen und Aktienkurse; die KI-Sorgen belasten die Börsen zusätzlich.",
+      "quellen": [
+        {
+          "titel": "Deutsche Börse-News: „Unruhe statt Besinnlichkeit“ (Ausblick, dpa-AFX)",
+          "medium": "dpa-AFX via onvista",
+          "url": "https://www.onvista.de/news/2026/12-14-deutsche-boerse-news-unruhe-statt-besinnlichkeit-ausblick-0-10-26591745",
+          "datum": "2026-12-14",
+          "primaer": false
+        },
+        {
+          "titel": "Federal Reserve: FOMC-Mitteilung vom 9. Dezember 2026",
+          "medium": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "datum": "2026-12-09",
+          "primaer": true
+        },
+        {
+          "titel": "Key ECB interest rates",
+          "medium": "Europäische Zentralbank",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+          "datum": "2026-09-16",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Fed-Entscheid (9.12.) ist Hintergrund und älter als 48 Stunden; die Wochenausblick-Zahlen stammen vom Montagmorgen (14.12.), nicht vom Schlusskurs. EZB-Erwartung ist Prognose. Schlusskurse vom 14.12. waren nicht abrufbar.",
+      "vertiefung": {
+        "text": "Die Prognosen sind Erwartungen, keine Beschlüsse: Ob die EZB am Donnerstag tatsächlich anhebt, steht erst nach der Sitzung fest. Der Brent-Preis ist laut dpa-AFX von über 117 US-Dollar im Oktober auf rund 85 gefallen, was den Preisdruck mindern könnte.",
+        "links": [
+          {
+            "titel": "Deutsche Börse-News: „Unruhe statt Besinnlichkeit“ (Ausblick, dpa-AFX)",
+            "medium": "dpa-AFX via onvista",
+            "url": "https://www.onvista.de/news/2026/12-14-deutsche-boerse-news-unruhe-statt-besinnlichkeit-ausblick-0-10-26591745",
+            "datum": "2026-12-14",
+            "primaer": false
+          },
+          {
+            "titel": "Federal Reserve: FOMC-Mitteilung vom 9. Dezember 2026",
+            "medium": "Federal Reserve",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "datum": "2026-12-09",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Die Fed hat am 9. Dezember 2026 den Leitzins auf 4 bis 4,25 Prozent angehoben, die EZB entscheidet am 17. Dezember und eine Anhebung auf 2,75 Prozent wird erwartet. Wie wirken Leitzinserhöhungen auf Aktienkurse, Kredite und Sparzinsen, und warum fällt der Ölpreis gleichzeitig?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-15-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Google startet Gemini-Agenten für Privatnutzer – zunächst in vier Ländern",
+      "kurz": "Google hat am 14. Dezember einen neuen Gemini-Agenten vorgestellt, der Alltagsaufgaben im Hintergrund erledigt, etwa Preise vergleichen oder Termine bei Unternehmen buchen. Er startet kostenlos mit Nutzungsgrenzen in den USA, Kanada, Australien und Südkorea.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-14",
+      "stand": "2026-12-15T05:31:00+01:00",
+      "hintergrund": "Der Agent hat einen eigenen Tab in der Gemini-App und ist an Gmail, Kalender, Drive und Fotos angebunden. Wichtige Aktionen wie Nachrichten senden oder Käufe müssen bestätigt werden; Hintergrundarbeit läuft laut Google in abgeschotteten virtuellen Maschinen. Anrufe bei Unternehmen gibt es nur in den USA, Kanada, Australien und Neuseeland. Gemini Live erhält agentische Funktionen in über 70 Sprachen, außer in Großbritannien und dem EWR. Der frühere Agent „Spark“ heißt nun „Tasks“. Eine Ausweitung auf weitere Länder ist für Anfang 2027 angekündigt.",
+      "warum_wichtig": "Nach dem Unternehmensagenten vom 9. Dezember erreicht Google nun Privatnutzer; der Wettbewerb um KI-Assistenten, die Aufgaben selbst ausführen, verschärft sich.",
+      "quellen": [
+        {
+          "titel": "Google introduces the new proactive Gemini agent",
+          "medium": "Google (Blog)",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "datum": "2026-12-14",
+          "primaer": true
+        },
+        {
+          "titel": "Google Launches Consumer-Focused Gemini Agent in Select Markets",
+          "medium": "Thurrott",
+          "url": "https://www.thurrott.com/a-i/344868/google-launches-consumer-focused-gemini-agent-in-select-markets",
+          "datum": "2026-12-14",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Der Google-Blog nennt kein Datum („heute“); das Datum 14.12. stammt von Thurrott. Bloomberg meldet denselben Start (nur Suchausschnitt, Artikel nicht abrufbar, zählt nicht als Quelle). Funktionsangaben sind Herstellerangaben.",
+      "vertiefung": {
+        "text": "Googles Angaben zu Sicherheit und Datenschutz stammen vom Hersteller; unabhängige Tests zur Zuverlässigkeit des Agenten liegen noch nicht vor. Ein ähnlicher Schritt von OpenAI (Skydive) wurde am selben Tag gemeldet.",
+        "links": [
+          {
+            "titel": "Google introduces the new proactive Gemini agent",
+            "medium": "Google (Blog)",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+            "datum": "2026-12-14",
+            "primaer": true
+          },
+          {
+            "titel": "Google Launches Consumer-Focused Gemini Agent in Select Markets",
+            "medium": "Thurrott",
+            "url": "https://www.thurrott.com/a-i/344868/google-launches-consumer-focused-gemini-agent-in-select-markets",
+            "datum": "2026-12-14",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Google hat am 14. Dezember 2026 einen kostenlosen Gemini-Agenten für Privatnutzer gestartet (USA, Kanada, Australien, Südkorea). Was kann der Agent, wo liegen die Risiken bei Anrufen und Käufen im Auftrag der Nutzer, und wie unterscheidet er sich von ChatGPT-Agenten?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-15-ki_tech-02",
+      "bereich": "ki_tech",
+      "schlagzeile": "OpenAI startet „Skydive“: ChatGPT steuert den Mac per Sprache in Echtzeit",
+      "kurz": "OpenAI hat am 14. Dezember „Skydive“ vorgestellt, eine Sprach-Oberfläche in der ChatGPT-Desktop-App für macOS, die den Bildschirm live sieht und bedient. Laut OpenAI ist sie über 10-mal schneller als die bisherige Computernutzung von ChatGPT.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-14",
+      "stand": "2026-12-15T05:31:00+01:00",
+      "hintergrund": "Skydive startet für Pro-Nutzer außerhalb von EWR, Großbritannien und Schweiz sowie für Business-Premium-Nutzer weltweit; Pro-Nutzer in diesen Regionen und Windows sollen folgen. Vor Aktionen wie dem Senden von Nachrichten oder dem endgültigen Löschen von Dateien pausiert die Funktion einige Sekunden und fragt nach. Bildschirm-, Video- und Audiodaten werden laut OpenAI nicht gespeichert; bei Sicherheitsbedenken können Transkript, Zusammenfassung und Aktionsprotokoll aufbewahrt werden. Die Nutzung zehrt vom gemeinsamen Kontingent von ChatGPT und Codex.",
+      "warum_wichtig": "Wenn KI Programme selbst bedient, ändert sich Büroarbeit; zugleich wachsen die Sicherheitsfragen, wenn Software Mausklicks im Auftrag ausführt.",
+      "quellen": [
+        {
+          "titel": "Meet Skydive",
+          "medium": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "datum": "2026-12-14",
+          "primaer": true
+        },
+        {
+          "titel": "ChatGPT's Skydive clicks on your Mac before you finish speaking",
+          "medium": "MACCUS",
+          "url": "https://maccus.fr/en/openai-skydive-mac/",
+          "datum": "2026-12-14",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur OpenAI als Primärquelle; MACCUS gibt dieselben Herstellerangaben wieder (kein unabhängiger Beleg). Rote-Team-Befunde und Zahlen stammen von OpenAI.",
+      "vertiefung": {
+        "text": "Die Zahlen sind Herstellerangaben und vergleichen nur mit dem Vorgänger-Modus desselben Modells (GPT-6.1 Terra), nicht mit Konkurrenzprodukten wie Googles Gemini-Agent. Die zweite Quelle gibt OpenAIs Angaben wieder und ist nicht unabhängig.",
+        "links": [
+          {
+            "titel": "Meet Skydive",
+            "medium": "OpenAI",
+            "url": "https://openai.com/index/meet-skydive/",
+            "datum": "2026-12-14",
+            "primaer": true
+          },
+          {
+            "titel": "ChatGPT's Skydive clicks on your Mac before you finish speaking",
+            "medium": "MACCUS",
+            "url": "https://maccus.fr/en/openai-skydive-mac/",
+            "datum": "2026-12-14",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "OpenAI hat am 14. Dezember 2026 „Skydive“ für die ChatGPT-Desktop-App auf dem Mac vorgestellt: Sprachsteuerung, die den Bildschirm live sieht und klickt. Wie funktioniert Computer Use bei KI-Modellen, welche Sicherheitsrisiken gibt es und wie aussagekräftig ist der Benchmark OSWorld?"
+      },
+      "modelle": [
+        "Skydive (GPT-6.1 Terra)",
+        "bisheriger ChatGPT-Computer-Use-Modus (GPT-6.1 Terra)"
+      ],
+      "benchmarks": {
+        "hersteller": [
+          {
+            "test": "OSWorld 2.1 – Zeit pro Aufgabe",
+            "wert": "rund 2 statt 11 Minuten bei ähnlicher Genauigkeit",
+            "modell": "Skydive (GPT-6.1 Terra)",
+            "quelle": "OpenAI",
+            "url": "https://openai.com/index/meet-skydive/"
+          },
+          {
+            "test": "Reaktionszeit gegenüber bisherigem Computer Use",
+            "wert": "17-mal schneller (Standard), 26-mal (Fastest)",
+            "modell": "Skydive (GPT-6.1 Terra)",
+            "quelle": "OpenAI",
+            "url": "https://openai.com/index/meet-skydive/"
+          }
+        ],
+        "unabhaengig": [],
+        "hinweis": "noch keine unabhängigen Tests; Vergleich nur mit dem Vorgänger-Modus desselben Herstellers, kein direkter Vergleich mit Konkurrenten"
+      },
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-15-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "13. Spieltag: Hoffenheim schlägt Bayern 3:1, Dortmund führt die Tabelle",
+      "kurz": "Die TSG Hoffenheim hat den FC Bayern am 13. Spieltag der Bundesliga 3:1 besiegt. Laut bundesliga.com ist Bayern damit nicht mehr Tabellenführer, Borussia Dortmund hat sich abgesetzt.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-13",
+      "stand": "2026-12-15T05:31:00+01:00",
+      "hintergrund": "Laut bundesliga.com hebt die Schlagzeile Hložek als Schlüsselspieler Hoffenheims hervor. Weitere Ergebnisse des Spieltags laut hessenschau.de: Dortmund – Augsburg 4:2, Bremen – Leverkusen 0:3, Mainz – Freiburg 1:4, Köln – Leipzig 4:1, Gladbach – Frankfurt 2:2. Nach hessenschau.de (Stand 13.12., 21:25 Uhr) führt Dortmund vor Leverkusen und Freiburg; Bayern liegt auf Platz vier. Am Tabellenende stehen unter anderem Union Berlin und Gladbach.",
+      "warum_wichtig": "Der Spieltag verändert das Meisterschaftsrennen: Dortmund, Leverkusen und Freiburg liegen vor dem Rekordmeister.",
+      "quellen": [
+        {
+          "titel": "Hložek führt Hoffenheim zu klarem Sieg gegen Bayern",
+          "medium": "bundesliga.com (DFL)",
+          "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/tsg-hoffenheim-vs-fc-bayern-muenchen/news",
+          "datum": "2026-12-13",
+          "primaer": true
+        },
+        {
+          "titel": "Bundesliga: Tabelle, Spiele & Ergebnisse (Stand 13.12., 21:25 Uhr)",
+          "medium": "hessenschau.de (hr)",
+          "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100.html",
+          "datum": "2026-12-13",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Ergebnis Hoffenheim–Bayern von bundesliga.com (DFL); Tabellenplätze und übrige Ergebnisse stammen von hessenschau.de (Klasse B) und wurden nicht mit Punkten übernommen. Die Seite von bundesliga.com nennt keine Torschützen. Das Thema war schon Teil der Ausgabe vom 14.12.",
+      "vertiefung": {
+        "text": "Die Partie war bereits Thema der Ausgabe vom 14. Dezember; hier steht die Spieltagbilanz. Ein Sieg gegen den Tabellenführer verschiebt das Titelrennen auch psychologisch, doch nach 13 von 34 Spieltagen ist noch viel offen.",
+        "links": [
+          {
+            "titel": "Hložek führt Hoffenheim zu klarem Sieg gegen Bayern",
+            "medium": "bundesliga.com (DFL)",
+            "url": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/13/tsg-hoffenheim-vs-fc-bayern-muenchen/news",
+            "datum": "2026-12-13",
+            "primaer": true
+          },
+          {
+            "titel": "Bundesliga: Tabelle, Spiele & Ergebnisse (Stand 13.12., 21:25 Uhr)",
+            "medium": "hessenschau.de (hr)",
+            "url": "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100.html",
+            "datum": "2026-12-13",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Hoffenheim hat Bayern München am 13. Spieltag der Bundesliga 2026/27 mit 3:1 geschlagen, Borussia Dortmund führt die Tabelle. Wie realistisch ist ein Titelkampf zwischen Dortmund, Leverkusen und Freiburg, und wie oft hat Bayern in den vergangenen Jahren auswärts gegen Hoffenheim verloren?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-15-fact-01",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Skydive: Aufgaben in 2 statt 11 Minuten",
+      "text": "Laut OpenAI benötigt Skydive im Benchmark OSWorld 2.1 bei ähnlicher Genauigkeit rund 2 statt 11 Minuten pro Aufgabe (Stand: 14. Dezember 2026). Das ist eine Herstellerangabe im Vergleich zum bisherigen Modus desselben Modells.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Meet Skydive",
+          "medium": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "datum": "2026-12-14",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-fact-02",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Brent: rund 85 Dollar nach über 117 im Oktober",
+      "text": "Die Nordseesorte Brent kostet laut dpa-AFX am 14. Dezember 2026 nur noch etwa 85 US-Dollar je Barrel, nach über 117 US-Dollar im Oktober. Fällt der Preis weiter, könnte das den Inflationsdruck mindern.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Deutsche Börse-News: „Unruhe statt Besinnlichkeit“ (Ausblick, dpa-AFX)",
+          "medium": "dpa-AFX via onvista",
+          "url": "https://www.onvista.de/news/2026/12-14-deutsche-boerse-news-unruhe-statt-besinnlichkeit-ausblick-0-10-26591745",
+          "datum": "2026-12-14",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-fact-03",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "Die EZB hat drei Leitzinsen",
+      "text": "Die EZB steuert mit drei Zinssätzen: Einlagefazilität (2,50 %), Hauptrefinanzierungsgeschäfte (2,65 %) und Spitzenrefinanzierungsfazilität (2,90 %). Stand der Zahlen: 16. September 2026, letzte Änderung um 0,25 Punkte; die nächste Sitzung ist am 17. Dezember.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Key ECB interest rates",
+          "medium": "Europäische Zentralbank",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+          "datum": "2026-09-16",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-15-extra-01",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Gemini-Agent: kostenlos in vier Ländern",
+      "text": "Googles neuer Gemini-Agent ist ab dem 14. Dezember 2026 kostenlos mit Nutzungsgrenzen in den USA, Kanada, Australien und Südkorea verfügbar. Weitere Länder sollen Anfang 2027 folgen.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Google introduces the new proactive Gemini agent",
+          "medium": "Google (Blog)",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "datum": "2026-12-14",
+          "primaer": true
+        },
+        {
+          "titel": "Google Launches Consumer-Focused Gemini Agent in Select Markets",
+          "medium": "Thurrott",
+          "url": "https://www.thurrott.com/a-i/344868/google-launches-consumer-focused-gemini-agent-in-select-markets",
+          "datum": "2026-12-14",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-extra-02",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "ZEW-Konjunkturerwartungen: Prognose 31,4 nach 35,6",
+      "text": "Das ZEW-Konjunkturbarometer für Dezember erscheint am 15. Dezember 2026 um 11 Uhr. Volkswirte erwarten laut dpa-AFX 31,4 Punkte nach 35,6 im Vormonat.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Deutsche Börse-News: „Unruhe statt Besinnlichkeit“ (Ausblick, dpa-AFX)",
+          "medium": "dpa-AFX via onvista",
+          "url": "https://www.onvista.de/news/2026/12-14-deutsche-boerse-news-unruhe-statt-besinnlichkeit-ausblick-0-10-26591745",
+          "datum": "2026-12-14",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-extra-03",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Skydive: Start nicht für Pro-Nutzer im EWR",
+      "text": "OpenAI bietet Skydive zunächst Pro-Nutzern außerhalb von EWR, Großbritannien und der Schweiz an. Business-Premium-Nutzer erhalten es weltweit, also auch in Europa (Stand: 14. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Meet Skydive",
+          "medium": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "datum": "2026-12-14",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-extra-04",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "G20: 19 Staaten, EU und Afrikanische Union",
+      "text": "Zur G20 gehören 19 Staaten, die Europäische Union und seit 2023 die Afrikanische Union. 2026 haben die USA den Vorsitz.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "G20: Gemeinsam für Wachstum und globale Stabilität",
+          "medium": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/g20-gipfel-miami-2026-2464756",
+          "datum": "2026-12-14",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-extra-05",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Nasdaq 100 rund 16 % unter dem Rekord vom Oktober",
+      "text": "Laut dpa-AFX liegt der Nasdaq 100 am 14. Dezember 2026 rund 16 Prozent unter seinem Allzeithoch vom Oktober. Der Dax schloss am Freitag bei 25.316 Punkten.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Deutsche Börse-News: „Unruhe statt Besinnlichkeit“ (Ausblick, dpa-AFX)",
+          "medium": "dpa-AFX via onvista",
+          "url": "https://www.onvista.de/news/2026/12-14-deutsche-boerse-news-unruhe-statt-besinnlichkeit-ausblick-0-10-26591745",
+          "datum": "2026-12-14",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-computer-use",
+    "wort": "Computer Use",
+    "erklaerung": "Computer Use heißt, dass eine KI einen Computer ähnlich wie ein Mensch bedient: Sie sieht den Bildschirm, klickt, tippt und öffnet Programme für den Nutzer.",
+    "meldung_id": "2026-12-15-ki_tech-02",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Meet Skydive",
+        "medium": "OpenAI",
+        "url": "https://openai.com/index/meet-skydive/",
+        "datum": "2026-12-14",
+        "primaer": true
+      }
+    ]
+  }
+}
