@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-15T04:39:08.722Z",
+  "aktualisiert": "2026-12-18T04:35:25.714Z",
   "tage": [
+    {
+      "datum": "2026-12-18",
+      "datei": "2026-12-18.json",
+      "meldungen": 8,
+      "schlagzeile": "EU-Gipfel: Beitrittsgespräche mit der Ukraine sollen vollständig öffnen",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-15",
       "datei": "2026-12-15.json",

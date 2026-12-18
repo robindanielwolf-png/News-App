@@ -1,0 +1,519 @@
+{
+  "version": 2,
+  "datum": "2026-12-18",
+  "erstellt_um": "2026-12-18T05:40:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-18-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "EU-Gipfel: Beitrittsgespräche mit der Ukraine sollen vollständig öffnen",
+      "kurz": "Die 27 Staats- und Regierungschefs wollen die beiden letzten Verhandlungskapitel (Cluster) zu Umwelt/Nachhaltigkeit und Landwirtschaft noch vor Ende 2026 öffnen. Vier der sechs Cluster laufen bereits.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-16",
+      "stand": "2026-12-18T05:40:00+01:00",
+      "hintergrund": "Beim EU-Gipfel in Brüssel gab es laut ZDFheute eine gemeinsame Erklärung der 27. Sie bekräftigt die langfristige europäische Perspektive der Ukraine. Kanzler Merz hatte im April 2026 gesagt, ein EU-Beitritt der Ukraine 2027 sei nicht realistisch. Die EU-Kommission hatte in einem Schreiben das langsame Reformtempo Kiews kritisiert. Präsident Selenskyj war etwa 15 Minuten am Ende der Sitzung anwesend.",
+      "warum_wichtig": "Ein Beitritt würde Landwirtschaft, Haushalt und Sicherheit der EU betreffen; die Öffnung der letzten Cluster ist ein formaler Schritt, aber noch kein Beitritt.",
+      "quellen": [
+        {
+          "titel": "EU macht Weg für weitere Beitrittsgespräche mit Ukraine frei",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/gipfel-eu-beitrittsverhandlung-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Ob die Öffnung formal erfolgt ist, geht aus dem Artikel nicht hervor; der Gipfel-Text selbst war nicht abrufbar. Ein Medienbericht vom 15.12. (nur Suchausschnitt, nicht gelesen) nennt, Ungarn wolle kein Veto einlegen – nicht als Fakt übernommen.",
+      "vertiefung": {
+        "text": "Beitrittsverhandlungen sind in Cluster gegliedert; die Ukraine hat nach Angaben des Artikels vier von sechs geöffnet. Die Öffnung bedeutet, dass die Ukraine ihr Recht an EU-Recht angleicht, bevor ein Beitritt möglich ist. Der Zeitplan hängt von Reformen und der Zustimmung aller Mitgliedstaaten ab.",
+        "links": [
+          {
+            "titel": "EU macht Weg für weitere Beitrittsgespräche mit Ukraine frei",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/gipfel-eu-beitrittsverhandlung-ukraine-krieg-russland-100.html",
+            "datum": "2026-12-17",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der EU-Gipfel im Dezember 2026 will die letzten beiden Verhandlungscluster mit der Ukraine (Umwelt/Nachhaltigkeit und Landwirtschaft) bis Ende 2026 öffnen. Was bedeutet das konkret für den Beitrittsprozess, welche Hürden gibt es noch, und welche Folgen hätte ein Beitritt für die EU-Agrarpolitik?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-18-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Scheuer wegen Falschaussage im Maut-Ausschuss zu sechs Monaten auf Bewährung verurteilt",
+      "kurz": "Das Landgericht Berlin hat Ex-Verkehrsminister Andreas Scheuer (CSU) wegen uneidlicher Falschaussage zu sechs Monaten Freiheitsstrafe auf Bewährung (zwei Jahre) verurteilt. Auch Ex-Staatssekretär Gerhard Schulz erhielt sechs Monate auf Bewährung.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-17",
+      "stand": "2026-12-18T05:40:00+01:00",
+      "hintergrund": "Es ging um Scheuers Aussage im Maut-Untersuchungsausschuss des Bundestags im Oktober 2020. Er hatte angegeben, sich nicht an ein Angebot der Betreiber zu erinnern, den Vertragsabschluss bis nach dem EuGH-Urteil zu verschieben. Manager der Betreiberfirmen sagten, es habe ein solches Angebot gegeben, das Scheuer abgelehnt habe. Die Staatsanwaltschaft hatte eine Geldstrafe von 54.000 Euro gefordert, die Verteidigung Freispruch. Die Verteidiger nannten das Urteil „unrichtig“ und kündigten Rechtsmittel an.",
+      "warum_wichtig": "Das Urteil betrifft die Aufarbeitung des gescheiterten Pkw-Maut-Projekts und die Wahrheitspflicht vor Untersuchungsausschüssen.",
+      "quellen": [
+        {
+          "titel": "Maut-Prozess: Ex-Verkehrsminister Scheuer schuldig gesprochen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Das Urteil ist laut Verteidigung nicht akzeptiert und daher nicht rechtskräftig.",
+      "vertiefung": {
+        "text": "Die Pkw-Maut scheiterte 2019 vor dem EuGH. Danach untersuchte ein Bundestagsausschuss die Vergabe. Eine uneidliche Falschaussage vor einem Untersuchungsausschuss kann mit Freiheits- oder Geldstrafe geahndet werden.",
+        "links": [
+          {
+            "titel": "Maut-Prozess: Ex-Verkehrsminister Scheuer schuldig gesprochen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html",
+            "datum": "2026-12-17",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Das Landgericht Berlin hat am 17. Dezember 2026 Andreas Scheuer wegen uneidlicher Falschaussage im Maut-Untersuchungsausschuss zu sechs Monaten auf Bewährung verurteilt. Worum ging es im Kern, wie geht es mit Rechtsmitteln weiter, und welche Bedeutung hat das für den Maut-Skandal?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-18-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "EZB hebt Leitzinsen zum dritten Mal in diesem Jahr: Einlagensatz 2,75 %",
+      "kurz": "Der EZB-Rat hat alle drei Leitzinsen um 0,25 Punkte erhöht: Einlagensatz 2,75 %, Hauptrefinanzierungssatz 2,90 %, Spitzenrefinanzierungssatz 3,15 % (gültig ab 23. Dezember). Die EZB erwartet 3,1 % Inflation in 2026 und 2027.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-17",
+      "stand": "2026-12-18T05:40:00+01:00",
+      "hintergrund": "Nach Anhebungen im Juni und September ist es die dritte in diesem Jahr. Als Grund nennt die EZB einen Energieschock seit März, der länger anhält als erwartet. Die Inflation lag laut ZDFheute im November bei 3,7 %, im Oktober bei 4,0 %. Die Projektionen sehen 3,1 % für 2026 und 2027, 2,3 % für 2028 und 2,0 % für 2029; das Wachstum 1,1 % (2026) und 1,4 % (2027–2029). Die EZB legt sich nicht auf einen Zinspfad fest. Pablo Hernández de Cos übernimmt am 8. Februar 2027 das Amt des Präsidenten von Christine Lagarde.",
+      "warum_wichtig": "Höhere Leitzinsen verteuern Kredite und können Sparzinsen steigen lassen; die EZB will die Inflation wieder auf 2 % bringen.",
+      "quellen": [
+        {
+          "titel": "Monetary policy decisions, 17 December 2026",
+          "medium": "Europäische Zentralbank",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "datum": "2026-12-17",
+          "primaer": true
+        },
+        {
+          "titel": "EZB erhöht Leitzinsen zum dritten Mal in diesem Jahr",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ],
+      "vertiefung": {
+        "text": "Der Einlagensatz ist der Zins, den Banken für Geld bei der EZB erhalten, und gilt als wichtigster Leitzins. Die Hauptrefinanzierung ist der Satz für normale Zentralbankkredite an Banken. Die EZB entscheidet Sitzung für Sitzung abhängig von den Daten.",
+        "links": [
+          {
+            "titel": "Monetary policy decisions, 17 December 2026",
+            "medium": "Europäische Zentralbank",
+            "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+            "datum": "2026-12-17",
+            "primaer": true
+          },
+          {
+            "titel": "EZB erhöht Leitzinsen zum dritten Mal in diesem Jahr",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
+            "datum": "2026-12-17",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die EZB hat am 17. Dezember 2026 den Einlagensatz auf 2,75 % angehoben und rechnet mit 3,1 % Inflation in 2026 und 2027. Was bedeutet das für Kreditzinsen, Sparer und Immobilienfinanzierung in Deutschland, und wie geht es 2027 wahrscheinlich weiter?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-18-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "FTC: Google zahlt Rekord-Milliarde wegen Gemini für Kinder",
+      "kurz": "Google soll laut US-Handelsbehörde FTC eine Milliarde Dollar zahlen, um Vorwürfe zu klären, es habe seinen Gemini-Chatbot in der Suche für Kinder unter 13 standardmäßig aktiviert. Es ist die höchste Summe bei einem COPPA-Verstoß; ein Gericht muss noch zustimmen.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-16",
+      "stand": "2026-12-18T05:40:00+01:00",
+      "hintergrund": "Die FTC wirft Google vor, Eltern und Schulen nicht ausreichend informiert und deren Einwilligung nicht eingeholt zu haben; Gemini für Kinder startete im Mai 2025. Zu den Auflagen zählen eine Suche ohne KI-Chatbot, Löschung von Kinderdaten ohne Einwilligung und Elternkontrollen. Die Kommission stimmte 2:0. Die Verfügung gilt erst, wenn der Bundesrichter sie genehmigt. Google stimmte laut ZDFheute zu und kündigte eine Schulsuche ohne KI an. Die Vorwürfe sind Behauptungen der FTC, keine festgestellten Tatsachen.",
+      "warum_wichtig": "Der Fall setzt einen Maßstab dafür, wie KI-Funktionen für Kinder eingeführt werden dürfen.",
+      "quellen": [
+        {
+          "titel": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children",
+          "medium": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+          "datum": "2026-12-16",
+          "primaer": true
+        },
+        {
+          "titel": "Google zahlt eine Milliarde Dollar wegen KI in Schul-Suche",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/google-ki-schulen-strafe-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "FTC (Primärquelle) und ZDFheute stimmen überein. Status unklar, weil die gerichtliche Genehmigung noch aussteht.",
+      "vertiefung": {
+        "text": "COPPA ist ein US-Gesetz zum Schutz der Daten von Kindern unter 13 Jahren im Netz. Die Strafe liegt über früheren COPPA-Zahlungen. Schulen und Eltern bekommen Kontrollmöglichkeiten, ohne Preisnachteile.",
+        "links": [
+          {
+            "titel": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children",
+            "medium": "Federal Trade Commission",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+            "datum": "2026-12-16",
+            "primaer": true
+          },
+          {
+            "titel": "Google zahlt eine Milliarde Dollar wegen KI in Schul-Suche",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/unternehmen/google-ki-schulen-strafe-100.html",
+            "datum": "2026-12-17",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die US-Handelsbehörde FTC hat sich im Dezember 2026 mit Google auf eine Rekordzahlung von einer Milliarde Dollar geeinigt, weil Gemini für Kinder unter 13 standardmäßig aktiviert war. Was regelt das US-Gesetz COPPA, welche Auflagen gelten, und was heißt das für KI-Angebote in Schulen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-18-ki_tech-02",
+      "bereich": "ki_tech",
+      "schlagzeile": "Nvidia-Chef Huang soll in geheimer Anhörung weitere Affären eingeräumt haben",
+      "kurz": "Laut US-Medien (über ZDFheute) hat Jensen Huang in einer nicht öffentlichen Anhörung im Geheimdienstausschuss des Repräsentantenhauses weitere Beziehungen zu ausländischen Frauen eingeräumt. Nvidia äußert sich dazu laut Artikel nicht.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-16",
+      "stand": "2026-12-18T05:40:00+01:00",
+      "hintergrund": "Hintergrund ist eine Affäre mit einer Managerin der Firma Megaspeed, die die US-Regierung verdächtigt, Nvidia-Chips nach China geschmuggelt zu haben. Huang trat im November zurück und kehrte nach elf Tagen auf Druck des Weißen Hauses zurück. In einer öffentlichen Senatsanhörung am 3. Dezember nannte er den Chip-Schmuggel ein „komplexes Problem“. Abgeordnete fürchten Erpressbarkeit. Der Kongress hat Huang dreimal vorgeladen.",
+      "warum_wichtig": "Nvidia ist der wichtigste Chipanbieter für KI; Führung und Exportkontrollen beeinflussen Börse und KI-Lieferketten.",
+      "quellen": [
+        {
+          "titel": "Nvidia-Chef Huang soll weitere Affären eingeräumt haben",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/jensen-huang-nvidia-affaere-anhoerung-us-kongress-100.html",
+          "datum": "2026-12-16",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute, berichtet unter Berufung auf mehrere US-Medien). Die Anhörung war nicht öffentlich; Aussagen sind nicht direkt belegt. Das Ereignis liegt am Rand der 48-Stunden-Grenze (Berichte vom 15./16.12.).",
+      "vertiefung": {
+        "text": "Die US-Regierung kontrolliert den Export von KI-Chips nach China. Der Kongress prüft, ob Nvidia-Chips über Mittelsfirmen dorthin gelangt sind.",
+        "links": [
+          {
+            "titel": "Nvidia-Chef Huang soll weitere Affären eingeräumt haben",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/unternehmen/jensen-huang-nvidia-affaere-anhoerung-us-kongress-100.html",
+            "datum": "2026-12-16",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Nvidia-Chef Jensen Huang soll laut US-Medien in einer geheimen Kongress-Anhörung weitere Affären eingeräumt haben. Was ist der Hintergrund mit der Firma Megaspeed und dem Verdacht des Chip-Schmuggels, und welche Folgen drohen Nvidia?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-18-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "US-Kongress überstimmt Trumps Veto gegen Epstein-Gesetz",
+      "kurz": "Das Repräsentantenhaus (415:5) und der Senat (98:1) haben Trumps Veto gegen das Epstein-Gesetz überstimmt. Es ist laut ZDFheute die erste solche Niederlage Trumps in seiner zweiten Amtszeit.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-17",
+      "stand": "2026-12-18T05:40:00+01:00",
+      "hintergrund": "Das Gesetz erlaubt Generalstaatsanwälten der Bundesstaaten und Opfern, das Justizministerium auf Herausgabe zurückgehaltener oder geschwärzter Akten zu verklagen. Ermittler der Länder erhalten vollen Zugang zu den Fallunterlagen. Trump hatte das Gesetz „verfassungswidrig“ genannt und argumentiert, es schade Opfern und unschuldigen Zeugen. Für die Überstimmung ist in beiden Kammern eine Zweidrittelmehrheit nötig.",
+      "warum_wichtig": "Der Kongress setzt sich gegen den Präsidenten durch; es geht um die Aufarbeitung des Epstein-Falls und Transparenz der Justiz.",
+      "quellen": [
+        {
+          "titel": "US-Kongress kippt Trumps Veto gegen Epstein-Gesetz",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/epstein-akten-trump-veto-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Eine unabhängige Bestätigung der Abstimmungszahlen lag nicht vor (Agenturseiten nicht abrufbar; Suchtreffer widersprachen zum Teil, waren aber älter und nicht lesbar).",
+      "vertiefung": {
+        "text": "Der Fall um den 2019 gestorbenen Jeffrey Epstein beschäftigt die USA seit Jahren. Ein früheres Gesetz zur Veröffentlichung der Akten wurde 2025 verabschiedet; das neue Gesetz erweitert die Rechte der Länder und Opfer.",
+        "links": [
+          {
+            "titel": "US-Kongress kippt Trumps Veto gegen Epstein-Gesetz",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/epstein-akten-trump-veto-100.html",
+            "datum": "2026-12-17",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der US-Kongress hat am 17. Dezember 2026 Trumps Veto gegen ein Epstein-Gesetz überstimmt (Repräsentantenhaus 415:5, Senat 98:1). Was regelt das Gesetz, was ändert sich für die Aktenfreigabe, und welche politischen Folgen hat die Niederlage für Trump?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-18-welt-02",
+      "bereich": "welt",
+      "schlagzeile": "Israel und Deutschland unterzeichnen Rüstungsdeal über rund 5 Milliarden Dollar",
+      "kurz": "Israel und Deutschland haben laut israelischen Angaben einen Rüstungsdeal über rund 5 Mrd. US-Dollar besiegelt: Präzisionsraketen mit bis zu 150 km Reichweite und das Raketenwerfersystem EuroPULS für die Bundeswehr.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-17",
+      "stand": "2026-12-18T05:40:00+01:00",
+      "hintergrund": "Der Deal besteht aus einem Regierungsabkommen über rund 955 Mio. Dollar zur Versorgung der Bundeswehr, bis eine deutsche Produktion steht, und einem Industrievertrag über rund 4 Mrd. Dollar mit Elbit und Diehl für Produktionsanlagen in Deutschland. Die Zahlen stammen von der israelischen Seite. Das Raketenabwehrsystem Arrow 3 gehört nicht dazu. Der israelische Generaldirektor Amir Baram sprach von einem „historischen Schritt“. Menschenrechtsorganisationen, Kirchen und Teile der Politik fordern Beschränkungen der Rüstungslieferungen an Israel.",
+      "warum_wichtig": "Die Bundeswehr baut ihre Fähigkeiten aus; zugleich bleiben Waffenlieferungen an Israel politisch umstritten.",
+      "quellen": [
+        {
+          "titel": "Israel und Deutschland besiegeln Milliarden-Rüstungsdeal",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/israel-deutschland-ruestungsdeal-milliarden-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute/dpa); Summen stammen von israelischer Seite, keine Bestätigung der Bundesregierung abrufbar.",
+      "vertiefung": {
+        "text": "EuroPULS ist eine europäische Weiterentwicklung des israelischen PULS-Systems. Deutschland beschafft zudem Arrow 3 aus dem Sondervermögen.",
+        "links": [
+          {
+            "titel": "Israel und Deutschland besiegeln Milliarden-Rüstungsdeal",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/israel-deutschland-ruestungsdeal-milliarden-100.html",
+            "datum": "2026-12-17",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Israel und Deutschland haben am 17. Dezember 2026 einen Rüstungsdeal über rund 5 Milliarden Dollar für Präzisionsraketen und das System EuroPULS besiegelt. Was beinhaltet der Deal, wie ist er rechtlich und politisch einzuordnen, und welche Kritik gibt es?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-18-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Dietmar Hopp zieht sich zum 30. Juni 2027 komplett bei der TSG Hoffenheim zurück",
+      "kurz": "Der SAP-Mitgründer gibt seine restlichen Geschäftsanteile zum 30. Juni 2027 an den Stammverein zurück und leistet eine letzte Einlage von 70 Millionen Euro. Danach muss die TSG mit selbst erwirtschafteten Mitteln auskommen.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-17",
+      "stand": "2026-12-18T05:40:00+01:00",
+      "hintergrund": "Hopp, 86, hatte Ende 2023 die Stimmrechtsmehrheit an den Verein übertragen, blieb aber Mehrheitsgesellschafter. Er hat nach Angaben des Artikels mehrere Hundert Millionen Euro in den Klub investiert, der 2008 in die Bundesliga aufstieg. Hopp sagte: „Ich verabschiede mich jetzt als Gesellschafter, aber ich bleibe ein treuer Fan.“ Sein Engagement war vor allem bei Fans anderer Vereine wegen Wettbewerbsverzerrung umstritten.",
+      "warum_wichtig": "Ein Bundesligaverein wird wirtschaftlich selbstständig; das berührt die Debatte um Investoren und die 50+1-Regel.",
+      "quellen": [
+        {
+          "titel": "Dietmar Hopp beendet sein Engagement bei TSG Hoffenheim",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-dietmar-hopp-beendet-engagement-bei-tsg-hoffenheim-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); eine zweite Quelle war nicht abrufbar (Suchtreffer zeigten nichts Aktuelles).",
+      "vertiefung": {
+        "text": "Die 50+1-Regel verlangt, dass der Mutterverein mindestens 50 Prozent plus eine Stimme der Stimmrechte hält. Ausnahmen gibt es unter anderem bei Bayer Leverkusen und dem VfL Wolfsburg.",
+        "links": [
+          {
+            "titel": "Dietmar Hopp beendet sein Engagement bei TSG Hoffenheim",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-dietmar-hopp-beendet-engagement-bei-tsg-hoffenheim-100.html",
+            "datum": "2026-12-17",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Dietmar Hopp beendet zum 30. Juni 2027 sein Engagement bei der TSG Hoffenheim und gibt seine Anteile an den Stammverein zurück. Wie wird der Klub künftig finanziert, und was bedeutet das für die 50+1-Regel?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-18-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Hauptrefinanzierungssatz steigt auf 2,90 %",
+      "text": "Der EZB-Rat hob am 17. Dezember 2026 den Hauptrefinanzierungssatz auf 2,90 % und den Spitzenrefinanzierungssatz auf 3,15 % an; beide gelten ab dem 23. Dezember 2026.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Monetary policy decisions, 17 December 2026",
+          "medium": "Europäische Zentralbank",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "datum": "2026-12-17",
+          "primaer": true
+        },
+        {
+          "titel": "EZB erhöht Leitzinsen zum dritten Mal in diesem Jahr",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-fact-02",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Gemini für Kinder startete im Mai 2025",
+      "text": "Laut FTC startete Googles Gemini für Kinder im Mai 2025; interne Tests sollen gezeigt haben, dass der Chatbot Auskünfte etwa zu Vaping und sexuellen Themen ermöglichte (Stand: 16. Dezember 2026, Vorwurf der FTC).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children",
+          "medium": "Federal Trade Commission",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+          "datum": "2026-12-16",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-fact-03",
+      "art": "zeitlos",
+      "thema": "Sport",
+      "titel": "Die 50+1-Regel",
+      "text": "Nach der 50+1-Regel muss der Mutterverein mindestens 50 Prozent plus eine Stimme der Stimmrechte an der Profigesellschaft halten. Investoren dürfen Kapital geben, aber keine Stimmenmehrheit übernehmen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Dietmar Hopp beendet sein Engagement bei TSG Hoffenheim",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-dietmar-hopp-beendet-engagement-bei-tsg-hoffenheim-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-18-extra-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "EZB erwartet 1,1 % Wachstum 2026",
+      "text": "Die Eurosystem-Projektionen vom 17. Dezember 2026 sehen für den Euroraum 1,1 % Wachstum 2026 und je 1,4 % in den Jahren 2027 bis 2029.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Monetary policy decisions, 17 December 2026",
+          "medium": "Europäische Zentralbank",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "datum": "2026-12-17",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-extra-02",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Inflation im Euroraum: 3,7 % im November",
+      "text": "Laut ZDFheute lag die Inflation im Euroraum im November 2026 bei 3,7 %, im Oktober bei 4,0 % – dem höchsten Stand seit über drei Jahren. Das EZB-Ziel liegt bei 2,0 %.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "EZB erhöht Leitzinsen zum dritten Mal in diesem Jahr",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-extra-03",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Epstein-Gesetz: Länder und Opfer können klagen",
+      "text": "Das Gesetz, dessen Veto der US-Kongress am 17. Dezember 2026 überstimmte, erlaubt Generalstaatsanwälten und Opfern, das Justizministerium auf Herausgabe zurückgehaltener Akten zu verklagen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "US-Kongress kippt Trumps Veto gegen Epstein-Gesetz",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/epstein-akten-trump-veto-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-extra-04",
+      "art": "aktuell",
+      "thema": "Verteidigung",
+      "titel": "EuroPULS: Raketen bis 150 km Reichweite",
+      "text": "Die im deutsch-israelischen Deal vorgesehenen Präzisionsraketen sollen laut israelischen Angaben bis zu 150 km weit reichen und mit dem Werfer EuroPULS verschossen werden (Stand: 17. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Israel und Deutschland besiegeln Milliarden-Rüstungsdeal",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/israel-deutschland-ruestungsdeal-milliarden-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-extra-05",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "EZB schrumpft ihre Wertpapierbestände",
+      "text": "Die Anleihebestände des APP und des PEPP der EZB sinken, weil fällige Wertpapiere nicht mehr durch neue ersetzt werden.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Monetary policy decisions, 17 December 2026",
+          "medium": "Europäische Zentralbank",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "datum": "2026-12-17",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-coppa",
+    "wort": "COPPA",
+    "erklaerung": "COPPA ist ein US-Gesetz, das die persönlichen Daten von Kindern unter 13 Jahren im Internet schützt. Anbieter brauchen dafür in der Regel die Einwilligung der Eltern.",
+    "meldung_id": "2026-12-18-ki_tech-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children",
+        "medium": "Federal Trade Commission",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+        "datum": "2026-12-16",
+        "primaer": true
+      }
+    ]
+  }
+}
