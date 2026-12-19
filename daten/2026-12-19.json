@@ -1,0 +1,615 @@
+{
+  "version": 2,
+  "datum": "2026-12-19",
+  "erstellt_um": "2026-12-19T05:50:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-19-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Bundestag beschließt IP-Adressen-Speicherpflicht: drei Monate, ohne Anlass",
+      "kurz": "Internetanbieter müssen vergebene IP-Adressen künftig drei Monate lang speichern, auch ohne konkreten Anfangsverdacht. Union und SPD stimmten dafür, Grüne, Linke und AfD dagegen; der Bundesrat hat kein Vetorecht.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-18",
+      "stand": "2026-12-19T05:50:00+01:00",
+      "hintergrund": "Die Speicherung soll Ermittlern helfen, Täter bei Online-Betrug, Hasskriminalität, Terrorismus und Kinderpornografie zu identifizieren. Abgefragt werden dürfen die Daten nur von Behörden und nur bei Anfangsverdacht auf eine konkrete Straftat; gespeichert werden sie von den Anbietern. Berufsgeheimnisträger wie Ärzte, Anwälte und Journalisten sind grundsätzlich geschützt. Der Bundesdatenschutzbeauftragte Moritz Hennemann hält drei Monate für unverhältnismäßig, zwei bis drei Wochen genügten meist. Wann das Gesetz in Kraft tritt, nennt der Artikel nicht.",
+      "warum_wichtig": "Das Gesetz greift in das Recht auf informationelle Selbstbestimmung ein und dürfte vor Gericht überprüft werden.",
+      "quellen": [
+        {
+          "titel": "Bundestag beschließt IP-Adressen-Speicherpflicht",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Inkrafttreten und mögliche Bundesrats-Befassung sind im Artikel nicht abschließend genannt; Meldung läuft noch.",
+      "vertiefung": {
+        "text": "Das Bundesverfassungsgericht kippte 2010 die Vorratsdatenspeicherung von 2008. Der Europäische Gerichtshof entschied 2024, die Speicherung von IP-Adressen sei zulässig, wenn sie strikt von Identitätsdaten getrennt ist. Die Debatte läuft seit rund 20 Jahren.",
+        "links": [
+          {
+            "titel": "Bundestag beschließt IP-Adressen-Speicherpflicht",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html",
+            "datum": "2026-12-18",
+            "primaer": false
+          },
+          {
+            "titel": "AfD-Prüfverfahren, IP-Adressen, Weihnachtsverkehr – der Tag (Update am Abend)",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/briefing/bundesrat-afd-ip-adressen-verkehr-feiertage-regionalliga-zdfheute-update-100.html",
+            "datum": "2026-12-18",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der Bundestag hat am 18. Dezember 2026 beschlossen, dass Internetanbieter IP-Adressen drei Monate lang anlasslos speichern müssen. Was regelt das Gesetz genau, wie unterscheidet es sich von der früheren Vorratsdatenspeicherung, und welche verfassungs- und europarechtlichen Einwände gibt es?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-19-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Bundesrat: 12 Länder wollen Chancen eines AfD-Verbots prüfen lassen",
+      "kurz": "Der Bundesrat hat mit 12 von 16 Ländern beschlossen, eine Bund-Länder-Arbeitsgruppe einzusetzen, die die Erfolgsaussichten eines AfD-Verbotsverfahrens prüft. Ergebnisse sollen bis 1. November 2027 vorliegen.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-18",
+      "stand": "2026-12-19T05:50:00+01:00",
+      "hintergrund": "Die Initiative kam von zehn Ländern (Hamburg, Baden-Württemberg, Berlin, Bremen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Schleswig-Holstein); Brandenburg und Thüringen stimmten ebenfalls zu. Die Gruppe soll auch klären, ob die AfD von der staatlichen Parteienfinanzierung ausgeschlossen werden kann und wie mit AfD-Mitgliedern im öffentlichen Dienst umzugehen ist. Bundesinnenminister Dobrindt (CSU) schlug kurz vor der Abstimmung stattdessen ein unabhängiges Gremium aus sechs erfahrenen Richtern vor, das die Verfassungstreue von Parteien bewertet. Sachsen-Anhalts Ministerpräsident Siegmund (AfD) nannte den Antrag einen „Angriff auf unsere Demokratie“ und „politische Willkür“.",
+      "warum_wichtig": "Ein Verbotsantrag kann nur von Bundestag, Bundesregierung oder Bundesrat gestellt werden; entschieden würde vom Bundesverfassungsgericht.",
+      "quellen": [
+        {
+          "titel": "Bundesrat: Länder wollen AfD-Verbotsverfahren prüfen lassen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        },
+        {
+          "titel": "AfD-Prüfverfahren, IP-Adressen, Weihnachtsverkehr – der Tag (Update am Abend)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/briefing/bundesrat-afd-ip-adressen-verkehr-feiertage-regionalliga-zdfheute-update-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute, zwei Beiträge desselben Mediums). Positionen von Dobrindt und Siegmund sind wie dort berichtet wiedergegeben.",
+      "vertiefung": {
+        "text": "Nur Bundestag, Bundesregierung und Bundesrat können ein Parteiverbot beantragen; das Bundesverfassungsgericht entscheidet. Der Beschluss bindet den Bundesrat zu keinem Antrag, er setzt nur die Prüfung in Gang.",
+        "links": [
+          {
+            "titel": "Bundesrat: Länder wollen AfD-Verbotsverfahren prüfen lassen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html",
+            "datum": "2026-12-18",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der Bundesrat hat am 18. Dezember 2026 mit 12 von 16 Ländern eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beschlossen. Welche rechtlichen Voraussetzungen hat ein Parteiverbot nach dem Grundgesetz, was prüft die Arbeitsgruppe, und worin unterscheidet sich Dobrindts Vorschlag eines Richtergremiums?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-19-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Porto steigt 2027: Standardbrief kostet 1,15 Euro – 20 Cent mehr",
+      "kurz": "Ab Januar 2027 kostet ein Standardbrief oder eine Postkarte im Inland 1,15 Euro. Die Bundesnetzagentur hat der Erhöhung laut ZDFheute abschließend zugestimmt; die Preise gelten bis Ende 2028.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-18",
+      "stand": "2026-12-19T05:50:00+01:00",
+      "hintergrund": "Der Kompaktbrief steigt um 15 Cent auf 1,25 Euro, der Großbrief um 55 Cent auf 2,35 Euro, der Maxibrief um 2,10 Euro auf 5,00 Euro. Das kleine Paket (Größe S) kostet in der Filiale 5,19 Euro, online 4,49 Euro, zur Packstation 4,29 Euro. Es ist die größte Erhöhung bisher; zuvor gab es 5 Cent (2022) und 10 Cent (2025). Die Post begründet sie mit sinkenden Briefmengen (2007: 17,7 Mrd., im Vorjahr 9,4 Mrd.) und höheren Energie- und Personalkosten. Alte Briefmarken bleiben gültig und müssen aufgestockt werden.",
+      "warum_wichtig": "Das Porto betrifft alle Haushalte und Unternehmen; es wird nun alle zwei Jahre neu festgelegt.",
+      "quellen": [
+        {
+          "titel": "Porto der Deutschen Post steigt 2027",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/brief-paket-versand-porto-post-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        },
+        {
+          "titel": "Mittagsupdate 18.12.: DAX über 25.300 Punkten …",
+          "medium": "Goldesel",
+          "url": "https://goldesel.de/artikel/mittagsupdate-18-12-dax-ueber-25-300-punkten-micron-bremst-us-futures-boj-hebt-zins-auf-hoch-seit-1995",
+          "datum": "2026-12-18",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Genehmigung durch die Bundesnetzagentur am 18.12. stammt nur aus ZDFheute; das Börsenportal Goldesel (Klasse B) bestätigt nur Preis und Laufzeit. Die DHL-Pressemitteilung vom 20.10.2026 war nur als Suchausschnitt sichtbar, nicht gelesen, und zählt nicht als Quelle.",
+      "vertiefung": {
+        "text": "Die Deutsche Post braucht für Preisänderungen die Zustimmung der Bundesnetzagentur. Die Preise werden jetzt für zwei Jahre festgelegt. Der Plan war im Oktober 2026 bekannt geworden.",
+        "links": [
+          {
+            "titel": "Porto der Deutschen Post steigt 2027",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/brief-paket-versand-porto-post-100.html",
+            "datum": "2026-12-18",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die Deutsche Post erhöht das Porto zum 1. Januar 2027: Standardbrief 1,15 Euro statt 95 Cent. Wie wird das Briefporto in Deutschland reguliert, warum fällt die Erhöhung so hoch aus, und was bedeutet sie für Verbraucher und Unternehmen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-19-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Gemini Helium: Index-Gleichstand mit Claude Opus 5.5 bei einem Drittel der Kosten",
+      "kurz": "Google hat am 18. Dezember Gemini Helium veröffentlicht, Nachfolger von Gemini 4 Hydrogen. Bei Artificial Analysis erreicht es im Intelligence Index 55 Punkte (xhigh) – wie Claude Opus 5.5 –, kostet pro Aufgabe aber nur rund 32 % von dessen 11,99 $.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-18",
+      "stand": "2026-12-19T05:50:00+01:00",
+      "hintergrund": "Helium ist laut Googles Changelog allgemein verfügbar (Modell-ID gemini-helium), auf kostenlosen und bezahlten Stufen, mit 1 Mio. Tokens Kontext und fünf Denkstufen (minimal bis xhigh). Es ist für Massenaufgaben, parallele Subagenten, Computernutzung und Coding gedacht. Laut Artificial Analysis kostet es 1,50 $ je Million Eingabe- und 7,50 $ je Million Ausgabe-Tokens, so viel wie Hydrogen. In der neuen Start-Rangliste des Index v5.1 führen weiterhin Claude Fable 5.2 (62) und GPT-6.3 Astra (61); Helium liegt dort auf dem Niveau von Opus 5.5.",
+      "warum_wichtig": "Für günstige, schnelle Modelle zählt der Preis je Aufgabe oft mehr als der Spitzenwert; Helium verschiebt dieses Verhältnis.",
+      "quellen": [
+        {
+          "titel": "Gemini API/AI Studio Changelog: Gemini Helium (18.12.2026)",
+          "medium": "Google AI Studio",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "datum": "2026-12-18",
+          "primaer": true
+        },
+        {
+          "titel": "Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/gemini-helium",
+          "datum": "2026-12-18",
+          "primaer": true
+        },
+        {
+          "titel": "Announcing Artificial Analysis Intelligence Index v5.1",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+          "datum": "2026-12-18",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Unabhängige Werte direkt von der Testseite Artificial Analysis (Klasse A); Verfügbarkeit laut Googles eigenem Changelog. Keine zweite unabhängige Testquelle gelesen.",
+      "vertiefung": {
+        "text": "Artificial Analysis misst ‚Kosten pro Aufgabe‘ über den gesamten Index und nicht nur den Preis pro Token, weil Modelle unterschiedlich viele Tokens verbrauchen. Der Index wurde am selben Tag auf Version 5.1 aktualisiert; Werte älterer Versionen sind nicht direkt vergleichbar.",
+        "links": [
+          {
+            "titel": "Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task",
+            "medium": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/gemini-helium",
+            "datum": "2026-12-18",
+            "primaer": true
+          },
+          {
+            "titel": "Gemini API/AI Studio Changelog: Gemini Helium (18.12.2026)",
+            "medium": "Google AI Studio",
+            "url": "https://aistudio.google.com/docs/changelog",
+            "datum": "2026-12-18",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Google hat am 18. Dezember 2026 Gemini Helium veröffentlicht und laut Artificial Analysis erreicht es im Intelligence Index 55 Punkte, gleichauf mit Claude Opus 5.5, bei rund einem Drittel der Kosten pro Aufgabe. Was kann das Modell neu im Vergleich zu Gemini 4 Hydrogen, wie schneidet es gegenüber Claude Fable 5.2 und GPT-6.3 Astra ab, und wie aussagekräftig sind solche Indexwerte?"
+      },
+      "modelle": [
+        "Gemini Helium",
+        "Claude Opus 5.5",
+        "GPT-6.2 Sol",
+        "Claude Fable 5.2",
+        "GPT-6.3 Astra"
+      ],
+      "benchmarks": {
+        "hersteller": [],
+        "unabhaengig": [
+          {
+            "test": "Artificial Analysis Intelligence Index v5.1 (Gleichstand Helium/Opus 5.5)",
+            "wert": "Gemini Helium (xhigh) 55, Claude Opus 5.5 (max) 55, GPT-6.2 Sol (max) 54, Gemini 4 Hydrogen (xhigh) 50; Helium (high, Standard) 50",
+            "vorn": null,
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/gemini-helium"
+          },
+          {
+            "test": "Artificial Analysis Intelligence Index v5.1 – Start-Rangliste der Spitzenmodelle",
+            "wert": "Claude Fable 5.2 (max) 62, GPT-6.3 Astra (max) 61, Gemini 4 Neon (xhigh) 59, Claude Opus 5.5 (max) 55",
+            "vorn": "Claude Fable 5.2",
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"
+          },
+          {
+            "test": "Kosten pro Aufgabe (Intelligence Index, höchste Stufe)",
+            "wert": "Helium (xhigh) 3,80 $, Claude Opus 5.5 (max) 11,99 $",
+            "vorn": "Gemini Helium",
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/gemini-helium"
+          },
+          {
+            "test": "Terminal-Bench 4.1 (agentisches Coding)",
+            "wert": "Helium 62 %, Claude Opus 5.5 59 %, Gemini 4 Hydrogen 55 %",
+            "vorn": "Gemini Helium",
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/gemini-helium"
+          },
+          {
+            "test": "AA-Briefcase Elo (xhigh)",
+            "wert": "Helium 1753, GPT-6.3 Astra (max) 1751, Gemini 4 Hydrogen 1563",
+            "vorn": "Gemini Helium",
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/gemini-helium"
+          },
+          {
+            "test": "AA-Omniscience: Halluzinationsrate (niedriger ist besser)",
+            "wert": "Helium 18 %, Claude Opus 5.5 50 %, GPT-6.2 Sol 55 % (Vorgänger Gemini 4 Hydrogen: 8 %)",
+            "vorn": "Gemini Helium",
+            "vergleich_mit": "Gemini 4 Hydrogen",
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/gemini-helium"
+          }
+        ],
+        "hinweis": "Keine Herstellerzahlen gelesen (Googles Changelog nennt keine Benchmarks). Im Gesamtindex liegt Helium gleichauf mit Opus 5.5, aber hinter Fable 5.2 (62) und GPT-6.3 Astra (61); Heliums Halluzinationsrate ist höher als die seines Vorgängers Hydrogen. Eine direkte Gegenüberstellung mit Fable 5.2 bei den Einzeltests fehlt in der Quelle."
+      },
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-19-ki_tech-02",
+      "bereich": "ki_tech",
+      "schlagzeile": "EU verhängt Rekordstrafe von 1,91 Mrd. Euro gegen TikTok wegen suchtförderndem Design",
+      "kurz": "Die EU-Kommission hat TikTok nach dem Digital Services Act zu 1,91 Milliarden Euro Strafe verurteilt – der höchsten Strafe nach diesem Gesetz. TikTok muss unter anderem endloses Scrollen stoppen und will vor den EU-Gerichten klagen.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-17",
+      "stand": "2026-12-19T05:50:00+01:00",
+      "hintergrund": "Die Kommission wirft TikTok vor, Risiken des suchtfördernden Designs (etwa endloses Scrollen, Autoplay) für Gesundheit und Psyche, besonders von Kindern, nicht ausreichend geprüft und gemindert zu haben. TikTok muss Zeitlimits einführen, Nachtbenachrichtigungen für Minderjährige stoppen und bis Ende Mai 2027 einen Aktionsplan vorlegen. Laut Euronews entfallen 317 Mio. Euro auf die unzureichende Risikoprüfung und 1,59 Mrd. Euro auf unzureichende Gegenmaßnahmen. TikTok widerspricht und sieht politische Gründe; die Grünen-Abgeordnete Geese hält die Summe im Verhältnis zum Umsatz für klein. Digitalkommissarin Virkkunen kündigt an, weitere Strafen seien möglich.",
+      "warum_wichtig": "Es ist der erste große DSA-Fall, in dem das Design einer Plattform selbst sanktioniert wird; er setzt einen Maßstab für Meta und andere.",
+      "quellen": [
+        {
+          "titel": "EU verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/tiktok-milliardenstrafe-suchtgefahr-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        },
+        {
+          "titel": "EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+          "medium": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Zwei Quellen (ZDFheute, Euronews); die Aufteilung 317 Mio./1,59 Mrd. Euro stammt nur aus Euronews (Klasse B). Die EU-Pressemitteilung selbst war nicht abrufbar.",
+      "vertiefung": {
+        "text": "Der Digital Services Act (DSA) gilt seit 2022. Die Kommission hatte TikTok schon im Februar 2026 vorläufig einen Verstoß bescheinigt. Der DSA erlaubt Strafen bis 6 % des weltweiten Jahresumsatzes; gegen zwölf Plattformen laufen Verfahren.",
+        "links": [
+          {
+            "titel": "EU verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/tiktok-milliardenstrafe-suchtgefahr-100.html",
+            "datum": "2026-12-17",
+            "primaer": false
+          },
+          {
+            "titel": "EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+            "medium": "Euronews",
+            "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+            "datum": "2026-12-17",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die EU-Kommission hat am 17. Dezember 2026 TikTok wegen suchtförderndem Design zu 1,91 Milliarden Euro Strafe nach dem Digital Services Act verurteilt. Was wirft sie TikTok genau vor, welche Änderungen sind verlangt, und welche Folgen hat die Entscheidung für andere Plattformen wie Meta?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-19-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Mangione wegen Mordes an UnitedHealthcare-Chef zu 425 Monaten Haft verurteilt",
+      "kurz": "Ein Bundesgericht in New York hat Luigi Mangione (28) zu 425 Monaten Haft verurteilt, gut 35 Jahren. Die Staatsanwaltschaft hatte lebenslang gefordert, die Verteidigung 25 Jahre.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-18",
+      "stand": "2026-12-19T05:50:00+01:00",
+      "hintergrund": "Mangione erschoss am 4. Dezember 2024 in Manhattan den UnitedHealthcare-Chef Brian Thompson und wurde fünf Tage später festgenommen. Im August bekannte er sich im Bundesverfahren schuldig; angeklagt war Stalking mit Todesfolge. Richterin Margaret Garnett lag laut ABC7 über der Richtlinienspanne von 24 bis 30 Jahren, aber unter lebenslang. Er nannte als Motiv Frust mit dem Gesundheitssystem nach einer Rückenverletzung und bat die Familien um Entschuldigung. Die Familie des Opfers verweist auf weitere Verfahren auf Staatsebene.",
+      "warum_wichtig": "Der Fall steht für die Debatte über Gewalt, Gesundheitssystem und die Heroisierung von Tätern in den USA.",
+      "quellen": [
+        {
+          "titel": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/luigi-mangione-haft-35-jahre-versicherungschef-erschossen-100.html",
+          "datum": "2026-12-19",
+          "primaer": false
+        },
+        {
+          "titel": "Luigi Mangione sentencing live updates: Judge sentences Mangione to more than 35 years in prison",
+          "medium": "ABC7 New York",
+          "url": "https://abc7ny.com/live-updates/luigi-mangione-sentencing-updates-feds-seek-life/20173745/",
+          "datum": "2026-12-18",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Zwei Quellen (ZDFheute, ABC7 New York als Klasse B). Als Meldung der Rubrik Welt eingeordnet, weil keine aktuelle Konflikt-Meldung mit belegter Quelle innerhalb von 48 Stunden gefunden wurde (Tanker-Angriffe und Israel-Syrien-Vorfall lagen bereits 3 Tage zurück).",
+      "vertiefung": {
+        "text": "Das Bundesverfahren ist abgeschlossen; ein Verfahren auf Ebene des Staates New York ist laut der Familie des Opfers noch offen. Details dazu nennen die gelesenen Artikel nicht.",
+        "links": [
+          {
+            "titel": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/luigi-mangione-haft-35-jahre-versicherungschef-erschossen-100.html",
+            "datum": "2026-12-19",
+            "primaer": false
+          },
+          {
+            "titel": "Luigi Mangione sentencing live updates: Judge sentences Mangione to more than 35 years in prison",
+            "medium": "ABC7 New York",
+            "url": "https://abc7ny.com/live-updates/luigi-mangione-sentencing-updates-feds-seek-life/20173745/",
+            "datum": "2026-12-18",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Luigi Mangione wurde am 18. Dezember 2026 in New York zu 425 Monaten Haft verurteilt. Wie kam das Strafmaß zustande, wie verhalten sich Bundes- und Staatsverfahren zueinander, und was ist über das Motiv und die öffentliche Debatte um den Fall bekannt?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-19-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Bundesliga: Bayern schlagen Bremen 2:0 und beenden die Negativserie",
+      "kurz": "Der FC Bayern hat am 14. Spieltag Werder Bremen 2:0 geschlagen (Díaz 13., Upamecano 66.). Nach den Niederlagen gegen Prag und Hoffenheim ist es der erste Sieg nach zwei Pleiten in Folge.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-18",
+      "stand": "2026-12-19T05:50:00+01:00",
+      "hintergrund": "Díaz traf nach Vorlage von Davies, Upamecano köpfte nach einer Ecke. Olise kehrte in die Startelf zurück, Gnabry stand nach seiner Verletzungspause erstmals wieder in der Anfangsformation. Bremen ließ mehrere Konterchancen aus; Reis scheiterte in der 80. Minute an Torwart Urbig. Laut ZDFheute verkürzten die Bayern den Rückstand auf Tabellenführer Dortmund vorläufig auf einen Punkt; Dortmund spielt am Samstag bei RB Leipzig. Das nächste Spiel ist am 9. Januar in Mönchengladbach.",
+      "warum_wichtig": "Es war das letzte Bundesliga-Spiel des Jahres 2026 für Bayern und hält das Titelrennen eng.",
+      "quellen": [
+        {
+          "titel": "Bayern München findet gegen Werder Bremen zurück in die Spur",
+          "medium": "Sportschau",
+          "url": "https://sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        },
+        {
+          "titel": "FC Bayern München – SV Werder Bremen (Bundesliga, 14. Spieltag)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fc-bayern-muenchen-sv-werder-bremen-100.html",
+          "datum": "2026-12-19",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Tabellenangaben unterscheiden sich: Sportschau nennt zwischenzeitlich Platz zwei, ZDFheute Platz vier bei einem Punkt Rückstand auf Dortmund (vor dessen Spiel). Das Handball-EM-Halbfinale der DHB-Frauen gegen Ungarn (18.12.) konnte nicht belegt werden – kein Ergebnisartikel abrufbar.",
+      "vertiefung": {
+        "text": "Der 14. Spieltag ist der letzte des Kalenderjahres; die Bundesliga pausiert über den Jahreswechsel.",
+        "links": [
+          {
+            "titel": "Bayern München findet gegen Werder Bremen zurück in die Spur",
+            "medium": "Sportschau",
+            "url": "https://sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
+            "datum": "2026-12-18",
+            "primaer": false
+          },
+          {
+            "titel": "FC Bayern München – SV Werder Bremen (Bundesliga, 14. Spieltag)",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fc-bayern-muenchen-sv-werder-bremen-100.html",
+            "datum": "2026-12-19",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der FC Bayern München hat am 18. Dezember 2026 Werder Bremen 2:0 geschlagen. Wie ist die Lage im Titelrennen der Bundesliga zur Winterpause, und was sind die Gründe für die Schwächephase der Bayern vor dem Spiel?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-19-fact-01",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "KI-Index v5.1: Scores fielen um rund 3 Punkte, Top 3 unverändert",
+      "text": "Artificial Analysis hat am 18. Dezember 2026 den Intelligence Index auf Version 5.1 aktualisiert (u. a. FrontierPhysics statt CritPt v2). Die Werte sanken im Schnitt um etwa 3 Punkte; die ersten drei Plätze behielten ihre Reihenfolge: Claude Fable 5.2 (62), GPT-6.3 Astra (61), Gemini 4 Neon (59).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Announcing Artificial Analysis Intelligence Index v5.1",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+          "datum": "2026-12-18",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-fact-02",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "TikTok muss bis Ende Mai 2027 einen Aktionsplan vorlegen",
+      "text": "Nach der 1,91-Mrd.-Euro-Strafe der EU-Kommission (17. Dezember 2026) hat TikTok bis Ende Mai 2027 Zeit für einen Plan, wie es sein Design ändert. Verlangt werden unter anderem das Ende des endlosen Scrollens und wirksame Zeitlimits.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "EU verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/tiktok-milliardenstrafe-suchtgefahr-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        },
+        {
+          "titel": "EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+          "medium": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-fact-03",
+      "art": "zeitlos",
+      "thema": "Recht",
+      "titel": "Vorratsdatenspeicherung: Karlsruhe 2010, EuGH 2024",
+      "text": "Das Bundesverfassungsgericht kippte 2010 das Vorratsdatenspeicherungs-Gesetz von 2008. Der Europäische Gerichtshof entschied 2024, die Speicherung von IP-Adressen sei zulässig, wenn sie strikt von Identitätsdaten getrennt ist.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Bundestag beschließt IP-Adressen-Speicherpflicht",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-19-extra-01",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Mistral 5 Flash: 422 Mrd. Parameter, nur 24 Mrd. aktiv",
+      "text": "Das offene Modell Mistral 5 Flash (Vorabversion, 17. Dezember 2026) erreicht im Intelligence Index 40 Punkte, laut Artificial Analysis der höchste Wert eines offenen Modells außerhalb Chinas. Es hat 422 Mrd. Parameter, davon 24 Mrd. aktiv, und kostet 0,21 $ bzw. 0,60 $ je Million Ein-/Ausgabe-Tokens.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Mistral 5 Flash scores 40 on the Intelligence Index …",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
+          "datum": "2026-12-17",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-extra-02",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Meta Muse Glimmer 1.5: 30 Mrd. Parameter, Apache 2.0",
+      "text": "Metas Muse Glimmer 1.5 erreicht im Intelligence Index v5.1 31 Punkte, den höchsten Wert eines offenen Modells unter 40 Mrd. Parametern (Stand 18. Dezember 2026). Das dichte Modell steht unter Apache-2.0-Lizenz; bei Wissensfragen lehnt es 51 % der Fragen ab.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
+          "datum": "2026-12-18",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-extra-03",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Halluzinationsrate: Helium 18 %, Opus 5.5 50 %",
+      "text": "Im AA-Omniscience-Test (xhigh) halluziniert Gemini Helium laut Artificial Analysis in 18 % der Fälle, Claude Opus 5.5 in 50 % und GPT-6.2 Sol in 55 %. Der Vorgänger Gemini 4 Hydrogen kam nur auf 8 % (Stand 18. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/gemini-helium",
+          "datum": "2026-12-18",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-extra-04",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Briefe: 17,7 Mrd. im Jahr 2007, 9,4 Mrd. im Vorjahr",
+      "text": "Laut ZDFheute (18. Dezember 2026) sank die Zahl der in Deutschland versandten Briefe von 17,7 Milliarden im Jahr 2007 auf 9,4 Milliarden im vergangenen Jahr. Die Post nennt das als einen Grund für die Portoerhöhung.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Porto der Deutschen Post steigt 2027",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/brief-paket-versand-porto-post-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-extra-05",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Regionalliga-Reform: alle Meister steigen ab 2028/29 auf",
+      "text": "Der DFB hat nach rund 14 Jahren Streit beschlossen: Ab der Saison 2028/29 steigen alle Regionalliga-Meister direkt in die 3. Liga auf, bisher gab es Relegation für zwei von fünf Teams. Die fünf Regionalligen werden auf vier reduziert.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "AfD-Prüfverfahren, IP-Adressen, Weihnachtsverkehr – der Tag (Update am Abend)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/briefing/bundesrat-afd-ip-adressen-verkehr-feiertage-regionalliga-zdfheute-update-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        },
+        {
+          "titel": "Sport-Wochenende: Handball-EM, Fußball, Sportler des Jahres",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/briefing/zdfsportstudio-update/handball-em-bundesliga-sportler-des-jahres-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-digital-services-act-dsa",
+    "wort": "Digital Services Act (DSA)",
+    "erklaerung": "Ein EU-Gesetz von 2022, das große Online-Plattformen verpflichtet, Risiken für ihre Nutzer zu prüfen und zu verringern. Bei Verstößen kann die EU-Kommission hohe Strafen verhängen – wie jetzt gegen TikTok.",
+    "meldung_id": "2026-12-19-ki_tech-02",
+    "status": "bestaetigt",
+    "quellen": [
+      {
+        "titel": "EU verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/ausland/tiktok-milliardenstrafe-suchtgefahr-100.html",
+        "datum": "2026-12-17",
+        "primaer": false
+      },
+      {
+        "titel": "EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+        "medium": "Euronews",
+        "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+        "datum": "2026-12-17",
+        "primaer": false
+      }
+    ]
+  }
+}

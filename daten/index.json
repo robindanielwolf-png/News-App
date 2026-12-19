@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-18T04:35:25.714Z",
+  "aktualisiert": "2026-12-19T04:37:50.003Z",
   "tage": [
+    {
+      "datum": "2026-12-19",
+      "datei": "2026-12-19.json",
+      "meldungen": 7,
+      "schlagzeile": "Bundestag beschließt IP-Adressen-Speicherpflicht: drei Monate, ohne Anlass",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-18",
       "datei": "2026-12-18.json",
