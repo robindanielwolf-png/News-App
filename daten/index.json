@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-19T04:37:50.003Z",
+  "aktualisiert": "2026-12-20T04:38:01.924Z",
   "tage": [
+    {
+      "datum": "2026-12-20",
+      "datei": "2026-12-20.json",
+      "meldungen": 7,
+      "schlagzeile": "Zehn Jahre nach Breitscheidplatz: Steinmeier räumt Staatsversagen bei der Vorbereitung ein",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-19",
       "datei": "2026-12-19.json",

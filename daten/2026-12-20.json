@@ -1,0 +1,508 @@
+{
+  "version": 2,
+  "datum": "2026-12-20",
+  "erstellt_um": "2026-12-20T05:50:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-20-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Zehn Jahre nach Breitscheidplatz: Steinmeier räumt Staatsversagen bei der Vorbereitung ein",
+      "kurz": "Zum zehnten Jahrestag des Anschlags auf den Berliner Weihnachtsmarkt sagte Bundespräsident Steinmeier, der Staat sei auf den Terror und seine Folgen „nicht ausreichend vorbereitet“ gewesen. Kurz zuvor nahm die Polizei in Berlin einen als Gefährder eingestuften Islamisten fest.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-19",
+      "stand": "2026-12-20T05:50:00+01:00",
+      "hintergrund": "Am 19. Dezember 2016 steuerte der Islamist Anis Amri einen entführten Lkw in den Weihnachtsmarkt am Breitscheidplatz; 13 Menschen starben, zwölf am Tatort und ein weiteres Opfer 2021 an den Folgen. Steinmeier sprach bei der Gedenkveranstaltung in der Kaiser-Wilhelm-Gedächtniskirche von rechtlichen Lücken, Lücken bei Hilfe und Entschädigung und wiederholter Gefühllosigkeit gegenüber Angehörigen; er begrüßte das neu geschaffene Amt des Bundesopferbeauftragten. Bundeskanzler Merz schrieb auf X, der Anschlag habe „tiefe Wunden gerissen“, und versprach, alles für die Sicherheit der Weihnachtsmärkte zu tun. In der Nacht zum 19. Dezember nahm die Berliner Polizei in Reinickendorf einen 23-jährigen Gefährder fest, der laut ZDF-Informationen einen Anschlag auf einen Weihnachtsmarkt geplant haben soll; die Auswertung seines Handys soll klären, ob es konkrete Pläne gab.",
+      "warum_wichtig": "Der Jahrestag zeigt, welche Konsequenzen aus dem schwersten islamistischen Anschlag in Deutschland gezogen wurden und wo laut Bundespräsident noch Lücken bestehen.",
+      "quellen": [
+        {
+          "titel": "Zehn Jahre nach dem Anschlag am Breitscheidplatz: Steinmeier beim Gedenken",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-steinmeier-gedenken-berlin-100.html",
+          "datum": "2026-12-19",
+          "primaer": false
+        },
+        {
+          "titel": "Islamistischer Gefährder vor Jahrestag in Berlin festgenommen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/festnahme-islamist-anschlag-100.html",
+          "datum": "2026-12-19",
+          "primaer": false
+        },
+        {
+          "titel": "10. Jahrestag: Steinmeier bei Gedenken zum Terroranschlag",
+          "medium": "Volksstimme",
+          "url": "https://www.volksstimme.de/panorama/10-jahrestag-steinmeier-bei-gedenken-zum-terroranschlag-4360036",
+          "datum": "2026-12-19",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Steinmeier-Zitate, Merz-Aussage und Festnahme stammen nur von ZDFheute (zwei Beiträge desselben Mediums). Das regionale Portal Volksstimme (Klasse B) bestätigt nur Datum, Opferzahl und Steinmeiers Teilnahme. Ob ein konkreter Anschlag geplant war, ist offen.",
+      "vertiefung": {
+        "text": "Der Attentäter Anis Amri wurde auf der Flucht in Italien von der Polizei erschossen. Der Anschlag gilt als der schwerste islamistische Terrorakt in Deutschland. Das Berliner Polizeigesetz erlaubt bei Verdacht auf terroristische Straftaten einen Unterbindungsgewahrsam von bis zu sieben Tagen, den ein Richter prüft.",
+        "links": [
+          {
+            "titel": "Zehn Jahre nach dem Anschlag am Breitscheidplatz: Steinmeier beim Gedenken",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-steinmeier-gedenken-berlin-100.html",
+            "datum": "2026-12-19",
+            "primaer": false
+          },
+          {
+            "titel": "Islamistischer Gefährder vor Jahrestag in Berlin festgenommen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/festnahme-islamist-anschlag-100.html",
+            "datum": "2026-12-19",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Am 19. Dezember 2026 jährte sich der Anschlag auf den Berliner Weihnachtsmarkt am Breitscheidplatz zum zehnten Mal; Bundespräsident Steinmeier sagte, der Staat sei nicht ausreichend vorbereitet gewesen. Welche Fehler und Versäumnisse im Fall Anis Amri wurden damals festgestellt, und welche Konsequenzen (z. B. Opferbeauftragter, Sicherheitsgesetze) wurden seitdem gezogen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-20-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Bundesrat lässt Spritpreisdeckel passieren – Tankrabatt endet zum Jahreswechsel",
+      "kurz": "Der Bundesrat hat am 18. Dezember die Regelung zum Spritpreisdeckel gebilligt. Der Tankrabatt von knapp 17 Cent je Liter läuft laut ZDFheute zum Jahreswechsel aus; der Deckel soll voraussichtlich ab dem 6. Januar 2027 gelten.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-18",
+      "stand": "2026-12-20T05:50:00+01:00",
+      "hintergrund": "Nach ADAC-Berechnungen lag der Jahresdurchschnitt 2026 bei 1,99 Euro je Liter E10 und 2,07 Euro für Diesel, damit höher als die bisherigen Höchstwerte von 2022 (1,86 und 1,95 Euro). Der Tankrabatt von knapp 17 Cent läuft zum Jahreswechsel aus, Preise dürften deshalb steigen, teils schon vorher. Die Zwölf-Uhr-Regel soll zum 1. Januar 2027 enden. Wie stark der Deckel wirkt, ist unsicher: Tankstellen könnten ihre Preise an den Deckel anpassen, einige Fachleute befürchten sogar höhere Preise. Der ADAC ist „vorsichtig optimistisch“, dass die Preise 2027 sinken, sofern die Lage im Nahen Osten nicht eskaliert.",
+      "warum_wichtig": "Die Regelung betrifft alle Autofahrer; ob sie Preise senkt, ist unter Fachleuten offen.",
+      "quellen": [
+        {
+          "titel": "AfD-Prüfverfahren, IP-Adressen, Weihnachtsverkehr – der Tag (Update am Abend)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/briefing/bundesrat-afd-ip-adressen-verkehr-feiertage-regionalliga-zdfheute-update-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        },
+        {
+          "titel": "Spritpreise 2026: Rekordjahr, Tankrabatt endet, Preisdeckel geplant",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/spritpreis-rekord-2026-super-e10-diesel-tankrabatt-preisdeckel-100.html",
+          "datum": "2026-12-17",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur ZDFheute (zwei Beiträge). Die Bundesrats-Zustimmung steht im Abendbriefing vom 18.12.; Starttermin 6. Januar und Jahresdurchschnitte stammen aus einem dpa-basierten Beitrag vom 17.12. („voraussichtlich“). Die Einzelheiten des Deckels (Höhe der Marge, Ausnahmen) wurden nicht gelesen.",
+      "vertiefung": {
+        "text": "Die Bundesregierung hatte im Herbst einen befristeten Tankrabatt vom 1. Oktober bis 31. Dezember 2026 beschlossen und parallel eine Preisbremse nach dem Vorbild anderer Länder angekündigt. Wirtschaftsfachleute bezweifeln, dass ein Deckel automatisch zu niedrigeren Preisen an der Zapfsäule führt.",
+        "links": [
+          {
+            "titel": "Spritpreise 2026: Rekordjahr, Tankrabatt endet, Preisdeckel geplant",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/spritpreis-rekord-2026-super-e10-diesel-tankrabatt-preisdeckel-100.html",
+            "datum": "2026-12-17",
+            "primaer": false
+          },
+          {
+            "titel": "Bund und Länder beschließen Spritpreis-Entlastungspaket",
+            "medium": "Bundesregierung",
+            "url": "https://www.bundesregierung.de/breg-de/aktuelles/spritpreis-entlastungspaket-2453198",
+            "datum": "2026-09-25",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Der Bundesrat hat am 18. Dezember 2026 den Spritpreisdeckel in Deutschland passieren lassen, der Tankrabatt von knapp 17 Cent je Liter endet zum Jahreswechsel. Wie soll der Spritpreisdeckel funktionieren, ab wann gilt er, und was sagen Fachleute zu seiner Wirkung auf die Preise an der Tankstelle?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-20-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Google Cogentic: KI-Agenten sollen neue mathematische Beweise in sechs Gebieten gefunden haben",
+      "kurz": "Google Research stellte am 18. Dezember Cogentic vor, ein auf Gemini-Modellen aufgebautes Multi-Agenten-System. Nach Googles Angaben liefert es neue Beweise, etwa zur Faktorisierung (beweisbare Laufzeit LN[1/3]) und zu Nash-Gleichgewichten (Garantie von 1/3 auf 1/5).",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-18",
+      "stand": "2026-12-20T05:50:00+01:00",
+      "hintergrund": "Cogentic koordiniert spezialisierte KI-Agenten, die Beweise suchen, prüfen, verfeinern und formalisieren. Die Ergebnisse betreffen Zahlentheorie, Spieltheorie, Lerntheorie, Kombinatorik und Komplexitätstheorie. Laut Google wurden sie entweder von Fachleuten geprüft oder in Lean 4 vollständig formal verifiziert; welches Ergebnis wie geprüft wurde, nennt der Beitrag nicht. Der neue Faktorisierungsalgorithmus ist in der Praxis weit langsamer als bestehende Verfahren, mehrere Verbesserungen sind nur schrittweise. Einige Resultate überschneiden sich mit parallelen Arbeiten von Menschen, und Fachleute prüften und rahmten die Ergebnisse vor der Veröffentlichung.",
+      "warum_wichtig": "Gelingt die unabhängige Bestätigung, wäre es ein Hinweis, dass KI-Systeme zunehmend zu echter mathematischer Forschung beitragen können.",
+      "quellen": [
+        {
+          "titel": "Mathematical proof discovery with Gemini",
+          "medium": "Google Research",
+          "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+          "datum": "2026-12-18",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Nur Herstellerangaben aus einem Firmenblog, keine Peer-Review und noch keine unabhängige Bestätigung gelesen. Die Angaben zu den zugrunde liegenden Modellen (Gemini 4 Argon, Carbon, Neon) stammen aus einem Newsletter und wurden hier nicht übernommen.",
+      "vertiefung": {
+        "text": "Lean 4 ist ein Beweisassistent, der jeden Beweisschritt mechanisch prüft. Beweise, die in Lean formalisiert sind, gelten deshalb als besonders verlässlich; für Ergebnisse, die nur von Fachleuten geprüft wurden, hängt die Sicherheit von deren Urteil ab.",
+        "links": [
+          {
+            "titel": "Mathematical proof discovery with Gemini",
+            "medium": "Google Research",
+            "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+            "datum": "2026-12-18",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Google Research hat am 18. Dezember 2026 Cogentic vorgestellt, ein Multi-Agenten-System auf Gemini-Basis, das neue Beweise in Zahlentheorie, Spieltheorie und Komplexitätstheorie gefunden haben soll. Was ist daran wirklich neu, wie belastbar sind solche Herstellerangaben, und was bedeutet es, wenn Beweise in Lean 4 verifiziert sind?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-20-ki_tech-02",
+      "bereich": "ki_tech",
+      "schlagzeile": "OpenAI-Studie: Forscher verstehen Entscheidungen ihrer Codex-Agenten nur zu 51 % richtig",
+      "kurz": "OpenAI hat intern gemessen, wie gut Forschende die Arbeit ihrer KI-Agenten nachvollziehen: Bei den wichtigsten Entscheidungen lag die Trefferquote bei 51 % (Zufall: 33 %). Codex traf von April bis November rund 16-mal mehr Forschungs-Designentscheidungen, der Verkehr wuchs etwa 8-fach.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-18",
+      "stand": "2026-12-20T05:50:00+01:00",
+      "hintergrund": "Die Studie wertete 150.000 interne Kontextfenster aus. Rund 20 % der Gespräche von Forschenden enthielten mindestens eine vom Agenten getroffene Designentscheidung; die meisten waren geringfügig. Forschende widersprachen später etwa 6 % aller Agentenentscheidungen, Codex benannte knapp die Hälfte seiner Entscheidungen ab Stufe 2 in der Antwort. In einer Befragung von 94 Forschenden (540 Fragen) waren 45 % der Antworten korrekt; bei den wichtigsten Entscheidungen offenbarte Codex nur 60 %. Die Autoren betonen Einschränkungen: Die Umfragen messen Verständnis erst im Nachhinein, Selbstauskünfte können unzuverlässig sein.",
+      "warum_wichtig": "Wenn KI-Agenten immer mehr KI-Forschung selbst gestalten, wird menschliche Aufsicht zu einer messbaren Größe.",
+      "quellen": [
+        {
+          "titel": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "medium": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "datum": "2026-12-18",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Nur die Eigenstudie von OpenAI (interne Daten, nicht unabhängig geprüft). Unabhängige Bestätigung oder Einordnung nicht gelesen.",
+      "vertiefung": {
+        "text": "Die Studie ist ein Beispiel dafür, wie KI-Labore die Aufsicht über automatisierte Forschung messbar machen wollen. Anthropic und OpenAI mahnen laut Berichten gleichzeitig, KI-Entwicklung nicht vollständig zu automatisieren.",
+        "links": [
+          {
+            "titel": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+            "medium": "OpenAI",
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "datum": "2026-12-18",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "OpenAI hat am 18. Dezember 2026 eine interne Studie zur menschlichen Aufsicht über KI-Agenten in der Forschung veröffentlicht: Forschende erkennen bei den wichtigsten Entscheidungen nur in 51 % der Fälle, was ihr Codex-Agent getan hat. Was bedeuten die Ergebnisse, wie belastbar ist die Methode, und welche Risiken entstehen, wenn Agenten Forschungsentscheidungen treffen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-20-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Iran-Krieg: Außenminister aus Europa und der Region beraten in Berlin, ohne Ergebnis",
+      "kurz": "Außenminister Deutschlands, Großbritanniens, Frankreichs und Italiens (E4) trafen am 18. Dezember in Berlin Amtskollegen aus der Türkei, Pakistan, Saudi-Arabien und Ägypten. Sie forderten Deeskalation; ein konkretes Ergebnis nennt ZDFheute nicht, weitere Gespräche sind für das erste Quartal 2027 in Ägypten angekündigt.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-18",
+      "stand": "2026-12-20T05:50:00+01:00",
+      "hintergrund": "Anlass sind anhaltende Angriffe auf Schiffe in der Straße von Hormus. Der britische Außenminister Miliband sagte, man brauche „eine diplomatische Lösung, keine Eskalation“. Ägyptens Außenminister Abdel-Atti forderte ein umfassendes, dauerhaftes Abkommen zwischen den USA und dem Iran. Italiens Außenminister Tajani will „neue Bombardements“ vermeiden und sagte, der Iran dürfe keine Atomwaffen anstreben. Außenminister Wadephul nannte „destruktive Akteure“ wie Russland und die Huthis. Rund 40 % der italienischen Ölimporte und 60 % der Exporte nach Asien laufen laut ZDFheute durch Hormus und Bab al-Mandab. Das erste Treffen der Gruppe fand Ende Oktober in der Türkei statt.",
+      "warum_wichtig": "Die Sicherheit der Handelswege am Golf betrifft Energiepreise und Lieferketten weit über die Region hinaus.",
+      "quellen": [
+        {
+          "titel": "Iran-Krieg: Außenminister beraten in Berlin über Deeskalation",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/iran-krieg-aussenminister-treffen-berlin-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        },
+        {
+          "titel": "Eingriff ins Grundrecht oder Zugriff auf Täter? (Update am Morgen)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/briefing/ip-adressen-datenschutz-srowig-zdfheute-update-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur ZDFheute; das Morgenbriefing bestätigt lediglich, dass Wadephul sieben Amtskollegen empfängt. Ein Abschlussdokument oder konkrete Beschlüsse sind nicht belegt.",
+      "vertiefung": {
+        "text": "Die Gesprächsrunde aus vier europäischen (E4) und vier regionalen Staaten (R4) trifft sich seit Oktober. Nach ZDF-Angaben gehen die Angriffe auf Schiffe in der Straße von Hormus weiter.",
+        "links": [
+          {
+            "titel": "Iran-Krieg: Außenminister beraten in Berlin über Deeskalation",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/iran-krieg-aussenminister-treffen-berlin-100.html",
+            "datum": "2026-12-18",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Am 18. Dezember 2026 trafen sich in Berlin die Außenminister von Deutschland, Großbritannien, Frankreich, Italien, der Türkei, Pakistans, Saudi-Arabiens und Ägyptens, um über den Iran-Krieg und die Lage in der Straße von Hormus zu beraten. Worum geht es in dem Konflikt, was fordern die einzelnen Teilnehmer, und warum ist die Straße von Hormus wirtschaftlich so wichtig?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-20-welt-02",
+      "bereich": "welt",
+      "schlagzeile": "Tel Aviv: Gewalttätige Proteste gegen Eisenkots Minderheitsregierung",
+      "kurz": "Am Samstagabend blockierten Demonstranten in Tel Aviv die Ayalon-Autobahn und gerieten mit der Polizei aneinander. Laut ZDFheute wurden mehr als zehn Polizisten verletzt, die Polizei nennt elf Festnahmen.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-19",
+      "stand": "2026-12-20T05:50:00+01:00",
+      "hintergrund": "Die Proteste richten sich gegen die Regierung von Ministerpräsident Gadi Eisenkot, die mit 54 von 120 Knesset-Sitzen in der Minderheit ist und auf die Stimmen arabischer Parteien angewiesen ist, ohne diese in die Regierung aufzunehmen. Demonstranten riefen laut ZDFheute, man sitze „nicht in einer Regierung mit Terroristen“. Die Polizei setzte Blendgranaten und Wasserwerfer ein; Demonstranten warfen Steine und zündeten Feuer. Der abgewählte Ex-Regierungschef Netanjahu rief seine Anhänger auf, weiter zu protestieren, bis die Regierung fällt, und bat darum, Gewalt zu vermeiden. Sicherheitsminister Golan zog eine klare Linie zwischen Protest und Selbstjustiz.",
+      "warum_wichtig": "Die Proteste zeigen, wie fragil die neue Regierung nach der Wahl ist.",
+      "quellen": [
+        {
+          "titel": "Israel: Gewaltsame Proteste gegen Regierung Eisenkot in Tel Aviv",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/rechte-opposition-israel-protest-regierung-100.html",
+          "datum": "2026-12-20",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Die Zahlen sind vorläufig und im Artikel uneinheitlich: Die Polizei nennt elf Festnahmen, die Kurzfassung spricht von „Dutzenden“ Festgenommenen. Ein ähnlicher Protest vom 12. Dezember wurde von anderen Medien beschrieben; diese Angaben sind nicht auf den 19. Dezember übertragen.",
+      "vertiefung": {
+        "text": "Bereits am Samstag zuvor hatten Anhänger der damaligen Opposition die Ayalon-Autobahn stundenlang blockiert. Dem Kabinett fehlt eine eigene Mehrheit, es ist auf Duldung durch arabische Parteien angewiesen.",
+        "links": [
+          {
+            "titel": "Israel: Gewaltsame Proteste gegen Regierung Eisenkot in Tel Aviv",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/rechte-opposition-israel-protest-regierung-100.html",
+            "datum": "2026-12-20",
+            "primaer": false
+          },
+          {
+            "titel": "Israelis hold rallies for and against Eisenkot's new government",
+            "medium": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+            "datum": "2026-12-13",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "In Tel Aviv gab es am 19. Dezember 2026 gewalttätige Proteste gegen die Minderheitsregierung von Ministerpräsident Gadi Eisenkot, die auf arabische Parteien angewiesen ist. Wie kam diese Regierung zustande, welche Mehrheitsverhältnisse gelten in der Knesset, und was fordern die Protestierenden?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-20-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Bundesliga: Leverkusen überwintert an der Spitze, Dortmund verliert 0:2 in Leipzig",
+      "kurz": "Bayer Leverkusen schlug Eintracht Frankfurt 4:1 und geht als Tabellenführer in die Winterpause. Borussia Dortmund verlor bei RB Leipzig 0:2 und spielte lange in Unterzahl; beide Tore erzielte Christopher Nkunku.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-19",
+      "stand": "2026-12-20T05:50:00+01:00",
+      "hintergrund": "Für Leverkusen trafen Afonso Moreira (11., 89.), Patrik Schick (83., Elfmeter) und Nathan Tella (90.+2); Frankfurts Tor erzielte Malik Pimpong. In Leipzig fielen die Tore in der 10. und 81. Minute. Waldemar Anton sah in der 26. Minute Rot, nachdem der Videoassistent einen Ellbogenschlag gegen Nkunku erkannt hatte; Julian Ryerson wurde in der 79. Minute wegen Handspiels vom Platz gestellt. Dortmund geht laut ZDFheute als Tabellenzweiter vor dem FC Bayern in die Winterpause; Punktstände nennt der Bericht nicht. Es war Dortmunds letztes Pflichtspiel des Jahres.",
+      "warum_wichtig": "Die Tabelle zur Winterpause legt fest, wer die Rückrunde als Spitzenreiter beginnt.",
+      "quellen": [
+        {
+          "titel": "Leverkusen gewinnt gegen Frankfurt und übernimmt die Tabellenspitze",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-leverkusen-heimsieg-frankfurt-100.html",
+          "datum": "2026-12-19",
+          "primaer": false
+        },
+        {
+          "titel": "RB Leipzig schlägt Borussia Dortmund 2:0",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-rb-leipzig-borussia-dortmund-tore-ergebnis-100.html",
+          "datum": "2026-12-19",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur ZDFheute (zwei Spielberichte); ein zweites unabhängiges Medium wurde nicht gefunden. Tabellenpunkte sind nicht belegt.",
+      "vertiefung": {
+        "text": "Bayern hatte am 18. Dezember Werder Bremen 2:0 geschlagen. Für Leverkusen und Dortmund war es der letzte Auftritt des Jahres in der Liga, die Rückrunde beginnt nach der Winterpause.",
+        "links": [
+          {
+            "titel": "Leverkusen gewinnt gegen Frankfurt und übernimmt die Tabellenspitze",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-leverkusen-heimsieg-frankfurt-100.html",
+            "datum": "2026-12-19",
+            "primaer": false
+          },
+          {
+            "titel": "RB Leipzig schlägt Borussia Dortmund 2:0",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-rb-leipzig-borussia-dortmund-tore-ergebnis-100.html",
+            "datum": "2026-12-19",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Bayer Leverkusen hat am 19. Dezember 2026 Eintracht Frankfurt 4:1 geschlagen und überwintert an der Bundesliga-Spitze, Borussia Dortmund verlor 0:2 bei RB Leipzig mit zwei Platzverweisen. Wie sieht die Tabelle zur Winterpause aus, und was spricht für und gegen Leverkusen, Dortmund und Bayern im Titelrennen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-20-fact-01",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Codex: 16-mal mehr Forschungsentscheidungen, Verkehr nur 8-mal",
+      "text": "Laut OpenAI (Studie vom 18. Dezember 2026) stieg die Zahl der Designentscheidungen, die der Agent Codex in der internen KI-Forschung traf, von April bis November um etwa das 16-Fache, während der Gesamtverkehr nur etwa um das 8-Fache wuchs.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "medium": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "datum": "2026-12-18",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-fact-02",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Cogentic: Neuer Faktorisierungsalgorithmus, aber langsamer als bestehende",
+      "text": "Google Research nennt für Cogentic einen Beweis, dass sich Zahlen mit der Laufzeit LN[1/3] faktorisieren lassen – gleich der heuristischen Laufzeit des Zahlkörpersiebs. In der Praxis ist der neue Algorithmus laut Beitrag weit langsamer als bestehende Verfahren (Angaben von Google, Stand 18. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Mathematical proof discovery with Gemini",
+          "medium": "Google Research",
+          "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+          "datum": "2026-12-18",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-fact-03",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "Das BIP misst, was ein Land in einem Zeitraum wirtschaftlich leistet",
+      "text": "Das Bruttoinlandsprodukt zeigt laut Statistischem Bundesamt, wie viel in einem Land in einem bestimmten Zeitraum wirtschaftlich geleistet wurde. Die prozentuale Veränderung des preisbereinigten BIP gilt als Maß für das Wirtschaftswachstum.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Volkswirtschaftliche Gesamtrechnungen: Inlandsprodukt",
+          "medium": "Statistisches Bundesamt (Destatis)",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Volkswirtschaftliche-Gesamtrechnungen-Inlandsprodukt/_inhalt.html",
+          "datum": "2026-12-20",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-20-extra-01",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "OpenAI-Befragung: 43 % „unsicher“, 45 % richtig",
+      "text": "In OpenAIs Befragung von 94 Forschenden (540 Fragen) gaben diese in 43 % der Fälle an, unsicher zu sein, was ihr Agent getan hatte; unter den beantworteten Fragen waren 45 % korrekt (Stand 18. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "medium": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "datum": "2026-12-18",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-extra-02",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Eisenkots Minderheitsregierung hält 54 von 120 Sitzen",
+      "text": "Die israelische Regierung von Gadi Eisenkot verfügt laut ZDFheute über 54 der 120 Knesset-Sitze und braucht für Gesetze die Unterstützung arabischer Parteien (Stand 20. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Israel: Gewaltsame Proteste gegen Regierung Eisenkot in Tel Aviv",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/rechte-opposition-israel-protest-regierung-100.html",
+          "datum": "2026-12-20",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-extra-03",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Hormus: 40 % der italienischen Ölimporte",
+      "text": "Rund 40 % der Ölimporte Italiens und 60 % seiner Exporte nach Asien laufen laut ZDFheute durch die Straße von Hormus und die Meerenge Bab al-Mandab (Stand 18. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Iran-Krieg: Außenminister beraten in Berlin über Deeskalation",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/iran-krieg-aussenminister-treffen-berlin-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-extra-04",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Armbruster gewinnt nach 22 Monaten wieder einen Weltcup",
+      "text": "Nathalie Armbruster gewann am 19. Dezember 2026 in Ramsau einen Weltcup in der Nordischen Kombination – ihren ersten Sieg seit 22 Monaten, nach einer Aufholjagd.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Sport-Überblick: Armbruster gewinnt Weltcup in Ramsau",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/nordische-kombination-armbruster-weltcupsieg-ramsau-100.html",
+          "datum": "2026-12-19",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-extra-05",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "DHB-Frauen: Erste EM-Medaille seit Silber 1994 sicher",
+      "text": "Die deutschen Handballerinnen sind nach sieben Siegen in sieben Spielen im EM-Finale gegen Frankreich; ihre bislang letzte EM-Medaille war Silber 1994. Das Finalergebnis lag bei der Recherche nicht vor (Stand 19. Dezember 2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Sport-Wochenende: Handball-EM, Fußball, Sportler des Jahres",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/briefing/zdfsportstudio-update/handball-em-bundesliga-sportler-des-jahres-100.html",
+          "datum": "2026-12-18",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-unterbindungsgewahrsam",
+    "wort": "Unterbindungsgewahrsam",
+    "erklaerung": "Die Polizei darf einen Menschen vorübergehend festhalten, um eine drohende Straftat zu verhindern, auch wenn noch nichts passiert ist. In Berlin sind bei Terrorverdacht bis zu sieben Tage möglich; ein Richter prüft die Maßnahme.",
+    "meldung_id": "2026-12-20-de_eu-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Islamistischer Gefährder vor Jahrestag in Berlin festgenommen",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/festnahme-islamist-anschlag-100.html",
+        "datum": "2026-12-19",
+        "primaer": false
+      }
+    ]
+  }
+}
