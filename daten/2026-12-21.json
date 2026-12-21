@@ -1,0 +1,540 @@
+{
+  "version": 2,
+  "datum": "2026-12-21",
+  "erstellt_um": "2026-12-21T05:35:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-21-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Magdeburg gedenkt zwei Jahre nach dem Weihnachtsmarkt-Anschlag der Opfer",
+      "kurz": "Zwei Jahre nach der Amokfahrt auf den Magdeburger Weihnachtsmarkt hat die Stadt am 20. Dezember der sechs Toten und der Hunderten Verletzten gedacht. Laut Vorbericht waren Gedenkstunde, Kranzniederlegung, Lichterkette und Glockengeläut um 19.02 Uhr geplant.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-20",
+      "stand": "2026-12-21T05:30:00+01:00",
+      "hintergrund": "Am 20. Dezember 2024 raste ein damals 50-jähriger Mann aus Saudi-Arabien, der als Psychiater im Maßregelvollzug arbeitete, mit einem Mietwagen über den Weihnachtsmarkt. Sechs Menschen starben, Hunderte wurden verletzt. Das Landgericht verhängte eine lebenslange Freiheitsstrafe und stellte die besondere Schwere der Schuld fest. Der Verurteilte akzeptiert das Urteil nicht, der Bundesgerichtshof prüft den Fall. Oberbürgermeisterin Simone Borris sagte laut Volksstimme, der Tag sei für viele mit Schmerz und Trauer verbunden; für Menschen, die einen geliebten Menschen verloren haben, sei der Verlust nicht vergangen.",
+      "warum_wichtig": "Der Jahrestag erinnert an den Anschlag und an die Situation der Betroffenen; die juristische Aufarbeitung ist noch nicht abgeschlossen.",
+      "quellen": [
+        {
+          "titel": "heute journal vom 20. Dezember 2026",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/video/heute-journal/heute-journal-vom-20-dezember-2026-100.html",
+          "datum": "2026-12-20",
+          "primaer": false
+        },
+        {
+          "titel": "Magdeburg gedenkt der Opfer des Weihnachtsmarktanschlags",
+          "medium": "Volksstimme",
+          "url": "https://www.volksstimme.de/panorama/magdeburg-gedenkt-der-opfer-des-weihnachtsmarktanschlags-4374658",
+          "datum": "2026-12-20",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Das heute journal (ZDFheute) nennt das Gedenken in Magdeburg am Jahrestag; Programm, Zitat und Täterangaben stammen aus dem Vorbericht der Volksstimme (regionales Portal, Klasse B). Der Ablauf der Gedenkveranstaltung selbst wurde nicht gelesen.",
+      "vertiefung": {
+        "text": "Der Anschlag war der erste große Anschlag auf einen deutschen Weihnachtsmarkt seit Berlin 2016. Die Landesopferbeauftragte betont laut Volksstimme, dass Betroffene sehr unterschiedlich mit den Folgen umgehen. Die Revision beim Bundesgerichtshof ist noch offen.",
+        "links": [
+          {
+            "titel": "heute journal vom 20. Dezember 2026",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/video/heute-journal/heute-journal-vom-20-dezember-2026-100.html",
+            "datum": "2026-12-20",
+            "primaer": false
+          },
+          {
+            "titel": "Magdeburg gedenkt der Opfer des Weihnachtsmarktanschlags",
+            "medium": "Volksstimme",
+            "url": "https://www.volksstimme.de/panorama/magdeburg-gedenkt-der-opfer-des-weihnachtsmarktanschlags-4374658",
+            "datum": "2026-12-20",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Am 20. Dezember 2026 jährte sich der Anschlag auf den Magdeburger Weihnachtsmarkt zum zweiten Mal (sechs Tote, Hunderte Verletzte, lebenslange Haft für den Täter, Revision beim Bundesgerichtshof). Wie ist der Stand der juristischen Aufarbeitung und der Hilfen für die Betroffenen, und welche Konsequenzen für Sicherheitskonzepte von Weihnachtsmärkten wurden gezogen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-21-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Anthropic rückt heute in den Nasdaq-100 auf – Indexfonds müssen kaufen",
+      "kurz": "Anthropic wird vor Handelsbeginn am 21. Dezember in den Nasdaq-100 aufgenommen, gut einen Monat nach dem Börsengang. JPMorgan-Analyst Min Moon schätzt die Nachfrage der Indexfonds auf mehr als 12 Milliarden Dollar.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-21",
+      "stand": "2026-12-21T05:30:00+01:00",
+      "hintergrund": "Nasdaq gab die Aufnahme am 3. Dezember bekannt; sie gilt laut Reuters ab dem 21. Dezember. Anthropic ist seit November an der Nasdaq notiert. Die Aktie startete laut Reuters stark, fiel dann unter den Ausgabepreis und lag später wieder über dem Kurs des ersten Handelstags. Indexfonds müssen neue Mitglieder kaufen, ein Kursanstieg ist dadurch aber nicht garantiert: Die Aktie von SpaceX fiel am Tag des Indexbeitritts im Juli um knapp 7 %. Die Dollar-Schätzung zur Nachfrage stammt von einem einzelnen Analysten.",
+      "warum_wichtig": "Die Aufnahme lenkt automatisch Geld aus Indexfonds in die Aktie und zeigt, wie schnell KI-Unternehmen in die großen Indizes aufrücken.",
+      "quellen": [
+        {
+          "titel": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+          "medium": "Reuters (via Devdiscourse)",
+          "url": "https://www.devdiscourse.com/article/international/4016266-anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+          "datum": "2026-12-04",
+          "primaer": false
+        },
+        {
+          "titel": "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying",
+          "medium": "Bloomberg Law",
+          "url": "https://news.bloombergtax.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review",
+          "datum": "2026-12-04",
+          "primaer": false
+        },
+        {
+          "titel": "Anthropic, PBC to Join the Nasdaq-100 Index; Inclusion to Coincide with Annual December Reconstitution",
+          "medium": "Nasdaq (Pressemitteilung)",
+          "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
+          "datum": "2026-12-03",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Reuters (Syndikation über Devdiscourse) und Bloomberg Law (nur Teiltext, Paywall) stimmen bei Datum und Aufnahme überein; die Schätzung von mehr als 12 Mrd. Dollar stammt aus Bloomberg. Die Nasdaq-Mitteilung selbst war nicht abrufbar (Fehler 403), sie ist nur über den Suchtreffer bekannt. Ob die Aufnahme heute wie geplant vollzogen wurde, wurde nicht separat geprüft. Der Kurseffekt ist offen.",
+      "vertiefung": {
+        "text": "Nasdaq nutzt für die Aufnahme eine Sonderregel für neu notierte Unternehmen („Fast Entry“), die den Beitritt schon nach wenigen Wochen erlaubt. Reuters nennt SpaceX als Vergleichsfall, dessen Aktie am Tag der Aufnahme im Juli um knapp 7 % nachgab.",
+        "links": [
+          {
+            "titel": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+            "medium": "Reuters (via Devdiscourse)",
+            "url": "https://www.devdiscourse.com/article/international/4016266-anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+            "datum": "2026-12-04",
+            "primaer": false
+          },
+          {
+            "titel": "Anthropic, PBC to Join the Nasdaq-100 Index; Inclusion to Coincide with Annual December Reconstitution",
+            "medium": "Nasdaq (Pressemitteilung)",
+            "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
+            "datum": "2026-12-03",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Anthropic wird am 21. Dezember 2026 in den Nasdaq-100 aufgenommen (Fast-Entry-Regel, JPMorgan schätzt mehr als 12 Milliarden Dollar Nachfrage von Indexfonds). Wie funktioniert die Aufnahme in einen Aktienindex, warum müssen Indexfonds dann kaufen, und wie haben sich Aktien bei früheren Aufnahmen (z. B. SpaceX im Juli 2026) verhalten?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-21-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "OpenAI stellt Manuskripte zur Birch-Swinnerton-Dyer-Vermutung online – ungeprüft",
+      "kurz": "OpenAI hat am 19. Dezember in seinem öffentlichen Repository vier Manuskripte eines internen, unbenannten KI-Modells veröffentlicht, die die Rangvermutung von Birch und Swinnerton-Dyer für alle elliptischen Kurven über ℚ beweisen sollen. Eine unabhängige Prüfung liegt nicht vor.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-19",
+      "stand": "2026-12-21T05:30:00+01:00",
+      "hintergrund": "Laut Repository-Eintrag vom 19. Dezember (Familie 386) behaupten die Manuskripte außerdem die Riemann-Hypothese für diese Kurven und ihre symmetrischen Potenzen sowie die Endlichkeit der Tate-Shafarevich-Gruppen. Das Ergebnis lässt den führenden Koeffizienten im Allgemeinen unbestimmt. Das Repository schreibt selbst, einige nicht formalisierte Ergebnisse könnten Fehler enthalten, die Texte seien „rohe Forschungsdaten“ statt fertiger Fachaufsätze, und etwa 42 % der Hauptergebnisse seien formalisiert. Frühere Einträge betrafen u. a. die Beal-Vermutung (14. Dezember). Ein Aggregator meldet, die Behauptung sei am 20. Dezember in der Fachwelt aufgefallen; eine unabhängige Verifikation wurde dort nicht gemeldet.",
+      "warum_wichtig": "Sollte sich ein Beweis bestätigen, wäre es ein Meilenstein für KI-gestützte Mathematik; bisher ist es eine ungeprüfte Behauptung des Herstellers.",
+      "quellen": [
+        {
+          "titel": "openai/math – history.md (Eintrag 19. Dezember 2026)",
+          "medium": "OpenAI / GitHub",
+          "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+          "datum": "2026-12-19",
+          "primaer": true
+        },
+        {
+          "titel": "openai/math (Repository-Startseite mit Hinweisen)",
+          "medium": "OpenAI / GitHub",
+          "url": "https://github.com/openai/math",
+          "datum": "2026-12-21",
+          "primaer": true
+        },
+        {
+          "titel": "AI Daily Digest, December 21, 2026",
+          "medium": "DEV Community (Aggregator)",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-21-2026-anthropic-walls-off-pretraining-research-openai-claims-a-oll",
+          "datum": "2026-12-21",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Hauptbeleg ist das Repository von OpenAI selbst (Herstellerangabe, Primärquelle). Die Angabe, die Behauptung sei am 20. Dezember aufgefallen, stammt nur vom Aggregator DEV Community (Klasse B), dessen Quellenangaben (u. a. The Verge) nicht abrufbar waren. Unabhängige Fachprüfung: keine gefunden.",
+      "vertiefung": {
+        "text": "Die Birch-Swinnerton-Dyer-Vermutung verbindet die Zahl rationaler Punkte auf elliptischen Kurven mit dem Verhalten einer L-Funktion. Das Repository nennt Lean-Formalisierungen für einen Teil der Ergebnisse; ob die Beweise halten, müssen Fachleute prüfen.",
+        "links": [
+          {
+            "titel": "openai/math – history.md (Eintrag 19. Dezember 2026)",
+            "medium": "OpenAI / GitHub",
+            "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+            "datum": "2026-12-19",
+            "primaer": true
+          },
+          {
+            "titel": "openai/math (Repository-Startseite mit Hinweisen)",
+            "medium": "OpenAI / GitHub",
+            "url": "https://github.com/openai/math",
+            "datum": "2026-12-21",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "OpenAI hat am 19. Dezember 2026 in seinem Repository openai/math Manuskripte veröffentlicht, die die Birch-Swinnerton-Dyer-Rangvermutung für elliptische Kurven über den rationalen Zahlen beweisen sollen. Worum geht es bei dieser Vermutung, wie werden solche KI-Beweise unabhängig geprüft (z. B. mit Lean), und welche Vorbehalte gibt es?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-21-ki_tech-02",
+      "bereich": "ki_tech",
+      "schlagzeile": "NVIDIA veröffentlicht offenes Coding-Modell Cascade-3 mit 3 Mrd. aktiven Parametern",
+      "kurz": "NVIDIA hat Nemotron-Labs Cascade-3-30B-A3B veröffentlicht, ein offenes Mixture-of-Experts-Modell für Agenten-Coding mit rund 3 Mrd. aktiven von 31,6 Mrd. Parametern. NVIDIA meldet 85,3 auf Terminal Bench 2.1; auf anderen Tests liegen Konkurrenten vorn.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-20",
+      "stand": "2026-12-21T05:30:00+01:00",
+      "hintergrund": "Das Modell wurde aus NVIDIA-Nemotron-3-Nano-30B-A3B nachtrainiert (Cascade RL, On-Policy-Distillation), hat laut Modellseite 128 Experten (6 pro Token) und ein Kontextlimit von rund einer Million Tokens. Die Lizenz ist OpenMDW 1.1. Auf der Modellseite vergleicht NVIDIA mit Qwen3.6 35B-A3B, Qwen3.8 27B, Muse Glimmer-30B, Inkling2 Mini und Qwen4 35B-A3B. Bei Terminal Bench 2.1 liegt Qwen4 mit 85,7 knapp vor Cascade-3 (85,3), bei HLE (ohne Tools) liegt Cascade-3 mit 15,4 hinter allen genannten Vergleichsmodellen.",
+      "warum_wichtig": "Kleine offene Modelle, die auf einer einzelnen Grafikkarte laufen sollen, machen Agenten-Coding ohne Cloud-Abo möglich; die Qualität zeigen erst unabhängige Tests.",
+      "quellen": [
+        {
+          "titel": "Nemotron-Labs Cascade-3-30B-A3B (Modellseite)",
+          "medium": "NVIDIA / Hugging Face",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "datum": "2026-12-20",
+          "primaer": true
+        },
+        {
+          "titel": "AI Daily Digest, December 21, 2026",
+          "medium": "DEV Community (Aggregator)",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-21-2026-anthropic-walls-off-pretraining-research-openai-claims-a-oll",
+          "datum": "2026-12-21",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Alle Zahlen stammen von NVIDIA selbst (Modellseite, Herstellerangabe). Die Modellseite nennt kein Veröffentlichungsdatum; der 20. Dezember stammt vom Aggregator DEV Community (Klasse B). Eine Websuche nach dem Modellnamen fand keine weitere Quelle. Die Angabe „passt auf eine einzelne H100/H200“ steht nur im Aggregator und wurde nicht auf der Modellseite gelesen.",
+      "vertiefung": {
+        "text": "Cascade-3 ist ein Hybridmodell aus Mamba-, MoE- und Attention-Schichten (52 Schichten: 23 Mamba, 23 MoE, 6 Attention). Nur ein kleiner Teil der Parameter wird pro Token genutzt, das spart Rechenaufwand.",
+        "links": [
+          {
+            "titel": "Nemotron-Labs Cascade-3-30B-A3B (Modellseite)",
+            "medium": "NVIDIA / Hugging Face",
+            "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+            "datum": "2026-12-20",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "NVIDIA hat im Dezember 2026 das offene Modell Nemotron-Labs Cascade-3-30B-A3B (Mixture-of-Experts, ca. 3 Mrd. aktive Parameter, Hybrid aus Mamba und Attention) für Agenten-Coding veröffentlicht. Was bedeutet diese Architektur praktisch, wie aussagekräftig sind Herstellerwerte wie Terminal Bench 2.1 und SWE-Bench Verified, und wie schneidet das Modell im Vergleich zu Qwen- und Muse-Modellen ab?"
+      },
+      "modelle": [
+        "Cascade-3-30B-A3B",
+        "Qwen3.6 35B-A3B",
+        "Qwen3.8 27B",
+        "Qwen4 35B-A3B",
+        "Muse Glimmer-30B",
+        "Inkling2 Mini"
+      ],
+      "benchmarks": {
+        "hersteller": [
+          {
+            "test": "Terminal Bench 2.1",
+            "wert": "Cascade-3 85,3; Qwen3.6 44,9; Qwen3.8 27B 73,0; Qwen4 35B-A3B 85,7",
+            "modell": "Cascade-3-30B-A3B",
+            "vorn": "Qwen4 35B-A3B",
+            "quelle": "NVIDIA",
+            "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+          },
+          {
+            "test": "SWE-Bench Verified",
+            "wert": "Cascade-3 75,7; Qwen3.6 73,4; Muse Glimmer-30B 76,0; Inkling2 Mini 79,2",
+            "modell": "Cascade-3-30B-A3B",
+            "vorn": "Inkling2 Mini",
+            "quelle": "NVIDIA",
+            "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+          },
+          {
+            "test": "GPQA-Diamond",
+            "wert": "Cascade-3 84,8; Qwen3.6 86,0; Qwen3.8 27B 89,2; Muse Glimmer-30B 83,5",
+            "modell": "Cascade-3-30B-A3B",
+            "vorn": "Qwen3.8 27B",
+            "quelle": "NVIDIA",
+            "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+          },
+          {
+            "test": "HLE (ohne Tools)",
+            "wert": "Cascade-3 15,4; Qwen3.6 21,4; Qwen3.8 27B 30,0; Muse Glimmer-30B 22,0",
+            "modell": "Cascade-3-30B-A3B",
+            "vorn": "Qwen3.8 27B",
+            "quelle": "NVIDIA",
+            "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+          }
+        ],
+        "unabhaengig": [],
+        "hinweis": "noch keine unabhängigen Tests; Vergleichswerte stammen aus NVIDIAs eigener Tabelle, Testbedingungen der Konkurrenzmodelle sind nicht überprüft"
+      },
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-21-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Gaza: Israelische Angriffe töten trotz Waffenruhe mindestens drei Menschen",
+      "kurz": "Bei israelischen Drohnenangriffen im Gazastreifen sind laut AFP am 20. Dezember drei Menschen getötet worden, mehrere wurden verletzt. Seit der Waffenruhe vom Oktober 2025 zählt AFP auf Basis von Daten des Gesundheitsministeriums mindestens 1.766 getötete Palästinenser.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-20",
+      "stand": "2026-12-21T05:30:00+01:00",
+      "hintergrund": "Zwei Menschen starben südlich von Deir al-Balah, eine Person bei einem Angriff nahe einer Moschee südwestlich von Khan Yunis; dort wurden sieben weitere verletzt. Das israelische Militär erklärte auf AFP-Anfrage, es prüfe die Berichte. Die Angaben stützen sich auf das Al-Aqsa-Krankenhaus und den Zivilschutz, der unter Kontrolle der Hamas steht. Die Waffenruhe wurde im Oktober 2025 von den USA vermittelt; Israel nennt sieben getötete Soldaten und einen zivilen Auftragnehmer seit ihrem Beginn. Im Dezember kam in Israel eine neue Regierung unter Ministerpräsident Gadi Eisenkot ins Amt, der einen harten Kurs gegenüber der Hamas versprochen hat.",
+      "warum_wichtig": "Die Angriffe zeigen, wie brüchig die Waffenruhe im zweiten Jahr ist, während Israels neue Regierung ihre Gaza-Politik festlegt.",
+      "quellen": [
+        {
+          "titel": "Israeli drone strikes kill three in Gaza: civil defense, hospital",
+          "medium": "AFP (via Arab News)",
+          "url": "https://www.arabnews.pk/middle-east/israeli-drone-strikes-kill-three-in-gaza-civil-defense-hospital-3010592",
+          "datum": "2026-12-20",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle: AFP-Meldung, veröffentlicht von Arab News Pakistan. Opferzahlen stammen von Hamas-kontrollierten Stellen (Zivilschutz, Gesundheitsministerium; laut Artikel von der UNO als verlässlich eingeschätzt) und sind nicht unabhängig überprüft. Weitere Berichte (u. a. höhere Zahlen anderer Portale) wurden nicht gelesen.",
+      "vertiefung": {
+        "text": "Die Waffenruhe vom Oktober 2025 gilt formal weiter, Angriffe gehen aber laufend weiter. Die Regierung Eisenkot ist laut Berichten eine fragile Minderheitsregierung; Netanjahu führt die Opposition.",
+        "links": [
+          {
+            "titel": "Israeli drone strikes kill three in Gaza: civil defense, hospital",
+            "medium": "AFP (via Arab News)",
+            "url": "https://www.arabnews.pk/middle-east/israeli-drone-strikes-kill-three-in-gaza-civil-defense-hospital-3010592",
+            "datum": "2026-12-20",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Am 20. Dezember 2026 meldete AFP israelische Drohnenangriffe im Gazastreifen mit drei Toten, obwohl seit Oktober 2025 eine US-vermittelte Waffenruhe gilt (mindestens 1.766 Tote laut AFP-Zählung seit Beginn). Wie ist der Stand der Waffenruhe, was plant die neue israelische Regierung unter Gadi Eisenkot für Gaza, und wie belastbar sind die Opferzahlen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-21-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Handball-EM: DHB-Frauen verlieren Finale gegen Frankreich 18:28",
+      "kurz": "Die deutschen Handballerinnen haben das EM-Finale in Kattowitz am 20. Dezember mit 18:28 gegen Frankreich verloren und holen Silber. Zur Halbzeit stand es 6:14; damit endete eine Serie von acht Siegen.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-20",
+      "stand": "2026-12-21T05:30:00+01:00",
+      "hintergrund": "Frankreich gewann seinen zweiten EM-Titel nach 2018; für Deutschland ist es laut ran der größte EM-Erfolg seit Silber beim Debüt-Turnier vor 32 Jahren. Bundestrainer Markus Gaugisch sagte: „Wir waren einfach in allen Belangen unterlegen.“ Beste deutsche Werferinnen waren laut ran und t-online Antje Döll, Viola Leuchter und Farelle Njinkeu mit je drei Toren. Frankreichs Torhüterin Laura Glauser hielt laut t-online 16 von 31 Würfen. Das Finale sahen laut ZDFheute 8.840 Zuschauer.",
+      "warum_wichtig": "Es ist die erste EM-Medaille der DHB-Frauen seit mehr als drei Jahrzehnten und ein Hinweis auf eine junge, erfolgreiche Mannschaft.",
+      "quellen": [
+        {
+          "titel": "Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html",
+          "datum": "2026-12-20",
+          "primaer": false
+        },
+        {
+          "titel": "Frauen-Handball-EM: Titelraum geplatzt – Deutschland verliert Finale",
+          "medium": "t-online",
+          "url": "https://www.t-online.de/sport/mehr-sport/handball/handball-em/id_101583214/frauen-handball-em-titelraum-geplatzt-deutschland-verliert-finale.html",
+          "datum": "2026-12-20",
+          "primaer": false
+        },
+        {
+          "titel": "Handball-EM: DHB-Frauen verpassen EM-Titel nach klarer Niederlage gegen Frankreich",
+          "medium": "ran (Joyn)",
+          "url": "https://ran.joyn.de/sports/handball/em-frauen/handball-em-dhb-frauen-verpassen-em-titel-nach-klarer-niederlage-gegen-frankreich-234731",
+          "datum": "2026-12-20",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Ergebnis, Ort, Halbzeitstand und Zitat stimmen in ZDFheute und t-online überein; die Torschützinnen stammen aus ran und t-online (Klasse B). Der Bronze-Gewinner (laut einer Teaser-Zeile Ungarn) wurde nicht belegt und bleibt unberücksichtigt.",
+      "vertiefung": {
+        "text": "Deutschland war ungeschlagen ins Finale gegangen und hatte dort kurz zuvor in der Hauptrunde Frankreich 23:22 besiegt. Der einzige große Titel der DHB-Frauen bleibt die Weltmeisterschaft 1993.",
+        "links": [
+          {
+            "titel": "Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html",
+            "datum": "2026-12-20",
+            "primaer": false
+          },
+          {
+            "titel": "Handball-EM: DHB-Frauen verpassen EM-Titel nach klarer Niederlage gegen Frankreich",
+            "medium": "ran (Joyn)",
+            "url": "https://ran.joyn.de/sports/handball/em-frauen/handball-em-dhb-frauen-verpassen-em-titel-nach-klarer-niederlage-gegen-frankreich-234731",
+            "datum": "2026-12-20",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die deutschen Handballerinnen haben am 20. Dezember 2026 das EM-Finale in Kattowitz mit 18:28 gegen Frankreich verloren und Silber geholt. Was waren die Gründe für die Niederlage, wie ordnet man den Erfolg historisch ein, und wie geht es für die junge DHB-Mannschaft weiter?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-21-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "SpaceX: Aktie fiel am Tag der Nasdaq-100-Aufnahme um knapp 7 %",
+      "text": "Als SpaceX im Juli 2026 in den Nasdaq-100 aufgenommen wurde, fiel die Aktie am Tag des Beitritts um knapp 7 %. Reuters nennt das als Beleg, dass Indexaufnahmen keinen Kursanstieg garantieren – relevant für Anthropic heute.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+          "medium": "Reuters (via Devdiscourse)",
+          "url": "https://www.devdiscourse.com/article/international/4016266-anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-fact-02",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Cascade-3: rund 3 von 31,6 Milliarden Parametern pro Token aktiv",
+      "text": "NVIDIAs neues Modell Cascade-3 hat 31.577.937.344 Parameter, von denen pro Token nur etwa 3 Milliarden aktiv sind (128 Experten, 6 pro Token). Das senkt den Rechenaufwand gegenüber einem gleich großen dichten Modell.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Nemotron-Labs Cascade-3-30B-A3B (Modellseite)",
+          "medium": "NVIDIA / Hugging Face",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "datum": "2026-12-20",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-fact-03",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "Indexfonds müssen Neuaufnahmen kaufen",
+      "text": "Passive Fonds, die einen Index nachbilden, müssen neue Mitglieder in ihr Portfolio nehmen und erzeugen so Nachfrage nach der Aktie. Ob der Kurs steigt, hängt davon ab, ob diese Nachfrage Verkäufe anderer Anleger ausgleicht.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
+          "medium": "Reuters (via Devdiscourse)",
+          "url": "https://www.devdiscourse.com/article/international/4016266-anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride",
+          "datum": "2026-12-04",
+          "primaer": false
+        },
+        {
+          "titel": "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying",
+          "medium": "Bloomberg Law",
+          "url": "https://news.bloombergtax.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-21-extra-01",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "8.840 Zuschauer sahen das Frauen-EM-Finale in Kattowitz",
+      "text": "Laut ZDFheute verfolgten 8.840 Zuschauer das Finale Deutschland–Frankreich am 20. Dezember in der Halle in Kattowitz.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/handball/em-frauen-2026-finale-frankreich-deutschland-spielbericht-100.html",
+          "datum": "2026-12-20",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-extra-02",
+      "art": "aktuell",
+      "thema": "Nahost",
+      "titel": "1.766 getötete Palästinenser seit der Waffenruhe laut AFP-Zählung",
+      "text": "Seit der Waffenruhe vom Oktober 2025 wurden laut AFP-Zählung auf Basis von Daten des Gesundheitsministeriums in Gaza mindestens 1.766 Palästinenser getötet; das israelische Militär nennt sieben getötete Soldaten und einen zivilen Auftragnehmer.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Israeli drone strikes kill three in Gaza: civil defense, hospital",
+          "medium": "AFP (via Arab News)",
+          "url": "https://www.arabnews.pk/middle-east/israeli-drone-strikes-kill-three-in-gaza-civil-defense-hospital-3010592",
+          "datum": "2026-12-20",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-extra-03",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Nur etwa 42 % der OpenAI-Mathe-Ergebnisse sind formalisiert",
+      "text": "Laut dem Repository openai/math sind rund 42 % der Hauptergebnisse in der Beweissprache Lean formalisiert; einige nicht formalisierte Ergebnisse „könnten Fehler enthalten“.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "openai/math (Repository-Startseite mit Hinweisen)",
+          "medium": "OpenAI / GitHub",
+          "url": "https://github.com/openai/math",
+          "datum": "2026-12-21",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-extra-04",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "JPMorgan: mehr als 12 Mrd. Dollar Nachfrage durch Anthropic-Aufnahme",
+      "text": "JPMorgan-Analyst Min Moon schätzt laut Bloomberg, dass die Aufnahme in den Nasdaq-100 mehr als 12 Milliarden Dollar Nachfrage von Indexfonds nach der Anthropic-Aktie erzeugt. Es ist eine einzelne Analystenschätzung.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying",
+          "medium": "Bloomberg Law",
+          "url": "https://news.bloombergtax.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-extra-05",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Cascade-3 verarbeitet bis zu rund einer Million Tokens Kontext",
+      "text": "Die Modellkonfiguration von Cascade-3 erlaubt 1.048.576 Tokens Kontext; die Lizenz ist OpenMDW 1.1. Das Modell hat 52 Schichten (23 Mamba, 23 MoE, 6 Attention).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Nemotron-Labs Cascade-3-30B-A3B (Modellseite)",
+          "medium": "NVIDIA / Hugging Face",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "datum": "2026-12-20",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-fast-entry-nasdaq-100",
+    "wort": "Fast Entry (Nasdaq-100)",
+    "erklaerung": "Eine Sonderregel des Nasdaq-100: Neu an die Börse gekommene Unternehmen können schon nach 15 Handelstagen in den Index aufgenommen werden, statt bis zur jährlichen Überprüfung zu warten.",
+    "meldung_id": "2026-12-21-wirtschaft-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Anthropic, PBC to Join the Nasdaq-100 Index; Inclusion to Coincide with Annual December Reconstitution",
+        "medium": "Nasdaq (Pressemitteilung)",
+        "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
+        "datum": "2026-12-03",
+        "primaer": true
+      }
+    ]
+  }
+}
