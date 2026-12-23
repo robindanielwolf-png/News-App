@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-22T04:34:45.576Z",
+  "aktualisiert": "2026-12-23T04:36:31.980Z",
   "tage": [
+    {
+      "datum": "2026-12-23",
+      "datei": "2026-12-23.json",
+      "meldungen": 7,
+      "schlagzeile": "Karlsruhe bestätigt 100.000-Euro-Grenze beim Elternunterhalt",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-22",
       "datei": "2026-12-22.json",

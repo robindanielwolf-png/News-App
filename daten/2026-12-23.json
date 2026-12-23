@@ -1,0 +1,606 @@
+{
+ "version": 2,
+ "datum": "2026-12-23",
+ "erstellt_um": "2026-12-23T05:45:00+01:00",
+ "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+ "korrekturen": [],
+ "meldungen": [
+  {
+   "id": "2026-12-23-de_eu-01",
+   "bereich": "de_eu",
+   "schlagzeile": "Karlsruhe bestätigt 100.000-Euro-Grenze beim Elternunterhalt",
+   "kurz": "Das Bundesverfassungsgericht hat die Kommunalverfassungsbeschwerde von sieben NRW-Kommunen gegen das Angehörigen-Entlastungsgesetz zurückgewiesen (2 BvR 31/21). Kinder pflegebedürftiger Eltern müssen weiter erst ab 100.000 Euro Jahreseinkommen zahlen.",
+   "status": "bestaetigt",
+   "laeuft_noch": false,
+   "ereignis_datum": "2026-12-22",
+   "stand": "2026-12-23T05:40:00+01:00",
+   "hintergrund": "Seit 2020 greift der Sozialhilfeträger auf Kinder pflegebedürftiger Eltern nur zurück, wenn deren Jahreseinkommen 100.000 Euro übersteigt; die Regel gilt umgekehrt auch für Eltern erwachsener Kinder mit Behinderung. Bochum, Bonn, Düsseldorf, Köln, Mönchengladbach sowie die Kreise Gütersloh und Unna sahen darin einen Verstoß gegen das Durchgriffsverbot und ihre kommunale Selbstverwaltung. Das Gericht folgte dem nicht: Die Zuständigkeit für die Hilfe zur Pflege sei den Kommunen durch Landesrecht, nicht durch den Bund übertragen worden. Städtetag und Landkreistag fordern trotzdem einen finanziellen Ausgleich des Bundes für die Mehrkosten.",
+   "warum_wichtig": "Die Entscheidung sichert Millionen Familien mit Pflegefällen die bestehende Entlastung, lässt aber die Finanzierungsfrage der Kommunen offen.",
+   "quellen": [
+    {
+     "titel": "100.000-Euro-Grenze bei Elternunterhalt bleibt",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/elternunterhalt-pflege-bundesverfassungsgericht-100.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    },
+    {
+     "titel": "Pflegekosten der Eltern: Karlsruhe bestätigt 100.000-Euro-Grenze",
+     "medium": "Berliner Zeitung",
+     "url": "https://www.berliner-zeitung.de/article/elternunterhalt-100000-euro-grenze-bundesverfassungsgericht-pflegekosten-10727344",
+     "datum": "2026-12-22",
+     "primaer": false
+    },
+    {
+     "titel": "BVerfG: Angehörigen-Entlastungsgesetz ist verfassungsgemäß",
+     "medium": "Legal Tribune Online",
+     "url": "https://www.lto.de/recht/nachrichten/n/2bvr3121-bverfg-angehoerigen-entlastungsgesetz-kommunen-nrw-sozialrecht",
+     "datum": "2026-12-22",
+     "primaer": false
+    }
+   ],
+   "hinweis_quellen": "Berliner Zeitung und LTO sind ergänzende Quellen (Klasse B); eine Pressemitteilung des Gerichts war nicht abrufbar. Zum Datum: ZDFheute und Berliner Zeitung nennen den 22. Dezember als Tag der Mitteilung, LTO nennt den 1. Dezember 2026 als Beschlussdatum. LTO spricht in der Überschrift von „acht“ Kommunen, nennt im Text aber sieben.",
+   "vertiefung": {
+    "text": "Das Durchgriffsverbot (Art. 84 Abs. 1 Satz 7 GG) untersagt dem Bund, Kommunen direkt Aufgaben zu übertragen. Nach Angaben von ZDFheute stieg der Eigenanteil für einen Heimplatz in zwei Jahren um 461 Euro (Pflegeatlas 2026 des IW); Ende 2025 galten 6,4 Millionen Menschen als pflegebedürftig. Die Grenze soll laut ZDFheute auch in der neuen Pflegereform nicht fallen.",
+    "links": [
+     {
+      "titel": "100.000-Euro-Grenze bei Elternunterhalt bleibt",
+      "medium": "ZDFheute",
+      "url": "https://www.zdfheute.de/politik/deutschland/elternunterhalt-pflege-bundesverfassungsgericht-100.html",
+      "datum": "2026-12-22",
+      "primaer": false
+     },
+     {
+      "titel": "BVerfG: Angehörigen-Entlastungsgesetz ist verfassungsgemäß",
+      "medium": "Legal Tribune Online",
+      "url": "https://www.lto.de/recht/nachrichten/n/2bvr3121-bverfg-angehoerigen-entlastungsgesetz-kommunen-nrw-sozialrecht",
+      "datum": "2026-12-22",
+      "primaer": false
+     }
+    ],
+    "chat_prompt": "Das Bundesverfassungsgericht hat am 22. Dezember 2026 die Kommunalverfassungsbeschwerde von sieben NRW-Kommunen gegen das Angehörigen-Entlastungsgesetz zurückgewiesen (2 BvR 31/21), die 100.000-Euro-Grenze beim Elternunterhalt bleibt. Was regelt das Gesetz genau, was bedeutet das Durchgriffsverbot, und wer trägt jetzt die Mehrkosten für die Hilfe zur Pflege?"
+   },
+   "modelle": null,
+   "benchmarks": null,
+   "positionen": null,
+   "interessenkonflikt": false,
+   "korrigiert": null
+  },
+  {
+   "id": "2026-12-23-wirtschaft-01",
+   "bereich": "wirtschaft",
+   "schlagzeile": "Telekom plant KI-Gigafabrik bei Schweinfurt – erste Stufe 2027",
+   "kurz": "Die Deutsche Telekom und der Freistaat Bayern haben am 21. Dezember eine Absichtserklärung für eine KI-Gigafabrik auf dem Gelände der früheren Conn Barracks bei Schweinfurt unterzeichnet. Eine erste, kleinere Ausbaustufe soll 2027 starten; die EU-Bewerbung soll bis 30. Dezember eingereicht werden.",
+   "status": "bestaetigt",
+   "laeuft_noch": true,
+   "ereignis_datum": "2026-12-21",
+   "stand": "2026-12-23T05:40:00+01:00",
+   "hintergrund": "Partner sind laut Telekom der Rechenzentrums-Entwickler Investa, das Leibniz-Rechenzentrum Garching und die bayerische Initiative Blue Swan. Die Anlage soll KI-Modelle und Industrial AI entwickeln, trainieren und anwenden. Telekom-Chef Höttges sagte, Deutschland brauche eine eigene KI-Gigafabrik, Ministerpräsident Söder will „die KI-Champions-League“. Die Telekom nennt weder Investitionssumme noch Chipzahl. ZDFheute berichtet, für EU-Förderung seien mindestens 100.000 Chips nötig; Deutschland habe derzeit schätzungsweise 40.000 bis 50.000 KI-Chips insgesamt. Die Schwarz-Gruppe plant eine eigene Gigafactory in Lübbenau.",
+   "warum_wichtig": "Rechenleistung für KI gilt als Standortfaktor; die Entscheidung zeigt, wo Deutschland um EU-Fördergelder für KI-Infrastruktur konkurriert.",
+   "quellen": [
+    {
+     "titel": "Deutsche Telekom und Freistaat Bayern beschließen nächsten Schritt für souveräne KI-Infrastruktur",
+     "medium": "Deutsche Telekom (Pressemitteilung)",
+     "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/deutsche-telekom-und-freistaat-bayern-beschliessen-naechsten-schritt-fuer-souveraene-ki-infrastruktur",
+     "datum": "2026-12-21",
+     "primaer": true
+    },
+    {
+     "titel": "Telekom plant riesiges KI-Rechenzentrum in Deutschland",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/telekom-kuenstliche-intelligenz-gigafactory-schweinfurt-100.html",
+     "datum": "2026-12-21",
+     "primaer": false
+    },
+    {
+     "titel": "Telekom will erste KI-Gigafactory in Bayern bauen",
+     "medium": "heise online",
+     "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html",
+     "datum": "2026-12-21",
+     "primaer": false
+    }
+   ],
+   "hinweis_quellen": "Es handelt sich um eine Absichtserklärung, nicht um eine endgültige Investitionsentscheidung (heise). Die Zahl „bis zu 100.000 Chips“ stammt nur aus ZDFheute (Schätzung zur EU-Mindestanforderung); die Telekom nennt keine Chipzahl. heise ist ergänzende Quelle (Klasse B).",
+   "vertiefung": {
+    "text": "Die Telekom betreibt seit Februar 2026 eine Industrial AI Cloud in München. Nach ZDFheute sieht Bayerns Wissenschaftsminister Blume einen gesicherten Stromanschluss, auch wegen der geplanten Suedlink-Trasse ab 2028 (2 Gigawatt). Esther Görnemann (Weizenbaum-Institut) sieht den lokalen Nutzen vor allem im Betrieb, nicht im Bau.",
+    "links": [
+     {
+      "titel": "Deutsche Telekom und Freistaat Bayern beschließen nächsten Schritt für souveräne KI-Infrastruktur",
+      "medium": "Deutsche Telekom (Pressemitteilung)",
+      "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/deutsche-telekom-und-freistaat-bayern-beschliessen-naechsten-schritt-fuer-souveraene-ki-infrastruktur",
+      "datum": "2026-12-21",
+      "primaer": true
+     },
+     {
+      "titel": "Telekom plant riesiges KI-Rechenzentrum in Deutschland",
+      "medium": "ZDFheute",
+      "url": "https://www.zdfheute.de/wirtschaft/telekom-kuenstliche-intelligenz-gigafactory-schweinfurt-100.html",
+      "datum": "2026-12-21",
+      "primaer": false
+     }
+    ],
+    "chat_prompt": "Die Deutsche Telekom und der Freistaat Bayern haben am 21. Dezember 2026 eine Absichtserklärung für eine KI-Gigafabrik bei Schweinfurt unterzeichnet, erste Stufe 2027, EU-Bewerbung bis 30. Dezember. Was ist eine EU-„AI Gigafactory“, welche Anforderungen (z. B. Chipzahl) gelten, und welche Konkurrenzprojekte gibt es in Deutschland?"
+   },
+   "modelle": null,
+   "benchmarks": null,
+   "positionen": null,
+   "interessenkonflikt": false,
+   "korrigiert": null
+  },
+  {
+   "id": "2026-12-23-wirtschaft-02",
+   "bereich": "wirtschaft",
+   "schlagzeile": "BVMW-Umfrage: 15 % der Mittelständler denken wegen Energiepreisen an Abwanderung",
+   "kurz": "Laut einer nicht repräsentativen Umfrage des Mittelstandsverbands BVMW unter mehr als 1.000 Mitgliedsfirmen können sich 15 % einen Wegzug ins Ausland wegen hoher Energiepreise vorstellen. 50 % erwarten Stagnation, 28 % einen Abschwung, 16 % einen Aufschwung.",
+   "status": "eine_quelle",
+   "laeuft_noch": false,
+   "ereignis_datum": "2026-12-22",
+   "stand": "2026-12-23T05:40:00+01:00",
+   "hintergrund": "Die Umfrage entstand zum Jahresende 2026. 83 % der Befragten wollen ihren Personalstand in den nächsten zwölf Monaten halten oder aufstocken; 38 % können gestiegene Erzeugerpreise größtenteils nicht an Kunden weitergeben. BVMW-Geschäftsführer Ahlhaus sagt, die Wirtschaft sei im fünften Jahr einer Krise, Wegzugsüberlegungen seien nachvollziehbar. Als Hauptprobleme nennt ZDFheute hohe Energie- und Lohnkosten sowie Fachkräftemangel. Der Sachverständigenrat erwartet für 2027 ein Wachstum von 1,0 %.",
+   "warum_wichtig": "Die Stimmung im Mittelstand zeigt, wie belastbar die Erwartung einer Erholung 2027 ist; die Umfrage ist aber ein Verbandsbild, kein repräsentatives Ergebnis.",
+   "quellen": [
+    {
+     "titel": "Mittelständler erwägen Wegzug – wegen Energiepreisen",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/deutsche-wirtschaft-mittelstand-unternehmen-abwanderung-energiekosten-100.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    }
+   ],
+   "hinweis_quellen": "Nur eine gelesene Quelle (ZDFheute); die Umfrage des BVMW selbst war nicht abrufbar. Laut ZDFheute nicht repräsentativ.",
+   "vertiefung": {
+    "text": "Klaus Wohlrabe (ifo-Institut) ordnet ein, Deutschland sei traditionell ein Land mit hohen Energiepreisen; früher habe man über Qualität punkten können, inzwischen hole die Konkurrenz, etwa aus China, auf.",
+    "links": [
+     {
+      "titel": "Mittelständler erwägen Wegzug – wegen Energiepreisen",
+      "medium": "ZDFheute",
+      "url": "https://www.zdfheute.de/wirtschaft/deutsche-wirtschaft-mittelstand-unternehmen-abwanderung-energiekosten-100.html",
+      "datum": "2026-12-22",
+      "primaer": false
+     }
+    ],
+    "chat_prompt": "Eine nicht repräsentative Umfrage des Mittelstandsverbands BVMW vom Dezember 2026 zeigt: 15 % der Mitgliedsfirmen erwägen wegen hoher Energiepreise einen Wegzug ins Ausland. Wie hoch sind die Energiepreise für Industrie und Mittelstand in Deutschland im internationalen Vergleich, und was sind die wichtigsten Gegenmaßnahmen?"
+   },
+   "modelle": null,
+   "benchmarks": null,
+   "positionen": null,
+   "interessenkonflikt": false,
+   "korrigiert": null
+  },
+  {
+   "id": "2026-12-23-ki_tech-01",
+   "bereich": "ki_tech",
+   "schlagzeile": "USA: Kongress verabschiedet schärfere Exportkontrollen für KI-Chips",
+   "kurz": "Nach dem Senat hat am 21. Dezember auch das Repräsentantenhaus ein Paket gegen Chip-Schmuggel nach China beschlossen. Es verlangt Meldungen bei Umleitungsverdacht, Standortverfolgung von Chips und mehr Kongressaufsicht; Präsident Trump muss noch unterschreiben.",
+   "status": "unklar",
+   "laeuft_noch": true,
+   "ereignis_datum": "2026-12-21",
+   "stand": "2026-12-23T05:40:00+01:00",
+   "hintergrund": "Das Paket bündelt laut Berichten den AI Overwatch Act, den Chip Security Act und den MATCH Act. Der Senat billigte es am 20. Dezember einstimmig, das Repräsentantenhaus am 21. Dezember laut NBC News mit 331:0 Stimmen. Der MATCH Act soll Verbündete zu ähnlichen Beschränkungen bewegen und könnte den niederländischen Anlagenbauer ASML treffen. Die EU-Kommission bedauert den Beschluss, Chinas Außenamt kündigte „entschlossene Maßnahmen“ an. Hintergrund ist der Streit um Nvidia, weil Megaspeed im Verdacht steht, Chips unter Umgehung von US-Verboten nach China geliefert zu haben; Nvidia-Chef Huang bestreitet Verstöße.",
+   "warum_wichtig": "Das Gesetz würde den globalen Handel mit KI-Chips und Chipfertigungs-Technik neu regeln und Europa direkt betreffen.",
+   "quellen": [
+    {
+     "titel": "Chip-Exporte nach China: US-Kongress verschärft Kontrollen",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/usa-kongress-gesetze-chiplieferungen-china-100.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    },
+    {
+     "titel": "House passes AI chip export restrictions, sending bill to Trump’s desk",
+     "medium": "NBC News",
+     "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+     "datum": "2026-12-21",
+     "primaer": false
+    },
+    {
+     "titel": "US Senate passes export-control legislation amid Nvidia concerns",
+     "medium": "Reuters (via Devdiscourse)",
+     "url": "https://www.devdiscourse.com/article/international/4023732-us-senate-passes-export-control-legislation-amid-nvidia-concerns",
+     "datum": "2026-12-20",
+     "primaer": false
+    }
+   ],
+   "hinweis_quellen": "Ob Trump unterschreibt, war am 21./22. Dezember offen (NBC News); deshalb „unklar“. Die Stimmenzahl 331:0 stammt aus NBC News und wurde in ZDFheute nicht genannt. Die Senatsabstimmung (Reuters via Devdiscourse) ist ergänzende Quelle (Klasse B).",
+   "vertiefung": {
+    "text": "Laut NBC schätzen JPMorgan-Analysten, dass der MATCH Act den ASML-Umsatz um etwa 10 % senken könnte, weil Verkauf und Wartung von DUV-Immersionsanlagen in China wegfielen. Die ZDFheute-Zusammenfassung nennt außerdem den AI Overwatch Act: Neue Chip-Generationen sollen nicht nach China geliefert werden, ältere Modelle wie Nvidias H200 stehen unter mehr Kongressaufsicht.",
+    "links": [
+     {
+      "titel": "Chip-Exporte nach China: US-Kongress verschärft Kontrollen",
+      "medium": "ZDFheute",
+      "url": "https://www.zdfheute.de/wirtschaft/usa-kongress-gesetze-chiplieferungen-china-100.html",
+      "datum": "2026-12-22",
+      "primaer": false
+     },
+     {
+      "titel": "House passes AI chip export restrictions, sending bill to Trump’s desk",
+      "medium": "NBC News",
+      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+      "datum": "2026-12-21",
+      "primaer": false
+     }
+    ],
+    "chat_prompt": "Der US-Kongress hat am 20./21. Dezember 2026 ein Paket mit AI Overwatch Act, Chip Security Act und MATCH Act gegen den Chip-Schmuggel nach China verabschiedet; Trump hat noch nicht unterschrieben. Was regeln die drei Gesetze im Einzelnen, und welche Folgen hätte der MATCH Act für ASML und die EU?"
+   },
+   "modelle": null,
+   "benchmarks": null,
+   "positionen": null,
+   "interessenkonflikt": false,
+   "korrigiert": null
+  },
+  {
+   "id": "2026-12-23-ki_tech-02",
+   "bereich": "ki_tech",
+   "schlagzeile": "SpaceX fängt erstmals Booster und Raumschiff beim selben Starship-Flug",
+   "kurz": "Beim 16. Starship-Testflug kehrten Booster und Raumschiff erstmals beide zum Startturm in Texas zurück und wurden von den Greifarmen aufgefangen. Das Raumschiff war gut 22 bis rund 24 Stunden im Orbit.",
+   "status": "bestaetigt",
+   "laeuft_noch": false,
+   "ereignis_datum": "2026-12-22",
+   "stand": "2026-12-23T05:40:00+01:00",
+   "hintergrund": "Der Start erfolgte am Montag, 21. Dezember, von Starbase in Texas; der 72 Meter hohe Booster Super Heavy wurde nach rund sechs Minuten aufgefangen. Das 52 Meter hohe Raumschiff umkreiste die Erde 14-mal und wurde am Dienstag aufgefangen. Beim 15. Flug im November war erstmals das Raumschiff gelungen, der Booster ging verloren; der Booster war zuvor bereits dreimal aufgefangen worden. Laut Musk (dpa) sollen beide Stufen in gutem Zustand sein und wiederverwendet werden. SpaceX will 2027 häufiger starten, auch vom Cape Canaveral.",
+   "warum_wichtig": "Vollständige Wiederverwendbarkeit gilt als Schlüssel für günstigere Starts; NASA plant, mit Starship Astronauten zum Mond zu bringen.",
+   "quellen": [
+    {
+     "titel": "SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/spacex-starship-rakete-102.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    },
+    {
+     "titel": "Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
+     "medium": "Heilbronner Stimme (dpa)",
+     "url": "https://www.stimme.de/leben/technik/wissenschaft/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-art-5249703",
+     "datum": "2026-12-23",
+     "primaer": false
+    },
+    {
+     "titel": "Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
+     "medium": "aero.de",
+     "url": "https://www.aero.de/news-54469/SpaceX-faengt-auch-die-Oberstufe-wieder-ein.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    }
+   ],
+   "hinweis_quellen": "Die Orbitdauer wird unterschiedlich angegeben: ZDFheute „gut 22 Stunden“, dpa und aero.de „rund 24 Stunden“. Die Aussage zum Zustand der Stufen beruht auf Musk (dpa). aero.de ist ergänzende Quelle (Klasse B); eine SpaceX-Primärquelle war nicht abrufbar.",
+   "vertiefung": {
+    "text": "Der erste Testflug im April 2023 endete nach wenigen Minuten mit einer Explosion. Das gesamte System ist 124 Meter hoch und größer als die Freiheitsstatue. SpaceX-Sprecher Dan Huot nannte das Auffangen im November den „Heiligen Gral“ der Raumfahrt.",
+    "links": [
+     {
+      "titel": "SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
+      "medium": "ZDFheute",
+      "url": "https://www.zdfheute.de/wirtschaft/unternehmen/spacex-starship-rakete-102.html",
+      "datum": "2026-12-22",
+      "primaer": false
+     },
+     {
+      "titel": "Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
+      "medium": "Heilbronner Stimme (dpa)",
+      "url": "https://www.stimme.de/leben/technik/wissenschaft/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-art-5249703",
+      "datum": "2026-12-23",
+      "primaer": false
+     }
+    ],
+    "chat_prompt": "SpaceX hat beim 16. Starship-Testflug (Start 21. Dezember 2026) erstmals Booster Super Heavy und das Raumschiff am Startturm aufgefangen. Wie funktioniert das Auffangen mit den Greifarmen, was fehlt noch bis zur vollständigen Wiederverwendbarkeit, und was bedeutet das für Startkosten und die NASA-Mondpläne?"
+   },
+   "modelle": null,
+   "benchmarks": null,
+   "positionen": null,
+   "interessenkonflikt": false,
+   "korrigiert": null
+  },
+  {
+   "id": "2026-12-23-welt-01",
+   "bereich": "welt",
+   "schlagzeile": "Trump nach Treffen mit Eisenkot: „Keinen unmittelbaren Plan“ für Iran-Angriff",
+   "kurz": "Beim ersten Treffen mit Israels neuem Ministerpräsidenten Gadi Eisenkot in Mar-a-Lago sagte Trump am 22. Dezember, es gebe „keinen unmittelbaren Plan“ für neue Militäraktionen gegen Iran. Weitere Themen waren Syrien und die Entwaffnung der Hamas.",
+   "status": "bestaetigt",
+   "laeuft_noch": true,
+   "ereignis_datum": "2026-12-22",
+   "stand": "2026-12-23T05:40:00+01:00",
+   "hintergrund": "Eisenkot ist seit dem 10. Dezember im Amt und folgt auf Benjamin Netanyahu; es war seine erste Auslandsreise. Trump sagte laut ZDFheute, Iran gehe es „sehr schlecht“; zu Syrien erinnerte er laut Euronews an die aufgehobenen US-Sanktionen und sagte, Damaskus wolle den Abzug israelischer Truppen. Laut ZDFheute standen auch der 20-Punkte-Plan für Gaza und Stabilität im Westjordanland auf der Agenda der Gespräche. Der Iran-Krieg begann nach Angaben von ZDFheute mit israelischen und US-Angriffen Ende Februar 2026. Al Jazeera berichtet, Trump habe zudem öffentlich eine Entscheidung angekündigt, falls Iran nicht kapituliere; die iranischen Revolutionsgarden kündigten nach einem Drohnenangriff im Irak eine „harte Antwort“ an.",
+   "warum_wichtig": "Das Treffen zeigt, ob die USA und Israel nach dem Regierungswechsel in Jerusalem weitere gemeinsame Militärschläge gegen Iran planen.",
+   "quellen": [
+    {
+     "titel": "Trump: Haben „keinen unmittelbaren Plan“ zu Iran",
+     "medium": "ZDFheute (AFP, dpa, AP)",
+     "url": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html",
+     "datum": "2026-12-23",
+     "primaer": false
+    },
+    {
+     "titel": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+     "medium": "Euronews",
+     "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+     "datum": "2026-12-23",
+     "primaer": false
+    },
+    {
+     "titel": "Iran war live: Trump says “no immediate plan” on Iran",
+     "medium": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+     "datum": "2026-12-23",
+     "primaer": false
+    }
+   ],
+   "hinweis_quellen": "Aussagen zu Syrien und Gaza sind in den Berichten unterschiedlich ausführlich; ZDFheute (AFP, dpa, AP) spricht davon, Trump habe zum Abzug aus Syrien aufgerufen, Euronews davon, Damaskus wolle den Abzug. Euronews und Al Jazeera sind ergänzende Quellen (Klasse B). Die Lage ist weiter in Bewegung.",
+   "vertiefung": {
+    "text": "Vor dem Treffen berichtete Al Jazeera (Angaben des Gesundheitsministeriums in Gaza) von mindestens 1.817 Toten seit der Waffenruhe im Oktober 2025; das sind Behauptungen der Hamas-geführten Behörde, nicht unabhängig geprüft. Eisenkots Büro wollte laut Al Jazeera einen „praktischen Plan und Zeitplan“ gegen die Hamas erreichen.",
+    "links": [
+     {
+      "titel": "Trump: Haben „keinen unmittelbaren Plan“ zu Iran",
+      "medium": "ZDFheute (AFP, dpa, AP)",
+      "url": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html",
+      "datum": "2026-12-23",
+      "primaer": false
+     },
+     {
+      "titel": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+      "medium": "Euronews",
+      "url": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
+      "datum": "2026-12-23",
+      "primaer": false
+     },
+     {
+      "titel": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+      "medium": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us",
+      "datum": "2026-12-22",
+      "primaer": false
+     }
+    ],
+    "chat_prompt": "Donald Trump hat am 22. Dezember 2026 in Mar-a-Lago Israels neuen Ministerpräsidenten Gadi Eisenkot getroffen und gesagt, es gebe „keinen unmittelbaren Plan“ für neue Militäraktionen gegen Iran. Wie ist die Lage im Iran-Krieg, welche Rolle spielen Syrien und Gaza, und was ändert sich unter Eisenkot gegenüber Netanyahu?"
+   },
+   "modelle": null,
+   "benchmarks": null,
+   "positionen": null,
+   "interessenkonflikt": false,
+   "korrigiert": null
+  },
+  {
+   "id": "2026-12-23-sport-01",
+   "bereich": "sport",
+   "schlagzeile": "Darts-WM: Wenig verliert 0:3 gegen Bunting, Schindler einziger Deutscher in Runde drei",
+   "kurz": "Lukas Wenig ist in der zweiten Runde der Darts-WM im Alexandra Palace mit 0:3 gegen Stephen Bunting (Weltranglisten-Zehnter) ausgeschieden. Martin Schindler ist bislang der einzige Deutsche in der Runde der letzten 32.",
+   "status": "bestaetigt",
+   "laeuft_noch": true,
+   "ereignis_datum": "2026-12-22",
+   "stand": "2026-12-23T05:40:00+01:00",
+   "hintergrund": "Wenig (32, Platz 65) hatte in Runde eins Vicky Pruim 3:0 geschlagen und gewann damit erstmals ein WM-Match; er erhielt 25.000 Pfund Preisgeld. Gabriel Clemens und Ricardo Pietreczko waren zuvor ausgeschieden. Schindler besiegte am 21. Dezember Karel Sedlacek 3:0 und trifft nach der Weihnachtspause auf Krzysztof Ratajski. Max Hopp und Niko Springer spielen am 23. Dezember ihre Zweitrundenmatches. Das Turnier läuft vom 11. Dezember bis 3. Januar 2027.",
+   "warum_wichtig": "Die Darts-WM ist das wichtigste Turnier des Jahres in diesem Sport; für die deutschen Spieler steht nur noch wenig Hoffnung auf einen Platz in der Endphase.",
+   "quellen": [
+    {
+     "titel": "0:3 gegen Bunting: Wenig scheidet bei Darts-WM aus",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/sport/darts-wm-lukas-wenig-zweite-runde-100.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    },
+    {
+     "titel": "Keine Chance gegen Bunting: Wenig scheidet bei Darts-WM aus",
+     "medium": "Sportschau",
+     "url": "https://www.sportschau.de/darts/wenig-scheidet-bei-darts-wm-aus,lukas-wenig-darts-wm-aus-100.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    },
+    {
+     "titel": "Zeiten und Ergebnisse: Spielplan der Darts-WM",
+     "medium": "Sportschau",
+     "url": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    }
+   ],
+   "hinweis_quellen": "Weitere Ergebnisse des Tages (z. B. Anderson–Smith) nennt nur ZDFheute und wurden nicht übernommen.",
+   "vertiefung": {
+    "text": "Die WM pausiert an Heiligabend, am 25. Dezember und an Silvester. Bunting trifft in Runde drei auf den Sieger des niederländischen Duells van Barneveld gegen van Duijvenbode.",
+    "links": [
+     {
+      "titel": "Keine Chance gegen Bunting: Wenig scheidet bei Darts-WM aus",
+      "medium": "Sportschau",
+      "url": "https://www.sportschau.de/darts/wenig-scheidet-bei-darts-wm-aus,lukas-wenig-darts-wm-aus-100.html",
+      "datum": "2026-12-22",
+      "primaer": false
+     },
+     {
+      "titel": "0:3 gegen Bunting: Wenig scheidet bei Darts-WM aus",
+      "medium": "ZDFheute",
+      "url": "https://www.zdfheute.de/sport/darts-wm-lukas-wenig-zweite-runde-100.html",
+      "datum": "2026-12-22",
+      "primaer": false
+     }
+    ],
+    "chat_prompt": "Bei der Darts-WM 2026/27 im Alexandra Palace ist Lukas Wenig am 22. Dezember 2026 mit 0:3 gegen Stephen Bunting ausgeschieden, Martin Schindler steht in Runde drei. Wie funktioniert der Turnierablauf mit Sätzen und Legs, und welche Titelfavoriten gibt es?"
+   },
+   "modelle": null,
+   "benchmarks": null,
+   "positionen": null,
+   "interessenkonflikt": false,
+   "korrigiert": null
+  }
+ ],
+ "facts": [
+  {
+   "id": "2026-12-23-fact-01",
+   "art": "aktuell",
+   "thema": "Raumfahrt",
+   "titel": "Starship: 14 Erdumrundungen in gut 22 Stunden",
+   "text": "Das Raumschiff beim 16. Starship-Testflug umkreiste die Erde 14-mal und war laut ZDFheute gut 22 Stunden im All (dpa: rund 24 Stunden). Die gesamte Rakete ist 124 Meter hoch, der Booster 72 Meter, das Schiff 52 Meter. Stand: 22.12.2026.",
+   "status": "bestaetigt",
+   "quellen": [
+    {
+     "titel": "SpaceX fängt erstmals beide Stufen von Starship-Rakete ein",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/spacex-starship-rakete-102.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    },
+    {
+     "titel": "Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
+     "medium": "Heilbronner Stimme (dpa)",
+     "url": "https://www.stimme.de/leben/technik/wissenschaft/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-art-5249703",
+     "datum": "2026-12-23",
+     "primaer": false
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-fact-02",
+   "art": "aktuell",
+   "thema": "KI-Infrastruktur",
+   "titel": "EU-Gigafactory: Bewerbung der Telekom bis 30. Dezember",
+   "text": "Die Telekom will ihre Bewerbung um eine EU-„AI Gigafactory“ bis zum 30. Dezember 2026 einreichen. Laut ZDFheute liegt die Mindestanforderung für die EU-Förderung bei 100.000 Chips; der Fördertopf umfasst bis zu zehn Milliarden Euro (Stand: 21.12.2026).",
+   "status": "bestaetigt",
+   "quellen": [
+    {
+     "titel": "Deutsche Telekom und Freistaat Bayern beschließen nächsten Schritt für souveräne KI-Infrastruktur",
+     "medium": "Deutsche Telekom (Pressemitteilung)",
+     "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/deutsche-telekom-und-freistaat-bayern-beschliessen-naechsten-schritt-fuer-souveraene-ki-infrastruktur",
+     "datum": "2026-12-21",
+     "primaer": true
+    },
+    {
+     "titel": "Telekom plant riesiges KI-Rechenzentrum in Deutschland",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/telekom-kuenstliche-intelligenz-gigafactory-schweinfurt-100.html",
+     "datum": "2026-12-21",
+     "primaer": false
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-fact-03",
+   "art": "zeitlos",
+   "thema": "Staat und Recht",
+   "titel": "Das Durchgriffsverbot schützt Kommunen vor Bundesaufgaben",
+   "text": "Das Durchgriffsverbot im Grundgesetz (Art. 84 Abs. 1 Satz 7) verbietet es dem Bund, den Kommunen direkt neue Aufgaben zu übertragen. Aufgaben können ihnen nur über die Länder zugewiesen werden.",
+   "status": "bestaetigt",
+   "quellen": [
+    {
+     "titel": "100.000-Euro-Grenze bei Elternunterhalt bleibt",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/elternunterhalt-pflege-bundesverfassungsgericht-100.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    },
+    {
+     "titel": "BVerfG: Angehörigen-Entlastungsgesetz ist verfassungsgemäß",
+     "medium": "Legal Tribune Online",
+     "url": "https://www.lto.de/recht/nachrichten/n/2bvr3121-bverfg-angehoerigen-entlastungsgesetz-kommunen-nrw-sozialrecht",
+     "datum": "2026-12-22",
+     "primaer": false
+    }
+   ]
+  }
+ ],
+ "extra_facts": [
+  {
+   "id": "2026-12-23-extra-01",
+   "art": "aktuell",
+   "thema": "Pflege",
+   "titel": "6,4 Millionen Pflegebedürftige Ende 2025",
+   "text": "Ende 2025 galten 6,4 Millionen Menschen als pflegebedürftig, 13 % mehr als Ende 2023. Fast neun von zehn wurden zu Hause versorgt, 61 % waren Frauen (laut ZDFheute, Stand 22.12.2026).",
+   "status": "eine_quelle",
+   "quellen": [
+    {
+     "titel": "100.000-Euro-Grenze bei Elternunterhalt bleibt",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/elternunterhalt-pflege-bundesverfassungsgericht-100.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-extra-02",
+   "art": "aktuell",
+   "thema": "Pflege",
+   "titel": "Heimplatz: Eigenanteil in zwei Jahren um 461 Euro gestiegen",
+   "text": "Der Eigenanteil für vollstationäre Pflege stieg laut Pflegeatlas 2026 des Instituts der deutschen Wirtschaft in den vergangenen zwei Jahren um 461 Euro (nach ZDFheute, Stand 22.12.2026).",
+   "status": "eine_quelle",
+   "quellen": [
+    {
+     "titel": "100.000-Euro-Grenze bei Elternunterhalt bleibt",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/elternunterhalt-pflege-bundesverfassungsgericht-100.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-extra-03",
+   "art": "aktuell",
+   "thema": "Mittelstand",
+   "titel": "83 % der Mittelständler wollen Personal halten oder aufstocken",
+   "text": "In der nicht repräsentativen BVMW-Umfrage unter mehr als 1.000 Mitgliedsfirmen wollen 83 % ihren Personalstand in den nächsten zwölf Monaten halten oder ausbauen; 38 % können höhere Erzeugerpreise größtenteils nicht weitergeben (Stand: 22.12.2026).",
+   "status": "eine_quelle",
+   "quellen": [
+    {
+     "titel": "Mittelständler erwägen Wegzug – wegen Energiepreisen",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/deutsche-wirtschaft-mittelstand-unternehmen-abwanderung-energiekosten-100.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-extra-04",
+   "art": "aktuell",
+   "thema": "Energie",
+   "titel": "Suedlink: 2 Gigawatt ab 2028 geplant",
+   "text": "Die geplante Stromtrasse Suedlink (ab 2028, ausgelegt auf 2 Gigawatt) nennt Bayerns Wissenschaftsminister Blume laut ZDFheute als einen Grund für den gesicherten Stromanschluss der KI-Gigafabrik (Stand: 21.12.2026).",
+   "status": "eine_quelle",
+   "quellen": [
+    {
+     "titel": "Telekom plant riesiges KI-Rechenzentrum in Deutschland",
+     "medium": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/telekom-kuenstliche-intelligenz-gigafactory-schweinfurt-100.html",
+     "datum": "2026-12-21",
+     "primaer": false
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-extra-05",
+   "art": "aktuell",
+   "thema": "Sport",
+   "titel": "Darts-WM: 25.000 Pfund Preisgeld für Zweitrunden-Aus",
+   "text": "Wer wie Lukas Wenig in Runde zwei ausscheidet, erhält 25.000 Pfund Preisgeld (nach Sportschau). Wenig steht auf Platz 65 der Weltrangliste und kämpft um den Erhalt seiner Tourkarte (Stand: 22.12.2026).",
+   "status": "eine_quelle",
+   "quellen": [
+    {
+     "titel": "Keine Chance gegen Bunting: Wenig scheidet bei Darts-WM aus",
+     "medium": "Sportschau",
+     "url": "https://www.sportschau.de/darts/wenig-scheidet-bei-darts-wm-aus,lukas-wenig-darts-wm-aus-100.html",
+     "datum": "2026-12-22",
+     "primaer": false
+    }
+   ]
+  }
+ ],
+ "begriff": {
+  "id": "begriff-durchgriffsverbot",
+  "wort": "Durchgriffsverbot",
+  "erklaerung": "Der Bund darf Städten und Landkreisen nicht direkt neue Aufgaben auferlegen; das müssen die Länder tun. Das Gericht sah das Verbot beim Elternunterhalt nicht verletzt, weil die Aufgabe „Hilfe zur Pflege“ per Landesrecht an die Kommunen ging.",
+  "meldung_id": "2026-12-23-de_eu-01",
+  "status": "bestaetigt",
+  "quellen": [
+   {
+    "titel": "100.000-Euro-Grenze bei Elternunterhalt bleibt",
+    "medium": "ZDFheute",
+    "url": "https://www.zdfheute.de/politik/deutschland/elternunterhalt-pflege-bundesverfassungsgericht-100.html",
+    "datum": "2026-12-22",
+    "primaer": false
+   },
+   {
+    "titel": "BVerfG: Angehörigen-Entlastungsgesetz ist verfassungsgemäß",
+    "medium": "Legal Tribune Online",
+    "url": "https://www.lto.de/recht/nachrichten/n/2bvr3121-bverfg-angehoerigen-entlastungsgesetz-kommunen-nrw-sozialrecht",
+    "datum": "2026-12-22",
+    "primaer": false
+   }
+  ]
+ }
+}
