@@ -1,0 +1,532 @@
+{
+  "version": 2,
+  "datum": "2026-12-24",
+  "erstellt_um": "2026-12-24T05:50:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-24-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "FDP-Basis kippt die Brandmauer: 76,3 % für Abstimmen „nach der Sache“",
+      "kurz": "Bei einer Mitgliederbefragung der FDP stimmten 76,3 % dafür, das Abstimmungsverhalten „ausschließlich an der Sache“ auszurichten – auch wenn dafür AfD-Stimmen nötig sind. Es beteiligten sich 15.013 Mitglieder (24,8 %).",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-23",
+      "stand": "2026-12-24T05:50:00+01:00",
+      "hintergrund": "Die Befragung unter dem Titel „Rote Linien statt Brandmauern“ lief vom 11. bis 23. Dezember 2026. Laut ZDFheute bestätigte die Basis damit einen Beschluss des Vorstands. Parteichef Wolfgang Kubicki sieht seinen Kurs bestätigt, die Europaabgeordnete Marie-Agnes Strack-Zimmermann hatte für ein Nein geworben. Generalsekretär Martin Hagen sagte, das Ergebnis bedeute „keine Annäherung an die AfD“; Absprachen und Koalitionen mit extremen Parteien bleiben laut ZDF ausgeschlossen. Die FDP flog 2025 aus dem Bundestag und sitzt noch in vier Landesparlamenten.",
+      "warum_wichtig": "Die Entscheidung verändert den Umgang einer Partei mit der AfD in Parlamenten, in denen die FDP noch vertreten ist.",
+      "quellen": [
+        {
+          "titel": "FDP-Mitglieder wollen Mehrheiten mit AfD-Stimmen zulassen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/fdp-afd-abstimmung-zusammenarbeit-100.html",
+          "datum": "2026-12-23",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); nach ZDF-Angaben zuerst vom Magazin „Focus“ berichtet. Die Beteiligung von 24,8 % zeigt, dass eine Minderheit der Mitglieder abstimmte. Die Frage nennt AfD und Linke nicht ausdrücklich.",
+      "vertiefung": {
+        "text": "Die Abstimmungsfrage war allgemein formuliert; die AfD wird darin nicht genannt. Wie das Ergebnis in den Landtagen der FDP praktisch wirkt, ist offen.",
+        "links": [
+          {
+            "titel": "FDP-Mitglieder wollen Mehrheiten mit AfD-Stimmen zulassen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/fdp-afd-abstimmung-zusammenarbeit-100.html",
+            "datum": "2026-12-23",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die FDP-Mitglieder haben laut ZDFheute (Stand 23.12.2026) mit 76,3 % Ja bei 24,8 % Beteiligung dafür gestimmt, ihr Abstimmungsverhalten nur an der Sache auszurichten, auch wenn AfD-Stimmen nötig sind. Was bedeutet der Begriff „Brandmauer“ in der deutschen Politik, was ändert sich konkret für die FDP in den Landtagen, und wie ist das Ergebnis einzuordnen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-24-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Sachsen-Anhalt: AfD-Innenminister stoppt Waffenentzug bei AfD-Mitgliedern",
+      "kurz": "Sachsen-Anhalts neuer Innenminister Matthias Büttner (AfD) hat per Erlass den Widerruf von Waffenerlaubnissen für AfD-Mitglieder vorläufig gestoppt. Betroffen sind laut Büttner rund 100 laufende Verfahren.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-22",
+      "stand": "2026-12-24T05:50:00+01:00",
+      "hintergrund": "Büttner begründet den Stopp mit einer möglichen Neubewertung der AfD-Einstufung; der Verfassungsschutz des Landes führt den Landesverband als „gesichert extremistisch“. Das Verwaltungsgericht Magdeburg hatte im März 2025 in drei Entscheidungen geurteilt, AfD-Mitglieder könnten waffenrechtlich grundsätzlich als unzuverlässig gelten; das Oberverwaltungsgericht bestätigte dies im August 2026, die Urteile sind rechtskräftig. Büttner will die Akten des Verfassungsschutzes prüfen und Anfang nächsten Jahres selbst bewerten. Das Ministerium erklärt, die Verfahren ruhten nur und würden unter Berücksichtigung der Erkenntnisse fortgesetzt.",
+      "warum_wichtig": "Der Fall zeigt, wie sich die Regierungsbeteiligung der AfD in Sachsen-Anhalt auf die Anwendung von Sicherheitsrecht auswirkt.",
+      "quellen": [
+        {
+          "titel": "AfD-Innenminister stoppt Waffenentzug für AfD-Mitglieder",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/afd-waffenerlaubnis-sachsen-anhalt-100.html",
+          "datum": "2026-12-23",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Die Angabe „rund 100 Verfahren“ stammt vom Minister. Die Aussage des Waffenrechtsexperten Markus Eisenbarth, der Widerruf sei bei fehlender Zuverlässigkeit zwingend, ist eine Einzelmeinung.",
+      "vertiefung": {
+        "text": "Laut ZDFheute ist der Verfassungsschutz Teil des Innenministeriums, sein Minister kann ihm Weisungen erteilen. Eine herabgestufte Einstufung würde Mitgliedern nicht automatisch die Waffen zurückgeben.",
+        "links": [
+          {
+            "titel": "AfD-Innenminister stoppt Waffenentzug für AfD-Mitglieder",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/afd-waffenerlaubnis-sachsen-anhalt-100.html",
+            "datum": "2026-12-23",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Sachsen-Anhalts AfD-Innenminister Matthias Büttner hat laut ZDFheute (23.12.2026) den Widerruf von Waffenerlaubnissen für AfD-Mitglieder vorläufig gestoppt, obwohl das Oberverwaltungsgericht im August 2026 entsprechende Urteile bestätigt hat. Welche rechtlichen Grundlagen gelten für die waffenrechtliche Zuverlässigkeit, und wie weit reicht die Weisungsbefugnis eines Innenministers gegenüber dem Verfassungsschutz?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-24-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Dax schließt bei 26.306 Punkten – US-Kerninflation steigt auf 3,4 %",
+      "kurz": "Der Dax schloss am 23. Dezember 1,4 % höher bei 26.306 Punkten, dem fünften Gewinntag in Folge. Zugleich meldete das BEA für November eine US-Kerninflation (PCE) von 3,4 % zum Vorjahr nach 3,3 % im Oktober.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-23",
+      "stand": "2026-12-24T05:50:00+01:00",
+      "hintergrund": "Es war der letzte Handelstag vor Weihnachten; der Handel geht am 28. Dezember weiter. Laut Handelsblatt war der Umsatz niedrig, der Dax hielt sich trotz schwächerer US- und Asienbörsen, wo strengere Chip-Exportregeln Technologiewerte belasteten. Der Ölpreis fiel um knapp 3 %, nachdem Präsident Trump erklärt hatte, vorerst keinen erneuten Angriff auf den Iran zu planen. Das BEA meldete für November: Gesamtindex +0,1 % zum Vormonat und +3,8 % zum Vorjahr, Kernrate (ohne Nahrungsmittel und Energie) +0,2 % und +3,4 %. Die Fed hatte ihren Leitzins am 9. Dezember auf 4,00–4,25 % angehoben.",
+      "warum_wichtig": "Die US-Inflation beeinflusst die Zinserwartungen und damit Aktien-, Anleihe- und Devisenmärkte weltweit.",
+      "quellen": [
+        {
+          "titel": "Dax setzt Gewinnserie fort und schließt über 26.000 Punkten",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-ueber-26.000-punkten/100279912.html",
+          "datum": "2026-12-23",
+          "primaer": false
+        },
+        {
+          "titel": "Personal Income and Outlays, November 2026",
+          "medium": "U.S. Bureau of Economic Analysis (BEA)",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+          "datum": "2026-12-23",
+          "primaer": true
+        },
+        {
+          "titel": "DAX Check am Abend: Rheinmetall, Siemens Energy und BMW vorn",
+          "medium": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-siemens-energy-und-bmw-vorn-zalando-qiagen-und",
+          "datum": "2026-12-23",
+          "primaer": false
+        },
+        {
+          "titel": "US-PCE-Inflation: Kernrate steigt auf 3,4 Prozent",
+          "medium": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/us-pce-inflation",
+          "datum": "2026-12-23",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Dax-Schluss laut Handelsblatt (26.306), aktiencheck nennt 26.305,62. Die Inflationszahlen stammen vom BEA; Oktoberwert der Kernrate und Erwartungen laut aktiencheck (ergänzend, Klasse B). Der Ölpreis ist hier bewusst nicht beziffert, da die Quellen unterschiedliche Kontrakte nennen.",
+      "vertiefung": {
+        "text": "Der Dax liegt damit auf dem höchsten Stand seit Mitte November. Laut aktiencheck gewannen 39 von 40 Werten, besonders Rheinmetall, Siemens Energy und BMW; die Zahl stammt nur aus dieser Klasse-B-Quelle.",
+        "links": [
+          {
+            "titel": "Dax setzt Gewinnserie fort und schließt über 26.000 Punkten",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-ueber-26.000-punkten/100279912.html",
+            "datum": "2026-12-23",
+            "primaer": false
+          },
+          {
+            "titel": "Personal Income and Outlays, November 2026",
+            "medium": "U.S. Bureau of Economic Analysis (BEA)",
+            "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+            "datum": "2026-12-23",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Der Dax schloss am 23. Dezember 2026 bei 26.306 Punkten (+1,4 %), und das BEA meldete für November eine US-Kerninflation (PCE) von 3,4 % zum Vorjahr bei einem Gesamtindex von 3,8 %. Was misst der PCE-Preisindex, warum beobachtet die Fed ihn so genau, und wie hängen US-Inflationsdaten mit dem Dax zusammen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-24-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "METR prüft Amazons Ergo-Modell: Kontrollverlust-Risiko nicht über Spitzenniveau",
+      "kurz": "Die KI-Prüforganisation METR kommt in einer „leichten“ Beweisprüfung zum Schluss, dass die Kontrollverlust-Risiken von Amazons Modell Ergo wahrscheinlich nicht über denen der stärksten öffentlichen Modelle liegen. Ergo erreicht im Intelligence Index von Artificial Analysis 35 Punkte.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-22",
+      "stand": "2026-12-24T05:50:00+01:00",
+      "hintergrund": "Amazon lieferte METR Benchmark-Werte für Ergo und andere öffentliche Modelle sowie Antworten auf fünf Fragen zu Fähigkeiten, KI-Forschungsbeschleunigung, Ausrichtung, Zwischenfällen und Überwachung. METR sieht die Fähigkeiten von Ergo als unzureichend für schwere Kontrollverlust-Risiken und fand keine Belege, dass das Modell deutlich schlechter ausgerichtet oder schwerer kontrollierbar ist als andere. Ein größerer Fehler lasse sich bei diesem Umfang nicht ausschließen; Amazon sah den Text vor Veröffentlichung. Ergo ist ein offenes Modell (Mixture-of-Experts, 1,1 Billionen Parameter, 55 Mrd. pro Token aktiv) und seit Dezember 2026 verfügbar.",
+      "warum_wichtig": "Unabhängige Prüfungen von Sicherheitsrisiken sind bei offenen Modellen besonders relevant, weil sich veröffentlichte Gewichte nicht zurückholen lassen.",
+      "quellen": [
+        {
+          "titel": "Summary of METR's review of evidence regarding Amazon Ergo",
+          "medium": "METR",
+          "url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
+          "datum": "2026-12-22",
+          "primaer": true
+        },
+        {
+          "titel": "Amazon Ergo: Intelligence, Performance & Price Analysis",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/amazon-ergo",
+          "datum": "2026-12-23",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Die Bewertung stammt nur von METR (eine Quelle, Primärquelle); sie beruht auf von Amazon gelieferten Angaben. Modelldaten und Benchmarks von Artificial Analysis (Primärquelle der Testseite). Die Angaben zu Parametern stammen von der Testseite.",
+      "vertiefung": {
+        "text": "METR betont, eine umfassende Bewertung erfordere deutlich mehr Zugang und „Größenordnungen mehr“ Arbeitsstunden. Laut Artificial Analysis ist Ergo schnell (341 Token/s) und läuft mit 1 Mio. Token Kontext, ist aber im Vergleich zu ähnlichen offenen Modellen teuer und ausführlich.",
+        "links": [
+          {
+            "titel": "Summary of METR's review of evidence regarding Amazon Ergo",
+            "medium": "METR",
+            "url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
+            "datum": "2026-12-22",
+            "primaer": true
+          },
+          {
+            "titel": "Amazon Ergo: Intelligence, Performance & Price Analysis",
+            "medium": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/models/amazon-ergo",
+            "datum": "2026-12-23",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "METR hat am 22. Dezember 2026 eine leichte Prüfung der Belege zu Amazons offenem Modell Ergo veröffentlicht und sieht kein höheres Kontrollverlust-Risiko als bei den stärksten öffentlichen Modellen. Wie läuft so eine Evidenzprüfung ab, was sagt sie aus (und was nicht), und wie schneidet Ergo bei unabhängigen Tests im Vergleich zu Claude, GPT und Gemini ab?"
+      },
+      "modelle": [
+        "Amazon Ergo"
+      ],
+      "benchmarks": {
+        "hersteller": [],
+        "unabhaengig": [
+          {
+            "test": "Artificial Analysis Intelligence Index (Rang unter offenen Modellen über 150 Mrd. Parametern)",
+            "wert": "Amazon Ergo 35 Punkte, Rang 6 von 18 (Median dieser Klasse: 29)",
+            "vorn": null,
+            "vergleich_mit": null,
+            "nur_eine_quelle": true,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/models/amazon-ergo"
+          },
+          {
+            "test": "AA-Omniscience (Genauigkeit)",
+            "wert": "Amazon Ergo 34,0 %",
+            "vorn": null,
+            "vergleich_mit": null,
+            "nur_eine_quelle": true,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/models/amazon-ergo"
+          },
+          {
+            "test": "Humanity's Last Exam (HLE-Diamond)",
+            "wert": "Amazon Ergo 20,5 %",
+            "vorn": null,
+            "vergleich_mit": null,
+            "nur_eine_quelle": true,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/models/amazon-ergo"
+          },
+          {
+            "test": "Terminal-Bench 4.1 (agentisches Coding)",
+            "wert": "Amazon Ergo 50,0 %",
+            "vorn": null,
+            "vergleich_mit": null,
+            "nur_eine_quelle": true,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/models/amazon-ergo"
+          }
+        ],
+        "hinweis": "Herstellerangaben von Amazon wurden nicht gelesen. Die gelesene Seite von Artificial Analysis vergleicht Ergo nur mit dem Median offener Modelle, nicht mit Claude, GPT oder Gemini; ein direkter Vergleich mit den stärksten Konkurrenzmodellen fehlt, daher gibt es keinen Sieger."
+      },
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-24-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Weihnachts-Waffenruhe in der Ukraine in Kraft – nach Angriffen mit mindestens 12 Toten",
+      "kurz": "Die erste von drei 48-Stunden-Waffenruhen im Ukraine-Krieg gilt seit dem Abend des 23. Dezember (23:01 Uhr Kiewer Zeit) bis Ende Freitag. Zuvor starben bei russischen Angriffen laut ZDFheute mindestens 12 Menschen.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-23",
+      "stand": "2026-12-24T05:50:00+01:00",
+      "hintergrund": "Die US-vermittelten Pausen sind für Weihnachten, den Jahreswechsel und das orthodoxe Weihnachtsfest vereinbart; Kiew hatte eine längere Waffenruhe gewollt. Selenskyj kündigte an, auf Verstöße gleichwertig zu reagieren, Kremlsprecher Peskow drohte bei einem Bruch durch Kiew eine „massive“ und „sofortige“ Reaktion an. Laut ZDF-Korrespondentin war es in Kiew und weitgehend landesweit ruhig, von der Front gab es unbestätigte Berichte über Drohnenaktivität. Laut Handelsblatt wurde das Kiewer Büro des Roten Kreuzes von einer Drohne beschädigt. Sicherheitsexpertin Claudia Major sieht die Pause laut ZDF als taktisches Manöver Moskaus.",
+      "warum_wichtig": "Ob die Pausen halten, zeigt, wie belastbar die US-Vermittlung ist, und entscheidet über Entlastung für Zivilisten, Strom- und Heizungsnetze.",
+      "quellen": [
+        {
+          "titel": "Krieg in der Ukraine: Zweitägige Weihnachts-Waffenruhe in Kraft",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-24",
+          "primaer": false
+        },
+        {
+          "titel": "Die Lage im Überblick: 48 Stunden schweigen die Waffen zwischen Moskau und Kiew",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/die-lage-im-ueberblick-48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew/100280087.html",
+          "datum": "2026-12-24",
+          "primaer": false
+        },
+        {
+          "titel": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+          "medium": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+          "datum": "2026-12-23",
+          "primaer": false
+        },
+        {
+          "titel": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+          "medium": "France 24",
+          "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+          "datum": "2026-12-23",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Opferzahlen weichen ab: ZDFheute und France 24 nennen mindestens 12 Tote, Al Jazeera mindestens 20 landesweit (andere Zählung bzw. Zeitraum). Selenskyjs Angaben zur Zahl der Raketen und Drohnen unterscheiden sich je nach Bericht (Al Jazeera: 36 ballistische Raketen, 40 Marschflugkörper, über 240 Drohnen; France 24: über 80 Raketen, rund 200 Drohnen). Die Lage ändert sich laufend, der Status ist deshalb „unklar“.",
+      "vertiefung": {
+        "text": "Das Handelsblatt nennt als Beginn 00:01 Uhr Moskauer Zeit am 24. Dezember (22:01 MEZ); das entspricht den 23:01 Uhr Kiewer Zeit. Die zweite Pause ist für den Jahreswechsel geplant, die dritte für das orthodoxe Weihnachten im Januar. Laut Handelsblatt reichen 48 Stunden nicht, beschädigte Strom- und Heiznetze dauerhaft zu reparieren.",
+        "links": [
+          {
+            "titel": "Krieg in der Ukraine: Zweitägige Weihnachts-Waffenruhe in Kraft",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html",
+            "datum": "2026-12-24",
+            "primaer": false
+          },
+          {
+            "titel": "Die Lage im Überblick: 48 Stunden schweigen die Waffen zwischen Moskau und Kiew",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/politik/international/die-lage-im-ueberblick-48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew/100280087.html",
+            "datum": "2026-12-24",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Seit dem Abend des 23. Dezember 2026 gilt in der Ukraine die erste von drei 48-Stunden-Waffenruhen, nach schweren russischen Angriffen mit mindestens 12 Toten. Wie wurden die drei Pausen vereinbart, welche Rolle spielen die USA, und wie wurden frühere Waffenruhen im Krieg eingehalten?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-24-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Darts-WM: Hopp, Springer und Schindler stehen in Runde drei",
+      "kurz": "Max Hopp schlug Wessel Nijman 3:0 und steht erstmals seit 2020 in Runde drei, Niko Springer gewann 3:1 gegen Ryuta Arihara. Mit Martin Schindler (3:0 gegen Karel Sedlacek) sind drei Deutsche dabei, im Vorjahr waren es vier.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-23",
+      "stand": "2026-12-24T05:50:00+01:00",
+      "hintergrund": "Hopp erreichte im Spiel gegen den Weltranglisten-Elften einen Average über 100 Punkte und ist laut ZDFheute nach Gabriel Clemens der zweite Deutsche mit einem solchen Wert bei einer WM. Springer (Setzplatz 30) entschied sein Spiel mit einem 135er-Finish. Schindler trifft in der nächsten Runde auf Krzysztof Ratajski, Springer auf Alan Soutar. Gabriel Clemens, Lukas Wenig und Ricardo Pietreczko schieden in Runde zwei aus. Die Runde drei wird nach der Weihnachtspause gespielt.",
+      "warum_wichtig": "Die WM ist das wichtigste Turnier im Darts; für den deutschen Darts-Sport ist der Einzug von drei Spielern in die dritte Runde ein Gradmesser.",
+      "quellen": [
+        {
+          "titel": "Darts-WM: Springer und Hopp in Runde drei",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/darts-wm-london-springer-hopp-100.html",
+          "datum": "2026-12-23",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute). Das Spiel von Schindler fand schon zuvor statt (Ergebnis 3:0, in der ZDF-Meldung als Vorgeschichte genannt). Hopps Gegner in Runde drei nennt der Artikel nicht.",
+      "vertiefung": {
+        "text": "Im Vorjahr erreichten vier Deutsche Runde drei, dieses Jahr sind es drei. Luke Littler trifft laut ran in Runde drei auf Scott Williams (Ergebnis lag nicht vor).",
+        "links": [
+          {
+            "titel": "Darts-WM: Springer und Hopp in Runde drei",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/darts-wm-london-springer-hopp-100.html",
+            "datum": "2026-12-23",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Bei der Darts-WM 2026/27 in London stehen Max Hopp, Niko Springer und Martin Schindler in Runde drei (Stand 23.12.2026). Wie funktioniert der Turnierbaum der PDC-Darts-WM, wer sind die Favoriten, und wie stark sind die deutschen Spieler im Vergleich zu den Vorjahren?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-24-fact-01",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "US-Inflation im November: Gesamtindex 3,8 %, Kernrate 3,4 %",
+      "text": "Laut BEA stiegen die PCE-Preise im November um 0,1 % zum Vormonat und um 3,8 % zum Vorjahr. Die Kernrate ohne Nahrungsmittel und Energie lag bei +0,2 % bzw. 3,4 % (Stand: 23.12.2026).",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Personal Income and Outlays, November 2026",
+          "medium": "U.S. Bureau of Economic Analysis (BEA)",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+          "datum": "2026-12-23",
+          "primaer": true
+        },
+        {
+          "titel": "US-PCE-Inflation: Kernrate steigt auf 3,4 Prozent",
+          "medium": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/us-pce-inflation",
+          "datum": "2026-12-23",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-fact-02",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Amazon Ergo: nur 55 von 1,1 Billionen Parametern pro Token aktiv",
+      "text": "Das offene KI-Modell Ergo ist ein Mixture-of-Experts-Modell mit 1,1 Billionen Parametern, von denen laut Artificial Analysis pro Token 55 Milliarden aktiv sind, rund 5 %. Kontextfenster: 1 Million Token (Stand: 23.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Amazon Ergo: Intelligence, Performance & Price Analysis",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/amazon-ergo",
+          "datum": "2026-12-23",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-fact-03",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "Die Kernrate klammert Nahrungsmittel und Energie aus",
+      "text": "Der PCE-Preisindex misst die Preise der Konsumausgaben in den USA. Die Kernrate lässt Nahrungsmittel und Energie weg; das BEA weist beide Werte getrennt aus.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Personal Income and Outlays, November 2026",
+          "medium": "U.S. Bureau of Economic Analysis (BEA)",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+          "datum": "2026-12-23",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-24-extra-01",
+      "art": "aktuell",
+      "thema": "Börse",
+      "titel": "Dax: fünfter Gewinntag in Folge, höchster Stand seit Mitte November",
+      "text": "Der Dax schloss am 23.12.2026 bei 26.306 Punkten (+1,4 %); am Vortag standen 25.940 Punkte (+0,6 %).",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Dax setzt Gewinnserie fort und schließt über 26.000 Punkten",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-schliesst-ueber-26.000-punkten/100279912.html",
+          "datum": "2026-12-23",
+          "primaer": false
+        },
+        {
+          "titel": "DAX Check am Abend: Rheinmetall, Siemens Energy und BMW vorn",
+          "medium": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-siemens-energy-und-bmw-vorn-zalando-qiagen-und",
+          "datum": "2026-12-23",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-extra-02",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "FDP-Befragung: 15.013 Mitglieder, 24,8 % Beteiligung",
+      "text": "An der Mitgliederbefragung vom 11. bis 23. Dezember 2026 beteiligten sich 15.013 FDP-Mitglieder; 76,3 % stimmten mit Ja, 23,7 % mit Nein (laut ZDFheute).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "FDP-Mitglieder wollen Mehrheiten mit AfD-Stimmen zulassen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/fdp-afd-abstimmung-zusammenarbeit-100.html",
+          "datum": "2026-12-23",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-extra-03",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Hopp erstmals seit 2020 in Runde drei der Darts-WM",
+      "text": "Max Hopp gewann 3:0 gegen Wessel Nijman (Weltranglisten-Elfter) und erreichte erstmals seit 2020 die dritte Runde (laut ZDFheute, Stand 23.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Darts-WM: Springer und Hopp in Runde drei",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/darts-wm-london-springer-hopp-100.html",
+          "datum": "2026-12-23",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-extra-04",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Steinmeiers letzte Weihnachtsansprache entstand im neuen Amtssitz",
+      "text": "Bundespräsident Steinmeier hält laut ZDFheute seine letzte Weihnachtsansprache und nahm sie erstmals im neuen Berliner Amtssitz auf, weil Schloss Bellevue saniert wird. Ausstrahlung am 25.12.2026 ab 19:08 Uhr im ZDF.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Weihnachtsansprache: Steinmeier wirbt für Dankbarkeit",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html",
+          "datum": "2026-12-24",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-extra-05",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Amazon Ergo: 341 Token pro Sekunde, 1 $ bzw. 3 $ je Million Token",
+      "text": "Laut Artificial Analysis erzeugt Ergo 341 Ausgabe-Token pro Sekunde; über Amazon Bedrock kostet es 1,00 $ je Million Eingabe- und 3,00 $ je Million Ausgabe-Token (Stand: 23.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Amazon Ergo: Intelligence, Performance & Price Analysis",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/models/amazon-ergo",
+          "datum": "2026-12-23",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-brandmauer",
+    "wort": "Brandmauer",
+    "erklaerung": "In der deutschen Politik die Absprache, nicht mit der AfD zusammenzuarbeiten. Die FDP will künftig auch dann abstimmen, wenn ihre Anträge nur mit AfD-Stimmen eine Mehrheit bekommen, schließt Absprachen und Koalitionen aber weiter aus.",
+    "meldung_id": "2026-12-24-de_eu-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "FDP-Mitglieder wollen Mehrheiten mit AfD-Stimmen zulassen",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/deutschland/fdp-afd-abstimmung-zusammenarbeit-100.html",
+        "datum": "2026-12-23",
+        "primaer": false
+      }
+    ]
+  }
+}

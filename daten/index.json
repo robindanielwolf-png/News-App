@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-23T04:36:31.980Z",
+  "aktualisiert": "2026-12-24T04:37:46.514Z",
   "tage": [
+    {
+      "datum": "2026-12-24",
+      "datei": "2026-12-24.json",
+      "meldungen": 6,
+      "schlagzeile": "FDP-Basis kippt die Brandmauer: 76,3 % für Abstimmen „nach der Sache“",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-23",
       "datei": "2026-12-23.json",
