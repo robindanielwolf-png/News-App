@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-24T04:37:46.514Z",
+  "aktualisiert": "2026-12-25T04:35:20.027Z",
   "tage": [
+    {
+      "datum": "2026-12-25",
+      "datei": "2026-12-25.json",
+      "meldungen": 6,
+      "schlagzeile": "Krankengeld: Krankenkassen dürfen ab 1. Januar 2027 ohne Einwilligung anrufen",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-24",
       "datei": "2026-12-24.json",
