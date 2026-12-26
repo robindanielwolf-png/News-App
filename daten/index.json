@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-25T04:35:20.027Z",
+  "aktualisiert": "2026-12-26T04:36:08.369Z",
   "tage": [
+    {
+      "datum": "2026-12-26",
+      "datei": "2026-12-26.json",
+      "meldungen": 6,
+      "schlagzeile": "Hüttenwerke Königsbronn: ältestes deutsches Industrieunternehmen sucht 1,365 Mio. Euro per Crowdfunding",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-25",
       "datei": "2026-12-25.json",
