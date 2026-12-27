@@ -1,0 +1,560 @@
+{
+  "version": 2,
+  "datum": "2026-12-27",
+  "erstellt_um": "2026-12-27T05:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-27-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Syrerin und vierjährige Tochter nach Wochen am Münchner Flughafen nach Damaskus zurückgebracht",
+      "kurz": "Eine syrische Frau und ihre vierjährige Tochter wurden am 26.12.2026 ab München nach Damaskus zurückgewiesen. Das Innenministerium verweist auf mehrfach gerichtlich bestätigte Ablehnung des Asylantrags; Pro Asyl spricht von einem Bruch des Völkerrechts.",
+      "status": "umstritten",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-26",
+      "stand": "2026-12-27T05:30:00+01:00",
+      "hintergrund": "Die beiden waren Mitte November 2026 ohne Papiere in München gelandet und wollten zum Vater, der in Deutschland lebt. Sie saßen im Transitbereich fest; eine Klage auf Einreise scheiterte. Der UN-Kinderrechtsausschuss hatte am Donnerstag zuvor gefordert, von der Rückführung abzusehen. Die Bundesregierung plant laut Bericht, mehr Syrern den Schutzstatus abzuerkennen, zunächst bei alleinreisenden Männern.",
+      "warum_wichtig": "Der Fall berührt die Frage, wie Deutschland Asylentscheidungen gegenüber Familienzusammenführung und internationalen Kinderrechten durchsetzt.",
+      "quellen": [
+        {
+          "titel": "Mutter mit Tochter nach Syrien zurückgeführt",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
+          "datum": "2026-12-26",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute) gelesen. Beide Positionen stammen aus diesem Bericht; eine zweite unabhängige Bestätigung der Rückführung wurde nicht abgerufen (tagesschau.de nicht erreichbar).",
+      "vertiefung": {
+        "text": "Zurückweisung im Transitbereich unterscheidet sich von einer Abschiebung aus dem Inland: Die Betroffenen sind rechtlich noch nicht eingereist. Die Lage in Syrien wird vom Auswärtigen Amt als unsicher eingestuft.",
+        "links": [
+          {
+            "titel": "Mutter mit Tochter nach Syrien zurückgeführt",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
+            "datum": "2026-12-26",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Eine syrische Mutter und ihre vierjährige Tochter wurden laut ZDFheute am 26.12.2026 vom Flughafen München nach Damaskus zurückgewiesen. Wie ist die Rechtslage bei Zurückweisungen im Transitbereich, was haben Bundesinnenministerium, Pro Asyl und der UN-Kinderrechtsausschuss dazu gesagt, und wie ist die Sicherheitslage in Syrien?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": [
+        {
+          "seite": "Bundesinnenministerium (Dobrindt, CSU)",
+          "position": "Der Asylantrag sei abgelehnt worden, was „mehrfach gerichtlich bestätigt“ worden sei; das Ministerium bestätigte die Zurückweisung von zwei Personen nach Syrien. (ZDFheute, 26.12.2026)"
+        },
+        {
+          "seite": "Pro Asyl, Linke-Abgeordnete Bünger, UN-Kinderrechtsausschuss",
+          "position": "Pro Asyl nennt die Rückführung einen „Akt der Unmenschlichkeit“ und „Bruch des Völkerrechts“; der UN-Kinderrechtsausschuss hatte gefordert, davon abzusehen und die Familienzusammenführung zu ermöglichen. (ZDFheute, 26.12.2026)"
+        }
+      ],
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-27-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Verbraucherzentralen: 2027 wird teuer – Deutschlandticket steigt auf 66,80 Euro",
+      "kurz": "Der Verbraucherzentrale Bundesverband erwartet für 2027 weiter hohe Preisbelastungen, vor allem bei Gas und Heizöl. Das Deutschlandticket kostet ab 1. Januar 2027 66,80 statt 63 Euro monatlich.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-26",
+      "stand": "2026-12-27T05:30:00+01:00",
+      "hintergrund": "Der VZBV (Vorständin Ramona Pop) befürchtet späte, hohe Heizkostennachzahlungen und fordert, Preiserhöhungen der Energieanbieter sofort an Mieter weiterzugeben. Die von der Koalition beschlossene Stromsteuersenkung ist zunächst auf 2027 begrenzt; Pop fordert eine dauerhafte Entlastung. Laut Kiel Institut blieb die Mietbelastung bei Bestandsverträgen zuletzt stabil oder sank leicht. Das Ticketpreis-Plus stammt aus einer Indexformel, der Koordinierungsrat hatte den Preis am 30.09.2026 festgelegt.",
+      "warum_wichtig": "Zum Jahreswechsel steigen mehrere Alltagskosten gleichzeitig; Verbraucher können sich darauf einstellen.",
+      "quellen": [
+        {
+          "titel": "Verbraucherzentralen: 2027 wird ein teures Jahr",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/verbraucherzentralen-2027-teures-jahr-100.html",
+          "datum": "2026-12-26",
+          "primaer": false
+        },
+        {
+          "titel": "Deutschlandticket kostet ab Januar 66,80 Euro",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html",
+          "datum": "2026-09-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Forderungen sind Positionen des VZBV. Der Ticketpreis (30.09.2026) ist ein älterer, aber gültiger Beschluss und dient hier nur als Einordnung.",
+      "vertiefung": {
+        "text": "Der Preis des Deutschlandtickets wird erstmals über eine Formel mit Preisindex berechnet; Bund und Länder zahlen fest 3 Mrd. Euro Ausgleich im Jahr.",
+        "links": [
+          {
+            "titel": "Verbraucherzentralen: 2027 wird ein teures Jahr",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/verbraucherzentralen-2027-teures-jahr-100.html",
+            "datum": "2026-12-26",
+            "primaer": false
+          },
+          {
+            "titel": "Deutschlandticket kostet ab Januar 66,80 Euro",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html",
+            "datum": "2026-09-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der Verbraucherzentrale Bundesverband warnt laut ZDFheute (26.12.2026), dass 2027 ein teures Jahr wird. Welche Preise steigen zum Jahreswechsel (Deutschlandticket 66,80 Euro, Gas, Heizöl, Strom), und was bedeutet die befristete Stromsteuersenkung für Haushalte?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-27-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Tencent veröffentlicht offenes Modell Hy4.1 Flash: nach Eigenangabe fast so gut wie DeepSeek, aber deutlich billiger",
+      "kurz": "Tencent hat das Open-Weight-Modell Hy4.1 Flash (220 Mrd. Parameter, 12 Mrd. aktiv, 1 Mio. Token Kontext) veröffentlicht. Bei Büroaufgaben liegt es laut Tencent knapp hinter DeepSeek V4.1-Flash, kostet aber rund 5 statt knapp 40 Cent pro Aufgabe.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-26",
+      "stand": "2026-12-27T05:30:00+01:00",
+      "hintergrund": "Hy4.1 Flash soll vor allem Folien, Dokumente und Tabellen bearbeiten und Computer bedienen. Tencent gibt an, die Computer-Nutzung (OSWorld 2.1) um 6,8 Prozentpunkte auf 74,9 % verbessert zu haben; DeepSeek nennt für sein Modell 83,3 %. Die Gewichte liegen auf Hugging Face unter der Tencent Hy License. Laut Modellseite schneidet das Basismodell bei allen dort gezeigten Standardtests schwächer ab als der Vorgänger Hy4 (z. B. MMLU 88,7 gegen 91,6).",
+      "warum_wichtig": "Günstige offene Modelle erhöhen den Preisdruck bei KI-Agenten für Büroarbeit.",
+      "quellen": [
+        {
+          "titel": "Tencent Hy4.1 flash (Modellseite)",
+          "medium": "Tencent-Hunyuan, GitHub",
+          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "datum": "2026-12-26",
+          "primaer": true
+        },
+        {
+          "titel": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+          "medium": "The Decoder",
+          "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+          "datum": "2026-12-26",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Alle Leistungszahlen sind Herstellerangaben (Tencent bzw. DeepSeek). Preisangaben aus dem Bericht von The Decoder (Klasse B); unabhängige Tests lagen nicht vor.",
+      "vertiefung": {
+        "text": "Bei Modellen mit Mixture-of-Experts-Bauweise ist nur ein Teil der Parameter pro Token aktiv; das senkt Rechenkosten. Hy4.1 Flash aktiviert rund 12 von 220 Mrd. Parametern.",
+        "links": [
+          {
+            "titel": "Tencent Hy4.1 flash (Modellseite)",
+            "medium": "Tencent-Hunyuan, GitHub",
+            "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+            "datum": "2026-12-26",
+            "primaer": true
+          },
+          {
+            "titel": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+            "medium": "The Decoder",
+            "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+            "datum": "2026-12-26",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Tencent hat am 26.12.2026 das Open-Weight-Modell Hy4.1 Flash veröffentlicht (220 Mrd. Parameter, 12 Mrd. aktiv). Was kann es nach Herstellerangaben, wie schneidet es gegen DeepSeek V4.1-Flash ab und warum sind Herstellerbenchmarks ohne unabhängige Tests mit Vorsicht zu lesen?"
+      },
+      "modelle": [
+        "Hy4.1 Flash",
+        "DeepSeek V4.1-Flash-1214"
+      ],
+      "benchmarks": {
+        "hersteller": [
+          {
+            "test": "OSWorld 2.1 (Computer-Nutzung)",
+            "modell": "Hy4.1 Flash",
+            "wert": "74,9 % (+6,8 Prozentpunkte gegenüber Hy4 Flash) – Angabe Tencent",
+            "quelle": "The Decoder (nach Tencent)",
+            "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+          },
+          {
+            "test": "OSWorld 2.1 (Computer-Nutzung)",
+            "modell": "DeepSeek V4.1-Flash-1214",
+            "wert": "83,3 % – Angabe DeepSeek",
+            "quelle": "The Decoder (nach DeepSeek)",
+            "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+          },
+          {
+            "test": "WorkIndex 2.0 (Büroaufgaben, Tencents eigener Test)",
+            "modell": "Hy4.1 Flash",
+            "wert": "knapp hinter DeepSeek V4.1-Flash und Hy4; rund 0,05 $ pro Aufgabe (DeepSeek: knapp 0,40 $)",
+            "quelle": "The Decoder (nach Tencent)",
+            "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+          },
+          {
+            "test": "MMLU (Basismodell, Few-Shot)",
+            "modell": "Hy4.1 Flash",
+            "wert": "88,7 (Vorgänger Hy4 Base: 91,6)",
+            "quelle": "Tencent, Modellseite",
+            "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+          }
+        ],
+        "unabhaengig": [],
+        "hinweis": "noch keine unabhängigen Tests. Ein „Agent Arena“-Ranking (Hy4.1 Flash Platz 39 von 82, DeepSeek Platz 30) nennt nur der Sekundärbericht ohne Link zur Testseite; es wurde nicht als unabhängiger Test übernommen. Bei den Herstellerangaben liegt DeepSeek vorn; Hy4.1 Flash nur beim Preis."
+      },
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-27-ki_tech-02",
+      "bereich": "ki_tech",
+      "schlagzeile": "Bitkom: Jedes fünfte Unternehmen plant KI-Agenten – Erfolge bisher vor allem im Kundenservice",
+      "kurz": "Laut einer Bitkom-Umfrage plant jedes fünfte Unternehmen in Deutschland den Einsatz von KI-Agenten. Flixbus meldet für seinen Chat-Agenten rund 6.000 Gespräche täglich, über 85 % ohne Übergabe an Menschen.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-25",
+      "stand": "2026-12-27T05:30:00+01:00",
+      "hintergrund": "ZDFheute bilanziert Einsatzfelder von KI-Agenten. Im Kundenservice berichten laut Potloc/Roland Berger 96 % der Mitarbeitenden von verbessertem Arbeitsalltag; Klarna stellte nach KI-Ersatz 2025 wieder Personal ein. In der Softwareentwicklung arbeiteten Entwickler in einer METR-Studie (Feb.–Juni 2025) mit KI 19 % langsamer als ohne. Im Recht setzen laut Legal Tech Monitor 2026 nur 4 % agentische KI breit ein. McKinsey sieht für Deutschland ein KI-Potenzial von bis zu rund 486 Mrd. US-Dollar bis 2030.",
+      "warum_wichtig": "Die Zahlen zeigen, wo KI-Agenten Arbeit schon verändern und wo der Nutzen noch unbelegt ist.",
+      "quellen": [
+        {
+          "titel": "KI-Agenten: Drei Branchen profitieren",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/ki-agenten-arbeitsmarkt-unternehmen-profitierende-branchen-100.html",
+          "datum": "2026-12-25",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); die genannten Studien (Bitkom, METR, McKinsey, Legal Tech Monitor) wurden nicht im Original geprüft. Flixbus-Zahlen sind Unternehmensangaben.",
+      "vertiefung": {
+        "text": "KI-Agenten erledigen mehrstufige Aufgaben selbstständig, statt nur Fragen zu beantworten. Belastbare Produktivitätsmessungen sind noch selten.",
+        "links": [
+          {
+            "titel": "KI-Agenten: Drei Branchen profitieren",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/ki-agenten-arbeitsmarkt-unternehmen-profitierende-branchen-100.html",
+            "datum": "2026-12-25",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Laut ZDFheute (25.12.2026) plant jedes fünfte deutsche Unternehmen KI-Agenten einzusetzen. In welchen Branchen funktionieren KI-Agenten schon, was zeigt die METR-Studie zur Entwicklerproduktivität, und wie belastbar sind Prognosen wie die McKinsey-Zahl von 486 Mrd. Dollar?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-27-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Nach Ende der Weihnachtswaffenruhe greift Russland Kiew an – Selenskyj warnt vor Großangriff vor Neujahr",
+      "kurz": "Weniger als eine Stunde nach Ende der 48-stündigen Waffenruhe griff Russland die Ukraine erneut an; in Kiew starb laut Behörden mindestens ein Mensch, 13 wurden verletzt. Selenskyj warnt vor einem massiven Angriff vor der Neujahrsfeuerpause.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-26",
+      "stand": "2026-12-27T05:30:00+01:00",
+      "hintergrund": "Die US-vermittelte Waffenruhe endete am 25.12. um 23:01 Uhr Kiewer Zeit. Danach traf Energieinfrastruktur in Kiew, die Wasserversorgung fiel teils aus; laut Selenskyj sind mindestens 3.000 Wohnblöcke ohne Heizung. Russland erklärte, die „militärische Sonderoperation“ werde fortgesetzt. Zwei weitere zweitägige Waffenruhen sind für den Jahreswechsel und den 6./7. Januar vereinbart; eine durchgehende Feuerpause lehnte Moskau laut ZDFheute ab.",
+      "warum_wichtig": "Die Angriffe auf Energieanlagen treffen die Zivilbevölkerung mitten im Winter; die Gespräche über weitere Feuerpausen bleiben fragil.",
+      "quellen": [
+        {
+          "titel": "Selenskyj hält Großangriff Russlands vor Neujahr für möglich",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-26",
+          "primaer": false
+        },
+        {
+          "titel": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
+          "medium": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+          "datum": "2026-12-26",
+          "primaer": false
+        },
+        {
+          "titel": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
+          "medium": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Opferzahlen sind vorläufig und weichen ab: ZDFheute nennt landesweit mindestens 3 Tote, Kyiv Independent 4 Tote und 25 Verletzte landesweit (Kiew: 1 Toter, 13 Verletzte). Termine der Neujahrsfeuerpause: ZDFheute „rund um den Jahreswechsel“, Kyiv Independent 30.12.–1.1. Moskaus Vorwurf von 337 ukrainischen Drohnen am 24.12. ist unabhängig nicht überprüft.",
+      "vertiefung": {
+        "text": "Die Weihnachtswaffenruhe galt für Langstreckenangriffe; an der Front wurde weitergekämpft. Zuvor waren am 23.12. bei einem Angriff auf Kiew mindestens 7 Menschen getötet worden.",
+        "links": [
+          {
+            "titel": "Selenskyj hält Großangriff Russlands vor Neujahr für möglich",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+            "datum": "2026-12-26",
+            "primaer": false
+          },
+          {
+            "titel": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
+            "medium": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+            "datum": "2026-12-26",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Russland hat laut ZDFheute und Kyiv Independent kurz nach Ende der Weihnachtswaffenruhe (25.12.2026, 23:01 Uhr) Kiew erneut angegriffen, und Selenskyj warnt vor einem Großangriff vor Neujahr. Was ist über Opfer, Schäden an der Energieversorgung und die geplanten weiteren Waffenruhen bekannt?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-27-welt-02",
+      "bereich": "welt",
+      "schlagzeile": "Serbien wählt Präsidenten: Kandidat der Studentenliste klarer Favorit, Vučićs Partei boykottiert",
+      "kurz": "Serbien wählt am 27.12.2026 einen neuen Staatspräsidenten. Der Chemieprofessor Radomir Saičić (Studentenliste) führt laut Umfragen deutlich; die Partei SNS von Ex-Präsident Vučić boykottiert die Wahl.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-27",
+      "stand": "2026-12-27T05:30:00+01:00",
+      "hintergrund": "Vučić war am 27.09.2026 zurückgetreten, um bei vorgezogenen Parlamentswahlen anzutreten; die Studentenliste gewann 140 von 250 Sitzen, die SNS-Koalition 103. Die SNS beschloss am 03.12. einstimmig den Boykott der Präsidentschaftswahl. Als Ministerpräsident ist der frühere Notenbankchef Dejan Šoškić (59) vorgesehen. Die Übergangsregierung amtiert bis auf Weiteres; nach der Explosion in einer Sprengstofffabrik bei Belgrad am 12.12. ruhte der Wahlkampf zeitweise.",
+      "warum_wichtig": "Die Wahl könnte den Machtwechsel nach Monaten von Protesten in Serbien abschließen.",
+      "quellen": [
+        {
+          "titel": "Serbien wählt heute einen neuen Präsidenten",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        },
+        {
+          "titel": "Vucic's former ruling party to boycott presidential election, clearing way for Student List",
+          "medium": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/vucics-former-ruling-party-to-boycott-presidential-election-clearing-way-for-student-list-",
+          "datum": "2026-12-04",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Das Wahlergebnis lag beim Erstellen noch nicht vor. Parlamentssitze und Boykott-Beschluss stammen aus dem Euronews-Bericht vom 04.12.2026 (Klasse B); der ZDFheute-Bericht nennt Umfragen, aber keine Zahlen.",
+      "vertiefung": {
+        "text": "Die Studentenliste ist laut ZDFheute eine Bewegung, keine Partei. Der frühere Premier Vučević wurde laut Bericht am Montag wegen Verdachts auf Amtsmissbrauch und Geldwäsche festgenommen.",
+        "links": [
+          {
+            "titel": "Serbien wählt heute einen neuen Präsidenten",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
+            "datum": "2026-12-27",
+            "primaer": false
+          },
+          {
+            "titel": "Vucic's former ruling party to boycott presidential election, clearing way for Student List",
+            "medium": "Euronews",
+            "url": "https://www.euronews.com/2026/12/04/vucics-former-ruling-party-to-boycott-presidential-election-clearing-way-for-student-list-",
+            "datum": "2026-12-04",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Serbien wählt am 27.12.2026 einen neuen Präsidenten; Radomir Saičić von der Studentenliste gilt als Favorit, die SNS von Aleksandar Vučić boykottiert die Wahl. Wie kam es zum Rücktritt von Vučić und zum Wahlsieg der Studentenliste, und was bedeutet das für Serbiens Kurs?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-27-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Premier League: Brighton gewinnt 4:0 bei Fulham und rückt auf Rang drei",
+      "kurz": "Brighton & Hove Albion gewann bei Fulham 4:0 (Hinshelwood 2, Kostoulas, Ayari). Tabellenführer Arsenal hat 37 Punkte, Manchester City 34 (2:1 gegen Newcastle), Brighton 33.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-26",
+      "stand": "2026-12-27T05:30:00+01:00",
+      "hintergrund": "Jack Hinshelwood traf in der 6. und 50. Minute, Charalampos Kostoulas in der 57., Yasin Ayari in der 90. Minute. Pascal Groß spielte bei Brighton durch, blieb aber im dritten Ligaspiel in Folge ohne Tor; Bernd Leno stand im Tor von Fulham. Arsenal spielt am Sonntag um 20 Uhr bei Crystal Palace. Der Artikel nennt Brighton einmal auf Platz zwei, die Punktzahlen sprechen für Platz drei.",
+      "warum_wichtig": "Brighton setzt seine Erfolgsserie fort und hat die Spitzengruppe der Premier League im Blick.",
+      "quellen": [
+        {
+          "titel": "Premier League: Fulham – Brighton 0:4",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-fulham-brighton-hove-albion-premier-league-100.html",
+          "datum": "2026-12-26",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); eine zweite Quelle zum Ergebnis war über die Suche nicht auffindbar. Die Tabellenangabe im Artikel ist in sich uneinheitlich (Platz zwei/drei).",
+      "vertiefung": {
+        "text": "Am 28.12. beginnt die 75. Vierschanzentournee in Oberstdorf, erstmals mit Frauen auf allen vier Schanzen.",
+        "links": [
+          {
+            "titel": "Premier League: Fulham – Brighton 0:4",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/fussball-fulham-brighton-hove-albion-premier-league-100.html",
+            "datum": "2026-12-26",
+            "primaer": false
+          },
+          {
+            "titel": "Vierschanzentournee 2026/27: Favoriten und deutsche Chancen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-favoriten-prevc-lindvik-embacher-raimund-100.html",
+            "datum": "2026-12-26",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Brighton gewann am Boxing Day 2026 laut ZDFheute 4:0 bei Fulham. Wie ist die Lage in der Premier League an der Spitze (Arsenal, Manchester City, Brighton), und wie ist Brightons Saison bisher verlaufen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-27-fact-1",
+      "art": "aktuell",
+      "thema": "KI & Wirtschaft",
+      "titel": "Flixbus-Chat-Agent: 6.000 Gespräche am Tag",
+      "text": "Der Chat-Agent „Flora“ von Flixbus führt laut Unternehmen täglich rund 6.000 Gespräche; über 85 % enden ohne Übergabe an einen Menschen (Stand 25.12.2026, Unternehmensangabe).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "KI-Agenten: Drei Branchen profitieren",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/ki-agenten-arbeitsmarkt-unternehmen-profitierende-branchen-100.html",
+          "datum": "2026-12-25",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-fact-2",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Hy4.1 Flash: 220 Mrd. Parameter, nur 12 Mrd. aktiv",
+      "text": "Tencents Modell Hy4.1 Flash hat laut Modellseite 220 Mrd. Parameter, davon 12 Mrd. pro Token aktiv, und verarbeitet bis zu 1.048.576 Token Kontext (Stand 26.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Tencent Hy4.1 flash (Modellseite)",
+          "medium": "Tencent-Hunyuan, GitHub",
+          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "datum": "2026-12-26",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-fact-3",
+      "art": "zeitlos",
+      "thema": "Sport",
+      "titel": "Hannawald gewann 2002 alle vier Springen",
+      "text": "Sven Hannawald gewann 2002 alle vier Springen der Vierschanzentournee und ist bis heute der letzte deutsche Gesamtsieger (Stand 26.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Vierschanzentournee 2026/27: Favoriten und deutsche Chancen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-favoriten-prevc-lindvik-embacher-raimund-100.html",
+          "datum": "2026-12-26",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-27-fact-4",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Deutschlandticket: von 49 auf 66,80 Euro",
+      "text": "Das Deutschlandticket kostete 2023 zum Start 49 Euro, 2025 58 Euro, 2026 63 Euro und kostet ab 1. Januar 2027 66,80 Euro. Der Preis folgt erstmals einer Indexformel; Bund und Länder zahlen fest 3 Mrd. Euro im Jahr (Beschluss vom 30.09.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Deutschlandticket kostet ab Januar 66,80 Euro",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html",
+          "datum": "2026-09-30",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-fact-5",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Über drei Viertel der Firmen erwarten Stagnation",
+      "text": "Laut einer im ZDFheute-Bericht zitierten Umfrage rechnen über drei Viertel der befragten Firmen wegen hoher Energie- und Lohnkosten mit Stagnation oder Abschwung; die meisten wollen dennoch keine Stellen abbauen (Stand 26.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Verbraucherzentralen: 2027 wird ein teures Jahr",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/verbraucherzentralen-2027-teures-jahr-100.html",
+          "datum": "2026-12-26",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-fact-6",
+      "art": "aktuell",
+      "thema": "Ukraine",
+      "titel": "3.000 Wohnblöcke in Kiew ohne Heizung",
+      "text": "Nach dem russischen Angriff vom 26.12.2026 sind laut Selenskyj mindestens 3.000 Wohnblöcke in Kiew bei Frost ohne Heizung (Angabe Selenskyj, vorläufig).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Selenskyj hält Großangriff Russlands vor Neujahr für möglich",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-26",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-fact-7",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Embacher: Schanzenrekord von 145,5 Metern",
+      "text": "Der 20-jährige Österreicher Stephan Embacher führt den Skisprung-Gesamtweltcup mit vier Saisonsiegen an und stellte in Garmisch-Partenkirchen einen Schanzenrekord von 145,5 m auf (Stand 26.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Vierschanzentournee 2026/27: Favoriten und deutsche Chancen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-favoriten-prevc-lindvik-embacher-raimund-100.html",
+          "datum": "2026-12-26",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-fact-8",
+      "art": "zeitlos",
+      "thema": "KI",
+      "titel": "METR: Entwickler mit KI 19 % langsamer",
+      "text": "In einer METR-Studie (Feb.–Juni 2025) arbeiteten Entwickler ohne KI-Hilfe 19 % schneller als mit KI. Eine Aktualisierung vom Dezember 2026 hatte laut Bericht mit abgesagten Teilnahmen zu kämpfen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "KI-Agenten: Drei Branchen profitieren",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/ki-agenten-arbeitsmarkt-unternehmen-profitierende-branchen-100.html",
+          "datum": "2026-12-25",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-open-weight-modell",
+    "wort": "Open-Weight-Modell",
+    "erklaerung": "Ein KI-Modell, dessen fertig trainierte Zahlenwerte („Gewichte“) öffentlich heruntergeladen und selbst betrieben werden können. Anders als bei „Open Source“ bleiben Trainingsdaten und oft auch Lizenzbedingungen eingeschränkt.",
+    "meldung_id": "2026-12-27-ki_tech-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Tencent Hy4.1 flash (Modellseite)",
+        "medium": "Tencent-Hunyuan, GitHub",
+        "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "datum": "2026-12-26",
+        "primaer": true
+      }
+    ]
+  }
+}
