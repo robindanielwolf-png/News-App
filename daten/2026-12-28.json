@@ -1,0 +1,468 @@
+{
+  "version": 2,
+  "datum": "2026-12-28",
+  "erstellt_um": "2026-12-28T05:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-28-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Böllerverbot: Verbände drängen vor Verkaufsstart auf Länder-Spielraum",
+      "kurz": "Vor dem Böllerverkauf ab 29.12.2026 fordern Bundesärztekammer, Nabu und GdP Berlin ein Verbot oder zumindest eine Länder-Öffnungsklausel im Sprengstoffrecht. Die Innenministerkonferenz hat die Entscheidung vertagt; Unions-Innenminister sehen keinen Bedarf.",
+      "status": "umstritten",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-27",
+      "stand": "2026-12-28T05:30:00+01:00",
+      "hintergrund": "Berlins Innensenatorin Spranger (SPD) hatte eine Öffnungsklausel vorgeschlagen, die auf der Innenministerkonferenz keine Mehrheit fand. Die Bundesärztekammer will, dass Länder ab 2027 selbst Verbote verhängen können. Zuletzt gab es laut Bericht Verletzte, Angriffe auf Einsatzkräfte und mindestens zwei Tote durch selbstgebaute Böller. Laut YouGov-Umfrage befürworten 69 % ein bundesweites Verbot, 24 % lehnen es ab. Die Niederlande führen ein Verbot ein, die Schweiz beschloss im November eines per Volksabstimmung.",
+      "warum_wichtig": "Silvester steht bevor; ob einzelne Länder künftig eigene Verbote erlassen dürfen, entscheidet sich im Bundesrecht.",
+      "quellen": [
+        {
+          "titel": "Böllerverbot: Verbände fordern Länder-Spielraum",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/aerztekammer-boellerverbot-silvester-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute) gelesen; beide Positionen stammen aus diesem Bericht. Eine Zweitquelle zur Vertagung war nicht eindeutig abrufbar (tagesschau.de nicht erreichbar).",
+      "vertiefung": {
+        "text": "Das Sprengstoffrecht ist Bundesrecht; ohne Öffnungsklausel können Länder private Böllerverbote nur in engen Zonen (z. B. um bestimmte Gebäude) erlassen. Seit Jahren scheitern Änderungen an der Innenministerkonferenz.",
+        "links": [
+          {
+            "titel": "Böllerverbot: Verbände fordern Länder-Spielraum",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/aerztekammer-boellerverbot-silvester-100.html",
+            "datum": "2026-12-27",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die Bundesärztekammer, Nabu und die Polizeigewerkschaft GdP Berlin fordern laut ZDFheute (27.12.2026) ein Böllerverbot oder eine Länder-Öffnungsklausel im Sprengstoffrecht, die Innenministerkonferenz hat vertagt. Wie ist die Rechtslage, welche Argumente haben Befürworter und Gegner, und was gilt in den Niederlanden und der Schweiz?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": [
+        {
+          "seite": "Bundesärztekammer (Reinhardt), Nabu, GdP Berlin",
+          "position": "Fordern ein Verbot; mindestens eine Öffnungsklausel, damit Länder ab 2027 selbst Verbote verhängen können. Reinhardt nennt das Ergebnis der Innenminister ein „Armutszeugnis“. (ZDFheute, 27.12.2026)"
+        },
+        {
+          "seite": "Unions-Innenminister (CDU/CSU) in der Innenministerkonferenz",
+          "position": "Bundesrecht müsse nicht geändert werden, nur weil einige Großstädte Probleme haben; die Entscheidung wurde vertagt, ein Antrag von Berlins Innensenatorin Spranger (SPD) fand keine Mehrheit. (ZDFheute, 27.12.2026)"
+        }
+      ],
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-28-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Chinas Autobauer: Gewinne sinken um 28,5 % – Exporte über 10 Millionen",
+      "kurz": "Größere chinesische Autohersteller verdienten von Januar bis November 2026 laut Statistikamt 28,5 % weniger als im Vorjahreszeitraum. Die Exporte stiegen um gut 62 % auf erstmals über 10 Millionen Fahrzeuge, der Inlandsabsatz sank um 23 % auf rund 19 Millionen.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-27",
+      "stand": "2026-12-28T05:30:00+01:00",
+      "hintergrund": "Das Nationale Statistikamt veröffentlichte die Zahlen am Sonntag, den 27.12.2026. Als Ursachen nennt der Bericht schwache Nachfrage im Inland und einen erbitterten Preiskampf, den Peking seit Längerem eindämmen will. Die Gewinne der gesamten Industrie stiegen im selben Zeitraum um 14,8 %, das Wachstum verlangsamte sich im November auf 4,9 % (Oktober: 20,1 %). Rund zwei Drittel des Zuwachses kamen aus der Elektronik, deren Gewinne sich mehr als verdoppelten; das Amt verbindet das mit dem weltweiten KI-Boom.",
+      "warum_wichtig": "Chinas Autoexporte treffen auch europäische Hersteller; zugleich zeigt sich, wie stark der KI-Boom die chinesische Industrie trägt.",
+      "quellen": [
+        {
+          "titel": "Gewinne von Chinas Autobauern brechen ein – trotz Exportboom",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/china-automobilindustrie-gewinneinbruch-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute/dpa). Die Exportzahl ist im Artikel ohne Quellenangabe; die Statistikamt-Meldung selbst war nicht abrufbar (stats.gov.cn: 403).",
+      "vertiefung": {
+        "text": "Der Preiskampf gilt als Folge von Überkapazitäten im chinesischen Automarkt. Exporte gleichen schwache Inlandsnachfrage aus, drücken aber auf Märkte wie Europa.",
+        "links": [
+          {
+            "titel": "Gewinne von Chinas Autobauern brechen ein – trotz Exportboom",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/unternehmen/china-automobilindustrie-gewinneinbruch-100.html",
+            "datum": "2026-12-27",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Chinas größere Autohersteller verdienten laut Statistikamt von Januar bis November 2026 28,5 % weniger, während die Exporte um gut 62 % auf über 10 Millionen Fahrzeuge stiegen (ZDFheute/dpa, 27.12.2026). Was sind die Ursachen, und welche Folgen hat das für europäische Hersteller und den Handel?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-28-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Lücke in Gruppenchats: Messenger prüfen nicht, ob alle dieselbe Nachricht erhalten",
+      "kurz": "Forscher aus Wien und Linz zeigten auf dem 40. Chaos Communication Congress, dass in WhatsApp, Signal, iMessage und Threema Gruppenmitglieder unterschiedliche Nachrichten erhalten können, ohne dass es die Apps bemerken. Die Verschlüsselung selbst wird nicht geknackt.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-27",
+      "stand": "2026-12-28T05:30:00+01:00",
+      "hintergrund": "Die Nachricht wird für jedes Mitglied einzeln verschlüsselt, ein Abgleich der Versionen findet nicht statt. Ein Mitglied mit manipulierter App könnte so einzelnen Personen andere Texte schicken, Nachrichten auslassen oder Umfragen verfälschen. Die Anbieter wurden Anfang Februar 2026 informiert, die Studie erschien Ende Juli 2026. Alle vier bestätigten die Befunde und behoben kleinere Fehler bei Abstimmungen; einen grundlegenden Umbau plant laut Judmayer keiner kurzfristig.",
+      "warum_wichtig": "Wichtige Absprachen in Gruppenchats sind demnach nicht automatisch für alle gleich lesbar; Betroffene sollten Entscheidungen über einen zweiten Kanal bestätigen.",
+      "quellen": [
+        {
+          "titel": "Wenn nicht alle im Gruppenchat dieselbe Nachricht bekommen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/gruppenchats-luecke-whatsapp-signal-chaos-communication-congress-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute) gelesen; eine unabhängige Zweitquelle zum Vortrag war über die Suche nicht auffindbar.",
+      "vertiefung": {
+        "text": "Ende-zu-Ende-Verschlüsselung schützt die Inhalte vor Mitlesern, garantiert aber nicht, dass alle Gruppenmitglieder dieselbe Nachricht sehen. Das Problem betrifft vor allem große Gruppen und Gruppen von Entscheidungsträgern.",
+        "links": [
+          {
+            "titel": "Wenn nicht alle im Gruppenchat dieselbe Nachricht bekommen",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/unternehmen/gruppenchats-luecke-whatsapp-signal-chaos-communication-congress-100.html",
+            "datum": "2026-12-27",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Forscher der Uni Wien, der IT:U Linz und von SBA Research zeigten auf dem 40. Chaos Communication Congress (laut ZDFheute, 27.12.2026), dass WhatsApp, Signal, iMessage und Threema nicht prüfen, ob alle Gruppenmitglieder dieselbe Nachricht erhalten. Wie funktioniert der Angriff, wer ist gefährdet, und wie können sich Nutzer schützen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-28-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Israel tötet Hisbollah-Generalstabschef – Libanons Präsident warnt vor Eskalation",
+      "kurz": "Die israelische Armee tötete laut ZDFheute bei einem Luftangriff südlich von Beirut Hisbollah-Generalstabschef Bilal Abu Issa; die Hisbollah bestätigte den Tod am 27.12.2026. Libanons Präsident Aoun sprach von einer „gefährlichen Eskalation“.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-26",
+      "stand": "2026-12-28T05:30:00+01:00",
+      "hintergrund": "Israel meldete am 26.12. abends die Tötung eines „hochrangigen“ Hisbollah-Mitglieds, später bestätigte die Hisbollah den Tod Abu Issas. Israel kündigte Angriffe in der östlichen Bekaa-Ebene an. Das iranische Außenministerium verurteilte die Tötung als „terroristischen Akt“. Es ist der nächste Angriff an der Hauptstadt seit der US-vermittelten Waffenruhe vom Juni 2026; Israel hält Teile des Südlibanons besetzt. In der Nacht zum 28.12. meldete der Liveblog schwere Explosionen im Süden Beiruts, deren Ursache unklar ist.",
+      "warum_wichtig": "Die brüchige Waffenruhe im Libanon steht unter Druck; Vergeltung der Hisbollah würde die Lage weiter verschärfen.",
+      "quellen": [
+        {
+          "titel": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/hisbollah-generalstabschef-tot-angriff-israel-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        },
+        {
+          "titel": "Nahost-Liveblog (Chronik 26.–28.12.2026)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Beide Beiträge stammen von ZDFheute (Agenturmaterial, nicht einzeln zugeordnet); keine unabhängige Zweitquelle abrufbar, die Suche lieferte nur Berichte über die Tötung eines Vorgängers im November 2025. Lage entwickelt sich, Angaben der Kriegsparteien sind nicht unabhängig überprüfbar.",
+      "vertiefung": {
+        "text": "Israel hatte laut Bericht bereits die beiden Vorgänger Abu Issas getötet. Seit Anfang Dezember protestiert die Hisbollah gegen Pläne der Regierung unter Ministerpräsident Salam, die Miliz zu entwaffnen.",
+        "links": [
+          {
+            "titel": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/hisbollah-generalstabschef-tot-angriff-israel-100.html",
+            "datum": "2026-12-27",
+            "primaer": false
+          },
+          {
+            "titel": "Nahost-Liveblog (Chronik 26.–28.12.2026)",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+            "datum": "2026-12-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Israel hat laut ZDFheute (27./28.12.2026) den Hisbollah-Generalstabschef Bilal Abu Issa bei Beirut getötet, die Hisbollah bestätigte den Tod. Wie ist die Lage im Libanon seit der Waffenruhe vom Juni 2026, und welche Folgen sind möglich?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-28-welt-02",
+      "bereich": "welt",
+      "schlagzeile": "Selenskyj warnt vor russischem Großangriff vor Neujahr",
+      "kurz": "Russland griff laut Selenskyj weniger als eine Stunde nach Ende der 48-stündigen Weihnachtswaffenruhe mit 11 ballistischen Raketen und Dutzenden Drohnen die Energieversorgung an. Ukrainische Geheimdienste erwarten laut ihm wenige Tage vor Neujahr einen massiven Angriff.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-26",
+      "stand": "2026-12-28T05:30:00+01:00",
+      "hintergrund": "Behörden meldeten mindestens drei Tote, in Kiew sind laut Selenskyj rund 3.000 Wohnblöcke ohne Heizung. Das russische Verteidigungsministerium sagte, es habe eine Energieanlage angegriffen, die die Rüstungsproduktion versorge, und werde die „militärische Spezialoperation“ fortsetzen. Moskau lehnte eine ununterbrochene Waffenruhe bis zum orthodoxen Weihnachtsfest ab. Vereinbart sind drei zweitägige Waffenruhen: Weihnachten, Neujahr und 6./7. Januar. Die Angaben beider Seiten ließen sich nicht unabhängig prüfen.",
+      "warum_wichtig": "Die Feuerpausen halten bisher nicht; Heizung und Strom sind im Winter für Millionen Menschen entscheidend.",
+      "quellen": [
+        {
+          "titel": "Selenskyj hält Großangriff Russlands vor Neujahr für möglich",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-26",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute mit dpa, AFP, Reuters); Angaben der Kriegsparteien nicht unabhängig überprüfbar.",
+      "vertiefung": {
+        "text": "Die US-vermittelten Waffenruhen sind auf je 48 Stunden begrenzt. Das US-Kommando für Europa meldete keine großen Langstreckenangriffe während der Pause, die Kämpfe an der Front gingen aber weiter.",
+        "links": [
+          {
+            "titel": "Selenskyj hält Großangriff Russlands vor Neujahr für möglich",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+            "datum": "2026-12-26",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Selenskyj warnt laut ZDFheute (26.12.2026) vor einem russischen Großangriff kurz vor Neujahr, nachdem Russland nach Ende der Weihnachtswaffenruhe Energieanlagen angriff. Wie ist der Stand der Waffenruhen, was sagt Moskau, und wie ist die Lage der Energieversorgung in der Ukraine?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-28-welt-03",
+      "bereich": "welt",
+      "schlagzeile": "Serbien: Chemieprofessor Saičić gewinnt Präsidentenwahl laut Hochrechnung klar",
+      "kurz": "Radomir Saičić, Kandidat der Studentenliste, kam laut Hochrechnung der Wahlkommission auf 84,75 %; die Beteiligung lag laut Crta-Institut bei 33,2 %. Das Ergebnis ist vorläufig.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-27",
+      "stand": "2026-12-28T05:30:00+01:00",
+      "hintergrund": "Der 65-jährige Chemieprofessor trat gegen Ivica Dačić und Bogoljub Karić an, beide frühere Verbündete von Aleksandar Vučić ohne dessen Unterstützung. Vučićs Partei stellte keinen Kandidaten. Vučić war im September zurückgetreten, was die vorgezogene Wahl nötig machte. Die Beteiligung lag deutlich unter dem Rekord von 69 % bei der Parlamentswahl. Saičić will laut Politikwissenschaftler Bieber eher repräsentieren und kontrollieren als regieren.",
+      "warum_wichtig": "Nach dem Ende der Ära Vučić bekommt Serbien erstmals einen Präsidenten aus der Studentenbewegung.",
+      "quellen": [
+        {
+          "titel": "Serbien: Chemieprofessor Saičić gewinnt Präsidentenwahl",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); vorläufige Hochrechnung (Stand 4:40 Uhr), amtliches Endergebnis fehlt.",
+      "vertiefung": {
+        "text": "Die Studentenbewegung entstand aus Protesten und gewann die Parlamentswahl im Oktober 2026, worauf Vučić seine Niederlage einräumte.",
+        "links": [
+          {
+            "titel": "Serbien: Chemieprofessor Saičić gewinnt Präsidentenwahl",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html",
+            "datum": "2026-12-27",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Radomir Saičić hat laut ZDFheute (27.12.2026) die Präsidentenwahl in Serbien klar gewonnen (vorläufig 84,75 %, Beteiligung 33,2 %). Wer ist er, wofür steht die Studentenliste, und was bedeutet das für Serbien und Vučić?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-28-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Darts-WM: Schindler schlägt Ratajski 4:2 – Neun-Darter und erstes Achtelfinale",
+      "kurz": "Martin Schindler gewann bei der Darts-WM in London 4:2 gegen Krzysztof Ratajski und steht erstmals im Achtelfinale; im fünften Satz gelang ihm der erste Neun-Darter eines Deutschen bei einer WM. Titelverteidiger Littler und Beau Greaves, erste Frau im WM-Achtelfinale, kamen ebenfalls weiter.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-27",
+      "stand": "2026-12-28T05:30:00+01:00",
+      "hintergrund": "Schindler lag 0:1 und 1:2 zurück und drehte die Partie. Ratajski ist Weltranglisten-21. und zweimaliger WM-Viertelfinalist. Littler siegte 4:2 gegen Scott Williams, Greaves 4:2 gegen Jack Drayton. Der Achtelfinal-Gegner Schindlers wird im Artikel nicht genannt.",
+      "warum_wichtig": "Ein deutscher Neun-Darter und die erste Frau im Achtelfinale sind WM-Premieren.",
+      "quellen": [
+        {
+          "titel": "Schindler steht im WM-Achtelfinale",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/darts-wm-london-runde-drei-martin-schindler-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); Zweitquelle über die Suche nicht auffindbar. Das Datum der Partie ist laut Artikel Sonntagabend (27.12.2026).",
+      "vertiefung": {
+        "text": "Ein Neun-Darter ist das perfekte Spiel: 501 Punkte mit neun Pfeilen.",
+        "links": [
+          {
+            "titel": "Schindler steht im WM-Achtelfinale",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/darts-wm-london-runde-drei-martin-schindler-100.html",
+            "datum": "2026-12-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Martin Schindler hat laut ZDFheute (28.12.2026) bei der Darts-WM Krzysztof Ratajski 4:2 geschlagen und dabei einen Neun-Darter geworfen. Wie läuft die Darts-WM, wer sind die nächsten Gegner, und was bedeutet Beau Greaves' Achtelfinaleinzug?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-28-fact-1",
+      "art": "aktuell",
+      "thema": "KI & Wirtschaft",
+      "titel": "Elektronik trug zwei Drittel von Chinas Gewinnplus",
+      "text": "Etwa zwei Drittel des Industriegewinn-Wachstums in China (+14,8 % von Januar bis November 2026) kamen aus der Elektronik, deren Gewinne sich mehr als verdoppelten; das Statistikamt verbindet das mit dem KI-Boom (Stand 27.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Gewinne von Chinas Autobauern brechen ein – trotz Exportboom",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/china-automobilindustrie-gewinneinbruch-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-fact-2",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Greaves: erste Frau im WM-Achtelfinale",
+      "text": "Beau Greaves (England) ist laut ZDFheute nach einem 4:2 gegen Jack Drayton die erste Frau im Achtelfinale einer Darts-WM (Stand 28.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Schindler steht im WM-Achtelfinale",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/darts-wm-london-runde-drei-martin-schindler-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-fact-3",
+      "art": "zeitlos",
+      "thema": "KI & Sicherheit",
+      "titel": "Verschlüsselung wird pro Gruppenmitglied einzeln gemacht",
+      "text": "In Messengern wie WhatsApp oder Signal wird eine Gruppennachricht für jedes Mitglied einzeln verschlüsselt; ein Abgleich, ob alle dieselbe Version erhalten, findet laut Forschern nicht statt.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Wenn nicht alle im Gruppenchat dieselbe Nachricht bekommen",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/gruppenchats-luecke-whatsapp-signal-chaos-communication-congress-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-28-fact-4",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "China-Autoabsatz im Inland: minus 23 %",
+      "text": "Der Absatz in China fiel von Januar bis November 2026 um 23 % auf rund 19 Millionen Fahrzeuge (Quelle laut Artikel: Branchenverband CAAM).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Gewinne von Chinas Autobauern brechen ein – trotz Exportboom",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/china-automobilindustrie-gewinneinbruch-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-fact-5",
+      "art": "aktuell",
+      "thema": "Deutschland",
+      "titel": "Böllerverbot: 69 % dafür",
+      "text": "Laut YouGov befürworten 69 % ein bundesweites Böllerverbot, 24 % lehnen es ab, 7 % sind unentschieden (Stand 27.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Böllerverbot: Verbände fordern Länder-Spielraum",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/aerztekammer-boellerverbot-silvester-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-fact-6",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "Niederlande führen privates Feuerwerksverbot ein",
+      "text": "Die Niederlande führen zum kommenden Jahreswechsel ein Verbot für privates Feuerwerk ein; die Schweiz beschloss im November 2026 per Referendum ein weitgehendes Verbot (Stand 27.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Böllerverbot: Verbände fordern Länder-Spielraum",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/aerztekammer-boellerverbot-silvester-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-fact-7",
+      "art": "aktuell",
+      "thema": "Welt",
+      "titel": "Serbien: Wahlbeteiligung 33,2 %",
+      "text": "Bei der Präsidentenwahl in Serbien lag die Beteiligung laut Crta-Institut bei 33,2 %, bei der Parlamentswahl waren es 69 % (Stand 28.12.2026, vorläufig).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Serbien: Chemieprofessor Saičić gewinnt Präsidentenwahl",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-fact-8",
+      "art": "aktuell",
+      "thema": "Welt",
+      "titel": "Libanon: Waffenruhe seit Juni 2026",
+      "text": "Die Waffenruhe zwischen Israel und der Hisbollah wurde im Juni 2026 von den USA vermittelt; Israel hält laut Bericht weiter Teile des Südlibanons besetzt (Stand 27.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/hisbollah-generalstabschef-tot-angriff-israel-100.html",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-ende-zu-ende-verschluesselung",
+    "wort": "Ende-zu-Ende-Verschlüsselung",
+    "erklaerung": "Eine Nachricht wird auf dem Gerät des Absenders verschlüsselt und erst beim Empfänger wieder lesbar, nicht auf dem Weg dazwischen. Sie garantiert aber nicht, dass in einer Gruppe alle dieselbe Version erhalten.",
+    "meldung_id": "2026-12-28-ki_tech-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Wenn nicht alle im Gruppenchat dieselbe Nachricht bekommen",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/wirtschaft/unternehmen/gruppenchats-luecke-whatsapp-signal-chaos-communication-congress-100.html",
+        "datum": "2026-12-27",
+        "primaer": false
+      }
+    ]
+  }
+}

@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-27T04:36:24.003Z",
+  "aktualisiert": "2026-12-28T04:34:47.630Z",
   "tage": [
+    {
+      "datum": "2026-12-28",
+      "datei": "2026-12-28.json",
+      "meldungen": 7,
+      "schlagzeile": "Böllerverbot: Verbände drängen vor Verkaufsstart auf Länder-Spielraum",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-27",
       "datei": "2026-12-27.json",
