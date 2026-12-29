@@ -1,0 +1,470 @@
+{
+  "version": 2,
+  "datum": "2026-12-29",
+  "erstellt_um": "2026-12-29T06:00:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2026-12-29-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "USA greifen Militäranlage in Havanna an – Kuba bricht Beziehungen ab",
+      "kurz": "US-Kampfjets haben am 28.12.2026 laut Trump eine Militäranlage und eine Marinewerft im Hafen von Havanna zerstört. Kuba meldet einen Verletzten, bestreitet das Drohnenprogramm und bricht die diplomatischen Beziehungen zu den USA ab.",
+      "status": "umstritten",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-28",
+      "stand": "2026-12-29T06:00:00+01:00",
+      "hintergrund": "Laut Trump dauerte der „Präzisionsschlag“ in der Nacht zum Montag (Beginn 3:10 Uhr Ortszeit laut Kuba); er nannte 32 präzisionsgelenkte Bomben, Verteidigungsminister Hegseth F-35-Jets. Ziel sei das Drohnen- und Raketenprogramm gewesen. Kubas Präsident Díaz-Canel sprach von einem „begrenzten, aber vollkommen ungerechtfertigten Angriff“ und schloss einen Angriff auf die USA aus. Trump will derzeit keine weiteren Schläge, droht aber bei Gegenwehr mit mehr; Bodentruppen seien nicht vorgesehen. Russland und China beantragten eine Sondersitzung des UN-Sicherheitsrats (laut ZDFheute für Dienstag, 29.12., 16 Uhr MEZ). In den USA kritisieren Demokraten und einige Republikaner das Fehlen einer Zustimmung des Kongresses.",
+      "warum_wichtig": "Es ist der erste bestätigte US-Militärschlag gegen Kuba; Völkerrecht, Kongressbefugnisse und die Eskalationsgefahr in der Karibik stehen zur Debatte.",
+      "quellen": [
+        {
+          "titel": "Was über den US-Militärschlag gegen Kuba bekannt ist",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        },
+        {
+          "titel": "Trump says U.S. launched a 'precision strike' against Cuba",
+          "medium": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        },
+        {
+          "titel": "US launches 'precision strike' against Cuba – as it happened",
+          "medium": "ABC News (Australien)",
+          "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+          "datum": "2026-12-28",
+          "primaer": false
+        },
+        {
+          "titel": "Liveblog: USA greifen Kuba an",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Der Angriff selbst ist durch ZDFheute, CNBC und ABC Australia übereinstimmend belegt. Streitig sind das Drohnenprogramm und die Folgen; Opferzahlen sind bislang nur als „ein Verletzter“ laut Kuba bekannt. Munitionszahl (32 Bomben) nur laut Trump. tagesschau.de und Reuters waren nicht abrufbar.",
+      "vertiefung": {
+        "text": "Seit Trumps zweiter Amtszeit verschärfte sich der Druck auf Kuba: Ölblockade, neue Sanktionen, Wirtschaftskrise. Nach der Gefangennahme von Venezuelas Präsident Maduro am 3.1.2026 verlor Kuba seinen wichtigsten Verbündeten. Die Vorwürfe zu Drohnen stützen sich laut CNBC auf eine CSIS-Einschätzung vom Juni, wonach Kuba rund 300 russische Militärdrohnen erworben habe.",
+        "links": [
+          {
+            "titel": "Was über den US-Militärschlag gegen Kuba bekannt ist",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html",
+            "datum": "2026-12-28",
+            "primaer": false
+          },
+          {
+            "titel": "Trump says U.S. launched a 'precision strike' against Cuba",
+            "medium": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+            "datum": "2026-12-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die USA haben laut ZDFheute und CNBC am 28.12.2026 eine Militäranlage und Marinewerft in Havanna angegriffen, Kuba bricht die Beziehungen ab. Was ist über den Angriff, die Begründung der USA, Kubas Widerspruch und die völkerrechtliche und US-verfassungsrechtliche Bewertung bekannt?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": [
+        {
+          "seite": "US-Regierung (Trump, Hegseth, Rubio)",
+          "position": "Kuba habe Angriffsdrohnen im Geheimen beschafft, gebaut und getestet; der Schlag sei „vollkommen erfolgreich“ gewesen, bei Gegenwehr folge „überwältigende Gewalt“. (ZDFheute, CNBC, 28.12.2026)"
+        },
+        {
+          "seite": "Kubanische Regierung (Díaz-Canel, Außenministerium)",
+          "position": "Kuba bestreitet solche Waffen; der Angriff erfolgte unter einem Vorwand und verstößt gegen das Völkerrecht. Der Hafenbereich sei dicht bewohnt gewesen (ca. 6.000 Anwohner laut Außenminister). (ZDFheute, ABC Australia, 28.12.2026)"
+        }
+      ],
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-29-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "EU und Bundesregierung mahnen nach US-Schlag gegen Kuba zur Deeskalation",
+      "kurz": "Die EU fordert nach dem US-Angriff auf Kuba Deeskalation; laut Kallas tragen 26 von 27 Mitgliedstaaten die Erklärung mit, nur die Slowakei nicht. Die Bundesregierung äußert Zweifel an der Völkerrechtskonformität und ruft zu diplomatischer Beruhigung auf.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-28",
+      "stand": "2026-12-29T06:00:00+01:00",
+      "hintergrund": "Regierungssprecher Kornelius sagte, man gehe davon aus, dass die USA ihren Partnern die Hintergründe darlegen. Klingbeil (SPD) kritisierte, das Völkerrecht zähle für Trump wenig. SPD, Linke und Grüne sprechen von Völkerrechtsbruch; CDU-Außenpolitiker Hardt sieht die US-Sorge vor kubanischen Kampfdrohnen als ernst zu nehmend. Die AfD kritisierte die „moralische Kommentierung“ anderer Parteien. Auch Brasilien, Kanada und Mexiko riefen zur Zurückhaltung auf.",
+      "warum_wichtig": "Die Haltung zu einem Militärschlag des wichtigsten Verbündeten ist ein Test für Europas und Berlins außenpolitische Linie.",
+      "quellen": [
+        {
+          "titel": "Reaktionen auf den US-Angriff auf Kuba",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/kuba-usa-angriff-trump-reaktionen-spd-linke-parteien-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        },
+        {
+          "titel": "Liveblog: USA greifen Kuba an",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Beide Quellen stammen von ZDFheute; die EU-Erklärung ist dort nur über den Liveblog belegt (Zeitangabe 00:18 Uhr, 29.12.), eine Zweitquelle war nicht abrufbar (tagesschau.de nicht erreichbar).",
+      "vertiefung": {
+        "text": "Außenpolitik der EU braucht bei Erklärungen im Namen aller Mitgliedstaaten Einstimmigkeit; die Slowakei trug den Text nicht mit, daher ist er laut Kallas von 26 Staaten getragen.",
+        "links": [
+          {
+            "titel": "Reaktionen auf den US-Angriff auf Kuba",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/kuba-usa-angriff-trump-reaktionen-spd-linke-parteien-100.html",
+            "datum": "2026-12-28",
+            "primaer": false
+          },
+          {
+            "titel": "Liveblog: USA greifen Kuba an",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
+            "datum": "2026-12-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Wie haben EU, Bundesregierung und die Bundestagsparteien auf den US-Militärschlag gegen Kuba vom 28.12.2026 reagiert, und welche völkerrechtlichen Argumente werden genannt?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-29-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Rüstungsexporte 2026: Genehmigungen von 20,7 Mrd. Euro – neuer Rekord",
+      "kurz": "Die Bundesregierung hat 2026 bis zum 3. Dezember Rüstungsexporte für 20,71 Mrd. Euro genehmigt, rund 55 % mehr als der bisherige Höchstwert von 13,4 Mrd. Euro (2024). Größter Empfänger ist die Ukraine mit 6,23 Mrd. Euro.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-28",
+      "stand": "2026-12-29T06:00:00+01:00",
+      "hintergrund": "Die vorläufigen Zahlen stammen aus der Antwort des Wirtschaftsministeriums auf eine Anfrage des Linken-Abgeordneten Thoden und liegen der dpa vor. 82 % des Genehmigungswerts gingen an EU- und Nato-Staaten, gleichgestellte Länder und die Ukraine. Es folgen USA (1,60 Mrd.), Niederlande (1,33), Tschechien (1,23), Litauen (1,22) und Israel (976 Mio.), das erstmals seit Jahren wieder unter den Top Ten ist. Die Linke fordert ein Ende aller Rüstungsexporte, SPD-Außenpolitiker Stegner kritisiert den starken Anstieg.",
+      "warum_wichtig": "Genehmigungen zeigen, wie stark Deutschland Verbündete und die Ukraine ausrüstet – und sind politisch umstritten.",
+      "quellen": [
+        {
+          "titel": "Rüstungsexporte: Rekordwert über 20 Milliarden Euro",
+          "medium": "ZDFheute (dpa)",
+          "url": "https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute/dpa); die Ministeriumszahlen selbst waren nicht abrufbar. Eine Suche fand nur Halbjahreswerte des Ministeriums (rund 13,87 Mrd. Euro für das 1. Halbjahr 2026), keine Bestätigung des Jahreswerts. Genehmigungswert ist nicht der tatsächliche Export.",
+      "vertiefung": {
+        "text": "Der Genehmigungswert misst erteilte Genehmigungen, nicht tatsächlich ausgelieferte Güter. Merz hatte im August 2025 einen teilweisen Exportstopp für Israel verhängt und ihn nach rund dreieinhalb Monaten aufgehoben.",
+        "links": [
+          {
+            "titel": "Rüstungsexporte: Rekordwert über 20 Milliarden Euro",
+            "medium": "ZDFheute (dpa)",
+            "url": "https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html",
+            "datum": "2026-12-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die Bundesregierung hat 2026 laut dpa/ZDFheute Rüstungsexporte für 20,71 Mrd. Euro genehmigt, ein Rekord. Was bedeutet der Genehmigungswert, wer sind die Hauptempfänger und welche Kritik gibt es?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-29-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "IW-Verbandsumfrage: Mehr Produktion erwartet, aber Stellenabbau in 28 Verbänden",
+      "kurz": "Laut IW-Jahresendumfrage unter 50 Branchenverbänden erwarten 24 für 2027 mehr Produktion, 9 einen Rückgang. Nur 5 Verbände rechnen mit mehr Beschäftigung, 28 mit Stellenabbau (Vorjahr: 22).",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-28",
+      "stand": "2026-12-29T06:00:00+01:00",
+      "hintergrund": "Bei den Investitionen (48 Verbände) planen 7 mehr, 25 gleich viel und 16 weniger. Mehr Jobs erwarten Bauindustrie, Energie- und Wasserwirtschaft, Schiffbau sowie Sparkassen und Volksbanken. Die Wirtschaftsweisen erwarten laut Gutachten vom 11.11.2026 für 2026 ein Wachstum von 1,3 %, für 2027 von 1 %. Die Inflation dürfte wegen höherer Energiepreise vorerst erhöht bleiben. IW-Direktor Hüther: „Wachstum auf Pump ist aber keine nachhaltige Wirtschaftsstrategie.“",
+      "warum_wichtig": "Die Umfrage zeigt: Die Konjunktur soll leicht anziehen, der Arbeitsmarkt aber nicht.",
+      "quellen": [
+        {
+          "titel": "Wirtschaft geht zuversichtlich in das neue Jahr",
+          "medium": "ZDFheute (dpa)",
+          "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute/dpa); die IW-Veröffentlichung selbst wurde nicht gefunden. Eine IW-Studie aus dem Herbst 2026 zeigt ähnliche Zurückhaltung bei Unternehmen, ist aber eine andere Umfrage.",
+      "vertiefung": {
+        "text": "Das Institut der deutschen Wirtschaft befragt jährlich zum Jahreswechsel große Branchenverbände. Die Antworten spiegeln Erwartungen der Verbände, keine Prognose des Instituts.",
+        "links": [
+          {
+            "titel": "Wirtschaft geht zuversichtlich in das neue Jahr",
+            "medium": "ZDFheute (dpa)",
+            "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html",
+            "datum": "2026-12-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die IW-Jahresendumfrage unter 50 Branchenverbänden (dpa/ZDFheute, 28.12.2026) erwartet für 2027 mehr Produktion, aber mehr Stellenabbau. Wie ist die Lage der deutschen Wirtschaft zum Jahreswechsel und wie passen Wachstumsprognosen von rund 1 % dazu?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-29-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Google DeepMind sperrt Gemini für das Brechen gängiger Verschlüsselung",
+      "kurz": "Google DeepMind kündigte am 27.12.2026 Schutzmechanismen an, die Gemini daran hindern sollen, weit verbreitete Kryptografie zu brechen; die Nutzungsrichtlinie wird präzisiert. Defensive Arbeit wie die Migration auf Post-Quanten-Verfahren bleibt erlaubt.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-27",
+      "stand": "2026-12-29T06:00:00+01:00",
+      "hintergrund": "Anlass ist ein Hinweis von NSA, CISA und ONCD vom 2. Dezember, der eine schnellere Umstellung auf Post-Quanten-Verschlüsselung fordert. Die Schutzmechanismen werden auf die neuesten Modelle (derzeit Carbon und Neon) ausgerollt. Ausgenommen bleiben Lehrbuchwissen, Beweisprüfung und formale Verifikation. Google räumt ein, dass die Filter gelegentlich unnötig ablehnen können. Anthropic (seit 8.12.) und OpenAI (seit 17.12.) haben laut PostQuantum.com bereits ähnliche Verbote.",
+      "warum_wichtig": "KI-Labore beschränken erstmals gemeinsam eine Fähigkeit, die Verschlüsselung gefährden könnte – mit Folgen für Sicherheitsforschung.",
+      "quellen": [
+        {
+          "titel": "Dedicated cryptanalysis safeguards for Gemini",
+          "medium": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "datum": "2026-12-27",
+          "primaer": true
+        },
+        {
+          "titel": "AI cryptanalysis restrictions and the NSA",
+          "medium": "PostQuantum.com",
+          "url": "https://postquantum.com/quantum-policy/ai-cryptanalysis-restrictions-nsa/",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Hauptbeleg ist der Blogbeitrag von Google DeepMind (Primärquelle, Ankündigung). PostQuantum.com (Klasse B) ergänzt Anthropic/OpenAI-Verbote und merkt an, dass Googles bisherige Richtlinie keine Kryptografie-Regel enthält (Änderung angekündigt, nicht belegt umgesetzt). Keine unabhängige Prüfung der Wirksamkeit.",
+      "vertiefung": {
+        "text": "Post-Quanten-Kryptografie soll Verfahren ersetzen, die künftige Quantencomputer brechen könnten. KI-Labore fürchten zusätzlich, dass Modelle neue mathematische Angriffe finden.",
+        "links": [
+          {
+            "titel": "Dedicated cryptanalysis safeguards for Gemini",
+            "medium": "Google DeepMind",
+            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+            "datum": "2026-12-27",
+            "primaer": true
+          },
+          {
+            "titel": "AI cryptanalysis restrictions and the NSA",
+            "medium": "PostQuantum.com",
+            "url": "https://postquantum.com/quantum-policy/ai-cryptanalysis-restrictions-nsa/",
+            "datum": "2026-12-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Google DeepMind hat am 27.12.2026 Schutzmechanismen gegen Kryptoanalyse in Gemini angekündigt. Welche Ausnahmen gelten, wie unterscheiden sich die Regeln von Anthropic und OpenAI, und warum fordern NSA und CISA eine schnellere Post-Quanten-Umstellung?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2026-12-29-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Premiere der Frauen-Vierschanzentournee: Kvandal gewinnt in Oberstdorf",
+      "kurz": "Eirin Maria Kvandal (Norwegen) gewann am 28.12.2026 das erste Tournee-Springen der Frauen in Oberstdorf vor Nika Prevc und Nozomi Maruyama. Beste Deutsche wurde Selina Freitag als Fünfte.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-28",
+      "stand": "2026-12-29T06:00:00+01:00",
+      "hintergrund": "Es ist die erste Vierschanzentournee der Frauen überhaupt, sie läuft in Oberstdorf, Garmisch-Partenkirchen, Innsbruck und Bischofshofen jeweils einen Tag vor den Männern. Rund 15.000 Fans sahen den Wettkampf trotz Regens. Anna-Fay Scharfenberg wurde 12., Luisa Görlich 17., Agnes Reisch 20. Der Gesamtsieg bringt 30.000 Euro, bei den Männern 100.000 Euro.",
+      "warum_wichtig": "Nach Jahren der Zweischanzentournee ist die Tournee erstmals gleichberechtigt im Format, nicht im Preisgeld.",
+      "quellen": [
+        {
+          "titel": "Vierschanzentournee der Frauen: Kvandal gewinnt Premiere in Oberstdorf",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-oberstdorf-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); Punkte und Weiten nannte der Artikel nicht. Eine Zweitquelle war über die Suche nicht auffindbar.",
+      "vertiefung": {
+        "text": "Zuvor gab es für Frauen nur die Zweischanzentournee (Oberstdorf und Garmisch). Das Preisgeld-Gefälle (30.000 gegenüber 100.000 Euro) bleibt Thema.",
+        "links": [
+          {
+            "titel": "Vierschanzentournee der Frauen: Kvandal gewinnt Premiere in Oberstdorf",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-oberstdorf-100.html",
+            "datum": "2026-12-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die erste Vierschanzentournee der Frauen begann am 28.12.2026 in Oberstdorf mit einem Sieg von Eirin Maria Kvandal. Wie ist der Modus, wer sind die Favoritinnen und wie schlagen sich die deutschen Springerinnen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-29-fact-1",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "28 Branchenverbände planen Stellenabbau",
+      "text": "In der IW-Jahresendumfrage rechnen 28 von 50 Verbänden mit Stellenabbau 2027, im Vorjahr waren es 22 (Stand 28.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Wirtschaft geht zuversichtlich in das neue Jahr",
+          "medium": "ZDFheute (dpa)",
+          "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-fact-2",
+      "art": "aktuell",
+      "thema": "KI & Sicherheit",
+      "titel": "Gemini-Schutz gilt für die Modelle Carbon und Neon",
+      "text": "Google DeepMind rollt die Krypto-Schutzmechanismen auf die neuesten Gemini-Modelle aus, derzeit Carbon und Neon; Ausnahmen gelten für Verteidiger, Forschung und Bildung (Stand 27.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Dedicated cryptanalysis safeguards for Gemini",
+          "medium": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "datum": "2026-12-27",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-fact-3",
+      "art": "zeitlos",
+      "thema": "Geschichte",
+      "titel": "Schweinebucht 1961: 1.300 Exilkubaner, 72 Stunden",
+      "text": "Die Schweinebucht-Invasion 1961 umfasste rund 1.300 Exilkubaner und wurde innerhalb von 72 Stunden niedergeschlagen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Was über den US-Militärschlag gegen Kuba bekannt ist",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-29-extra-1",
+      "art": "aktuell",
+      "thema": "Rüstung",
+      "titel": "Rekordgenehmigungen liegen 55 % über 2024",
+      "text": "Der bisherige Höchstwert lag bei 13,4 Mrd. Euro (2024); 2025 waren es 13,3 Mrd. Euro, 2026 bis 3. Dezember 20,71 Mrd. Euro.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Rüstungsexporte: Rekordwert über 20 Milliarden Euro",
+          "medium": "ZDFheute (dpa)",
+          "url": "https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-extra-2",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Frauen-Tournee: 30.000 Euro für den Gesamtsieg",
+      "text": "Der Gesamtsieg der ersten Frauen-Vierschanzentournee bringt 30.000 Euro, bei den Männern sind es 100.000 Euro (Stand 28.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Vierschanzentournee der Frauen: Kvandal gewinnt Premiere in Oberstdorf",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-oberstdorf-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-extra-3",
+      "art": "aktuell",
+      "thema": "Konjunktur",
+      "titel": "Wirtschaftsweise: 1,3 % für 2026, 1 % für 2027",
+      "text": "Der Sachverständigenrat erwartet laut Gutachten vom 11.11.2026 ein Wachstum von 1,3 % in 2026 und 1 % in 2027.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Wirtschaft geht zuversichtlich in das neue Jahr",
+          "medium": "ZDFheute (dpa)",
+          "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-extra-4",
+      "art": "aktuell",
+      "thema": "Rüstung",
+      "titel": "82 % der Genehmigungswerte gingen an Verbündete",
+      "text": "82 % des Genehmigungswerts 2026 entfielen auf EU- und Nato-Staaten, gleichgestellte Länder und die Ukraine; Israel (976 Mio. Euro) ist erstmals seit Jahren wieder unter den Top Ten.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Rüstungsexporte: Rekordwert über 20 Milliarden Euro",
+          "medium": "ZDFheute (dpa)",
+          "url": "https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-extra-5",
+      "art": "zeitlos",
+      "thema": "Geografie",
+      "titel": "Kuba: 9,4 Millionen Einwohner, 140 km bis Florida",
+      "text": "Kuba hat rund 9,4 Millionen Einwohner; Florida liegt nur etwa 140 Kilometer entfernt.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Was über den US-Militärschlag gegen Kuba bekannt ist",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-kryptoanalyse",
+    "wort": "Kryptoanalyse",
+    "erklaerung": "Die Kunst, eine Verschlüsselung zu knacken, ohne den Schlüssel zu kennen. Sicherheitsforscher nutzen sie, um Schwächen zu finden; Angreifer, um Daten zu lesen.",
+    "meldung_id": "2026-12-29-ki_tech-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Dedicated cryptanalysis safeguards for Gemini",
+        "medium": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+        "datum": "2026-12-27",
+        "primaer": true
+      }
+    ]
+  }
+}

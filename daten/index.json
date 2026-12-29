@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-28T04:34:47.630Z",
+  "aktualisiert": "2026-12-29T04:35:25.962Z",
   "tage": [
+    {
+      "datum": "2026-12-29",
+      "datei": "2026-12-29.json",
+      "meldungen": 6,
+      "schlagzeile": "USA greifen Militäranlage in Havanna an – Kuba bricht Beziehungen ab",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-28",
       "datei": "2026-12-28.json",
