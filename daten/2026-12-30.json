@@ -1,0 +1,641 @@
+{
+  "version": 2,
+  "datum": "2026-12-30",
+  "erstellt_um": "2026-12-30T05:35:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "laeuft_noch": true,
+      "stand": "2026-12-30T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": [
+        {
+          "seite": "USA (UN-Botschafter Waltz, Trump-Regierung)",
+          "position": "Der Angriff sei gerechtfertigt, Trump habe seine Pflicht erfüllt, Todesopfer seien vermieden worden. (ZDFheute, 29.12.2026)"
+        },
+        {
+          "seite": "Kuba, Russland und China",
+          "position": "Kuba wirft den USA Lügen vor; Russlands UN-Botschafter Nebensja: „Es gibt und kann keine Rechtfertigung dafür geben“; Chinas Außenminister Wang Yi verurteilt „willkürliche Gewaltanwendung“. (ZDFheute, 29.12.2026)"
+        }
+      ],
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-30-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "UN-Sicherheitsrat zu Kuba: Guterres nennt US-Angriff völkerrechtswidrig",
+      "kurz": "Im UN-Sicherheitsrat hat Generalsekretär Guterres die US-Angriffe auf Kuba als Verstoß gegen das Völkerrecht bezeichnet. Die USA verteidigen den Schlag, Russland und China verurteilen ihn; Experten bezweifeln die Drohnen-Begründung.",
+      "status": "umstritten",
+      "ereignis_datum": "2026-12-29",
+      "hintergrund": "Die Dringlichkeitssitzung in New York hatten Kuba, Russland und China beantragt, sie fand am 29.12.2026 statt. Guterres rief alle Seiten zur Zurückhaltung auf und sagte laut UN News, „the force of law must prevail over the law of force“. Der US-Vertreter Mike Waltz verteidigte den Angriff vom 28.12.; Kolumbien stellte sich hinter Washington. Laut ZDFheute-Faktencheck sagten zwei US-Regierungsvertreter Reuters, die kubanische Drohnentechnik sei veraltet; mehrere Experten halten die gezeigten Drohnen für klein und kaum reichweitenstark. Der designierte Vorsitzende des Auswärtigen Ausschusses im Senat, Chris Coons, lud Außenminister Rubio für den 27. Januar zu einer Anhörung ein.",
+      "warum_wichtig": "Der Streit entscheidet mit darüber, ob der US-Schlag international als Selbstverteidigung oder als Völkerrechtsbruch gilt – und ob es zu Gesprächen (Panama bot sich als Ort an) oder zu weiterer Eskalation kommt.",
+      "quellen": [
+        {
+          "titel": "Angriff gegen Kuba: Guterres wirft USA Völkerrechtsbruch vor",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        },
+        {
+          "titel": "Security Council LIVE: US attack on Cuba",
+          "medium": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169085",
+          "datum": "2026-12-29",
+          "primaer": true
+        },
+        {
+          "titel": "Experten zerlegen Trumps Begründung für Angriff auf Kuba",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/faktencheck-trump-kuba-drohnen-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Sitzung und Guterres-Zitat durch ZDFheute und UN News belegt; UN News lag nur als Kurzfassung vor. Die Einschätzung der Drohnen stammt aus ZDFheute (mit Verweis auf Reuters und Experten); Reuters selbst war nicht abrufbar. tagesschau.de war nicht erreichbar.",
+      "vertiefung": {
+        "text": "Am 28.12.2026 griffen die USA laut Trump eine Militäranlage und Werft im Hafen von Havanna an; Kuba bestreitet das Drohnenprogramm und brach die diplomatischen Beziehungen ab. Für Guterres war es voraussichtlich der letzte Auftritt vor dem Sicherheitsrat, seine Amtszeit endet am Donnerstag (31.12.).",
+        "links": [
+          {
+            "titel": "Angriff gegen Kuba: Guterres wirft USA Völkerrechtsbruch vor",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html",
+            "datum": "2026-12-29",
+            "primaer": false
+          },
+          {
+            "titel": "Experten zerlegen Trumps Begründung für Angriff auf Kuba",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/faktencheck-trump-kuba-drohnen-100.html",
+            "datum": "2026-12-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der UN-Sicherheitsrat hat am 29.12.2026 über den US-Militärschlag gegen Kuba beraten, Generalsekretär Guterres sprach von einem Verstoß gegen das Völkerrecht. Welche Positionen vertreten die USA, Kuba, Russland und China, und was sagen Experten zur US-Begründung mit kubanischen Drohnen?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "stand": "2026-12-30T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-30-welt-02",
+      "bereich": "welt",
+      "schlagzeile": "Putin entschuldigt sich bei Finnland für russische Rakete im Luftraum",
+      "kurz": "Putin hat Finnlands Präsident Stubb angerufen und den Raketen-Vorfall vom 23.12. mit einem technischen Defekt erklärt. Stubb zufolge entschuldigte sich Putin; finnische Ermittler prüfen weiter, ob der Eintritt absichtlich war.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-28",
+      "hintergrund": "Finnlands Luftwaffe schoss am 23.12. bei Havukkamäki in Zentralfinnland eine russische Rakete vom Typ Ch-101 ab, nahe einem Munitionsdepot. Es ist der erste bekannte Abschuss einer solchen russischen Rakete durch ein Nato-Land seit Beginn des Ukraine-Kriegs. Stubbs Büro bestätigte den rund 45-minütigen Anruf am Montag (28.12.). Putin versprach laut Stubb, alles zu tun, damit sich solche Vorfälle nicht wiederholen. Die finnische Grenzschutzbehörde wollte am Dienstag (29.12.) ihre russischen Partner treffen.",
+      "warum_wichtig": "Ein Nato-Staat hat erstmals eine russische Marschflugkörper-Rakete abgeschossen; die Reaktion Moskaus zeigt, wie beide Seiten eine Eskalation vermeiden wollen.",
+      "quellen": [
+        {
+          "titel": "Putin entschuldigt sich nach Raketen-Vorfall in Finnland",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-putin-stubb-ukraine-krieg-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        },
+        {
+          "titel": "Putin tells Stubb missile entered Finland due to technical fault",
+          "medium": "Yle",
+          "url": "https://yle.fi/a/74-20264274",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Der technische Defekt ist Putins Darstellung (laut Stubb), nicht unabhängig geprüft. Yle lag nur als Kurzmeldung (Überschrift und Teaser) vor.",
+      "vertiefung": {
+        "text": "Ähnliche russische Raketen stürzten laut ZDFheute 2026 mindestens zweimal in Polen ab, im Juli und im November. Finnische Ermittler behandeln den Vorfall als Straftat.",
+        "links": [
+          {
+            "titel": "Putin entschuldigt sich nach Raketen-Vorfall in Finnland",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-putin-stubb-ukraine-krieg-100.html",
+            "datum": "2026-12-29",
+            "primaer": false
+          },
+          {
+            "titel": "Putin tells Stubb missile entered Finland due to technical fault",
+            "medium": "Yle",
+            "url": "https://yle.fi/a/74-20264274",
+            "datum": "2026-12-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Finnland hat am 23.12.2026 eine russische Ch-101-Rakete abgeschossen, und Putin hat sich am 28.12. bei Präsident Stubb telefonisch entschuldigt. Was ist über den Vorfall, Putins Erklärung vom technischen Defekt und die laufenden finnischen Ermittlungen bekannt?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "stand": "2026-12-30T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-30-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "SPD will Kanzlerwahl offen abhalten – Union lehnt ab",
+      "kurz": "Die SPD-Fraktion will, dass der Kanzler im Bundestag nicht mehr geheim gewählt wird. Die Union lehnt das ab; eine Änderung der Geschäftsordnung würde laut SPD genügen.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-29",
+      "hintergrund": "Dirk Wiese (SPD, Erster Parlamentarischer Geschäftsführer) sagt, Bürger hätten ein Anrecht zu erfahren, wie ihr Abgeordneter bei Personalentscheidungen stimmt. Das Grundgesetz schreibe keine geheime Wahl vor. Günter Krings (CDU/CSU) nennt die geheime Wahl Ausdruck des freien Mandats; die Linke lehnt den Vorstoß ebenfalls ab. Auslöser ist der Durchfall von Friedrich Merz im ersten Wahlgang am 6. Mai 2025 (310 von 621 Stimmen, nötig waren 316). Bei der Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten in Sachsen-Anhalt blieb unklar, woher zusätzliche Stimmen kamen.",
+      "warum_wichtig": "Es geht um das Verhältnis von freiem Mandat und Transparenz bei der wichtigsten Wahl des Bundestags – und um Streit innerhalb der Koalition.",
+      "quellen": [
+        {
+          "titel": "Geheime Kanzlerwahl abschaffen? Union lehnt SPD-Vorstoß ab",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur eine Quelle (ZDFheute); eine Zweitquelle ließ sich nicht finden. Die Erwägung eines Änderungsantrags gibt ZDFheute laut „Rheinischer Post“ wieder.",
+      "vertiefung": {
+        "text": "Union und SPD haben zusammen 328 Sitze. Die Kanzlerwahl nach Artikel 63 Grundgesetz ist bislang geheim; für eine Änderung genügt laut SPD die Geschäftsordnung des Bundestags.",
+        "links": [
+          {
+            "titel": "Geheime Kanzlerwahl abschaffen? Union lehnt SPD-Vorstoß ab",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html",
+            "datum": "2026-12-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die SPD-Fraktion will die Kanzlerwahl im Bundestag offen oder namentlich statt geheim abhalten, die Union lehnt das ab (Stand 29.12.2026). Welche Argumente nennen beide Seiten, und was sagt das Grundgesetz zur Form der Kanzlerwahl?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "stand": "2026-12-30T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-30-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Naturgefahren 2026: Versicherer erwarten Schäden von rund 4,2 Mrd. Euro",
+      "kurz": "Die versicherten Schäden durch Naturgefahren haben sich 2026 laut GDV auf rund 4,2 Mrd. Euro etwa verdoppelt (2025: rund 2 Mrd.). Hauptursache waren Hagelschäden im Juli und August.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-29",
+      "hintergrund": "Im ersten Halbjahr lagen die Schäden bei rund 950 Mio. Euro, mehr als drei Viertel entfallen aufs zweite Halbjahr. Die Sachversicherer rechnen mit gut 2,7 Mrd. Euro (2025: 1,4 Mrd.), davon über 2 Mrd. durch Sturm und Hagel und rund 700 Mio. durch Starkregen und Überschwemmung. Kfz-Versicherer erwarten etwa 1,5 Mrd. Euro. Trotz des Anstiegs bleibt 2026 laut GDV im Langzeitvergleich unterdurchschnittlich. Die Zahlen sind Schätzungen des Verbands (Stand 29.12.2026).",
+      "warum_wichtig": "Die Zahlen fließen in die Debatte um eine Pflicht zur Elementarschadenversicherung; der GDV rechnet bis 2050 mit einer weiteren Verdopplung der Schäden.",
+      "quellen": [
+        {
+          "titel": "Naturgefahrenbilanz 2026: Versicherer erwarten Schäden von rund 4,2 Milliarden Euro",
+          "medium": "GDV",
+          "url": "https://www.gdv.de/gdv/medien/medieninformationen/naturgefahrenbilanz-2026-versicherer-erwarten-schaeden-von-rund-4-2-milliarden-euro-222978",
+          "datum": "2026-12-29",
+          "primaer": true
+        },
+        {
+          "titel": "Hagel, Sturm, Hochwasser: So teuer war 2026 für Versicherer",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/versicherung-deutschland-unwetter-schaden-bilanz-2026-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die GDV-Seite lag nur als Teaser plus Pressetext-Zusammenfassung vor; ZDFheute bestätigt die Zahlen.",
+      "vertiefung": {
+        "text": "Die Bundesregierung plant eine Pflicht zur Elementarschadenversicherung in der Wohngebäudeversicherung mit Selbstbehalt bis 100.000 Euro in der Mindestdeckung. Der GDV lehnt den hohen Selbstbehalt ab und fordert Prävention und eine staatliche Rückversicherung.",
+        "links": [
+          {
+            "titel": "Naturgefahrenbilanz 2026: Versicherer erwarten Schäden von rund 4,2 Milliarden Euro",
+            "medium": "GDV",
+            "url": "https://www.gdv.de/gdv/medien/medieninformationen/naturgefahrenbilanz-2026-versicherer-erwarten-schaeden-von-rund-4-2-milliarden-euro-222978",
+            "datum": "2026-12-29",
+            "primaer": true
+          },
+          {
+            "titel": "Hagel, Sturm, Hochwasser: So teuer war 2026 für Versicherer",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/versicherung-deutschland-unwetter-schaden-bilanz-2026-100.html",
+            "datum": "2026-12-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der GDV erwartet für 2026 versicherte Naturgefahren-Schäden von rund 4,2 Mrd. Euro. Wie setzen sich die Schäden zusammen, und worum geht es bei der geplanten Pflicht zur Elementarschadenversicherung?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "stand": "2026-12-30T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null,
+      "id": "2026-12-30-wirtschaft-02",
+      "bereich": "wirtschaft",
+      "schlagzeile": "EY: Anthropic und SpaceX erstmals in den Top 10 der wertvollsten Konzerne",
+      "kurz": "Laut EY stieg der Börsenwert der 100 wertvollsten Unternehmen 2026 um 16 % auf 63,2 Bio. US-Dollar. Apple liegt mit 5,0 Bio. vorn; Anthropic (Rang 6) und SpaceX (Rang 7) sind neu in den Top 10, SAP fällt auf Rang 71.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-29",
+      "hintergrund": "Stichtag der EY-Analyse ist der 24.12.2026. Alphabet (3,6 Bio.) und Microsoft (3,5 Bio.) folgen Apple; Nvidia liegt auf Rang 4 nach einem Kursverlust von 25 % in diesem Jahr, Apple legte 25 % zu. Neun der zehn wertvollsten Konzerne sind US-Firmen, einzige Ausnahme ist Saudi Aramco. Von den deutschen Unternehmen sind SAP (Rang 71, 234 Mrd. Dollar, −18 %), Siemens (79) und Allianz (94) in den Top 100; zusammen kommen sie auf 644 Mrd. Dollar (−5 %). Tesla ist nicht mehr unter den Top 10.",
+      "warum_wichtig": "Das Ranking zeigt die Dominanz von US-Tech und KI an den Börsen und die schwache Position deutscher Konzerne.",
+      "quellen": [
+        {
+          "titel": "KI-Boom zementiert die Vormachtstellung der US-Konzerne",
+          "medium": "EY",
+          "url": "https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-marktkapitalisierung-wertvollste-unternehmen-der-welt-2026",
+          "datum": "2026-12-29",
+          "primaer": true
+        },
+        {
+          "titel": "Weltweiter Börsen-Vergleich: Deutsche Konzerne sacken ab",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/boerse-deutsche-konzerne-ranking-weltweit-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Anthropic wird auch in dieser Meldung genannt (Interessenkonflikt: Der Autor ist selbst ein Claude-Modell). Zahlen aus der EY-Pressemitteilung; ZDFheute nennt für einzelne Werte leicht abweichende Rundungen (z. B. SAP 234,5 Mrd.).",
+      "vertiefung": {
+        "text": "Die EY-Analyse misst den Börsenwert (Aktienkurs mal Zahl der Aktien) zum Jahresende. Anthropic und SpaceX kamen 2026 neu an die Börse.",
+        "links": [
+          {
+            "titel": "KI-Boom zementiert die Vormachtstellung der US-Konzerne",
+            "medium": "EY",
+            "url": "https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-marktkapitalisierung-wertvollste-unternehmen-der-welt-2026",
+            "datum": "2026-12-29",
+            "primaer": true
+          },
+          {
+            "titel": "Weltweiter Börsen-Vergleich: Deutsche Konzerne sacken ab",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/unternehmen/boerse-deutsche-konzerne-ranking-weltweit-100.html",
+            "datum": "2026-12-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die EY-Analyse vom 29.12.2026 zeigt: Die 100 wertvollsten Konzerne kommen auf 63,2 Bio. US-Dollar, Anthropic und SpaceX sind neu in den Top 10, SAP fällt auf Rang 71. Was bedeuten diese Zahlen für die Rolle deutscher Unternehmen und die Bewertung von KI-Firmen?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "stand": "2026-12-30T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null,
+      "id": "2026-12-30-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Anthropic stoppt heimlichen Geräte-Datentest in Claude Desktop und entschuldigt sich",
+      "kurz": "Anthropic hat vom 15. bis 27.12. in Claude Desktop einen Betrugs-Test laufen lassen, der Geräte- und Systemdaten erfasste, und ihn nach Kritik abgeschaltet. Betroffen waren weniger als 10 % der Free-, Pro-, Max- und Ultra-Konten; Anthropic löscht die Daten.",
+      "status": "unklar",
+      "ereignis_datum": "2026-12-29",
+      "hintergrund": "Ein Nutzer auf X hatte das Modul („Umber Finch“) öffentlich gemacht. Laut Anthropic wurden unter anderem gehashte Geräte-IDs, Hardware-Seriennummern, Systemeinstellungen, Netzwerktyp (auch VPN/Proxy) und Region erfasst, nicht aber Chats, Dokumente oder Tastatureingaben. Anthropic räumt ein, der Code sei breiter gewesen als nötig; ähnliche Tests auf iOS und Android sind ebenfalls deaktiviert. Offen ist laut heise, ob auch Tastatur- und Mausaktivität erfasst wurde; ein Forscher vermutet das, Anthropics Liste nennt es nicht. Team-, Enterprise- und API-Konten waren nicht betroffen.",
+      "warum_wichtig": "Es geht um Vertrauen und Transparenz bei KI-Apps auf privaten Geräten und darum, welche Daten Anbieter im Namen der Betrugsabwehr erheben.",
+      "quellen": [
+        {
+          "titel": "Removing a fraud prevention test from Claude",
+          "medium": "Anthropic",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "datum": "2026-12-29",
+          "primaer": true
+        },
+        {
+          "titel": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+          "medium": "heise online",
+          "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        },
+        {
+          "titel": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "medium": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Interessenkonflikt: Der Autor dieser Ausgabe ist ein Claude-Modell von Anthropic. Zeitraum, Anteil und Datenarten stammen aus Anthropics eigener Support-Seite (Primärquelle) und decken sich mit heise und The Decoder; Status „unklar“, weil die Frage zu Tastatur-/Mausdaten ungeklärt ist (heise hat bei Anthropic angefragt).",
+      "vertiefung": {
+        "text": "Anthropic begründet den Test mit einer Zunahme von Betrug, etwa mit massenhaft erstellten Fake-Konten, die an gesperrte Nutzer oder in nicht unterstützte Regionen weiterverkauft werden. Der Code wird per Update entfernt (u. a. Stable-Kanal ab Version 20.3155.2).",
+        "links": [
+          {
+            "titel": "Removing a fraud prevention test from Claude",
+            "medium": "Anthropic",
+            "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+            "datum": "2026-12-29",
+            "primaer": true
+          },
+          {
+            "titel": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+            "medium": "heise online",
+            "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html",
+            "datum": "2026-12-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Anthropic hat im Dezember 2026 in Claude Desktop einen Betrugsprävention-Test („Umber Finch“) laufen lassen, der Geräte- und Systemdaten erfasste, und ihn nach Kritik abgeschaltet. Welche Daten wurden erfasst, was ist noch offen, und wie bewerten Datenschützer solche Fingerprinting-Tests?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "stand": "2026-12-30T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-30-ki_tech-02",
+      "bereich": "ki_tech",
+      "schlagzeile": "Google meldet Einbruch: Angreifer kopiert Code zweier Gemini-4-Modelle",
+      "kurz": "Ein Angreifer hat am 24. und 25.12. mit gestohlenen Mitarbeiter-Zugangsdaten Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon aus einer Testumgebung kopiert. Google fand keine Hinweise auf Manipulation oder Zugriff auf Nutzer- oder Trainingsdaten.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-29",
+      "hintergrund": "Google veröffentlichte den Vorfall am 29.12.2026 im eigenen Blog. Der Angreifer drang in eine eigenständige Cloud-Testumgebung ein; Sicherheitsteams sperrten den Zugang. Ob Modellgewichte kopiert wurden, sagt Google nicht – genannt wird nur „Code“. Nicht betroffen seien laut Google weitere, auch unveröffentlichte Modelle. Google arbeitet mit Strafverfolgern zusammen und verweist auf viele Versuche in der Branche, Modelle abzugreifen oder zu „destillieren“.",
+      "warum_wichtig": "Der Vorfall zeigt, wie angreifbar die Entwicklungsumgebungen großer KI-Labore sind und wie wertvoll Modellcode geworden ist.",
+      "quellen": [
+        {
+          "titel": "Unauthorized exfiltration from a testing environment",
+          "medium": "Google (Blog)",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "datum": "2026-12-29",
+          "primaer": true
+        },
+        {
+          "titel": "Hacker steals code from two of Google's Gemini AI models",
+          "medium": "The Decoder",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur Googles eigene Darstellung (Primärquelle); The Decoder gibt sie wieder und ist keine unabhängige Bestätigung. Unabhängige Prüfung fehlt.",
+      "vertiefung": {
+        "text": "Gemini 4 Carbon und Hydrogen erschienen im November 2026. Google nennt als Gegenmaßnahmen automatische Erkennung, Anti-Distillation-Sampling, schnelle Kontosperrung und das Secure AI Framework (SAIF).",
+        "links": [
+          {
+            "titel": "Unauthorized exfiltration from a testing environment",
+            "medium": "Google (Blog)",
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+            "datum": "2026-12-29",
+            "primaer": true
+          },
+          {
+            "titel": "Hacker steals code from two of Google's Gemini AI models",
+            "medium": "The Decoder",
+            "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+            "datum": "2026-12-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Google hat am 29.12.2026 gemeldet, dass ein Angreifer Code der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon aus einer Testumgebung kopiert hat. Was ist über den Vorfall bekannt, was bleibt offen, und welche Risiken entstehen, wenn KI-Modellcode gestohlen wird?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "stand": "2026-12-30T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-30-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Vierschanzentournee: Lindvik gewinnt Auftakt, DSV-Adler so schwach wie nie",
+      "kurz": "Marius Lindvik (Norwegen) hat das erste Springen der 75. Vierschanzentournee in Oberstdorf mit 137 und 135 m gewonnen, vor Domen Prevc und Stephan Embacher. Bester Deutscher war Karl Geiger auf Platz 16 – der schlechteste deutsche Start der Tournee-Geschichte.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-29",
+      "hintergrund": "Hinter Geiger (16.) landeten Andreas Wellinger auf Rang 21 und Philipp Raimund auf Rang 26; Luca Roth (32.) und Pius Paschke (44.) verpassten den zweiten Durchgang. Kein Deutscher kam unter die besten 15. Bundestrainer Andreas Mitter sagte: „Es ist gerade keine einfache Zeit für uns.“ Der letzte deutsche Gesamtsieg war 2002 Sven Hannawald. Weiter geht es mit dem Neujahrsspringen in Garmisch-Partenkirchen.",
+      "warum_wichtig": "Ein deutscher Gesamtsieg rückt schon nach der ersten Station in weite Ferne; die Tournee gilt als wichtigster Wettbewerb im Skispringen.",
+      "quellen": [
+        {
+          "titel": "Lindvik dominiert bei Auftakt der Vierschanzentournee",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-maenner-oberstdorf-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        },
+        {
+          "titel": "DSV-Adler historisch schlecht: „Keine einfache Zeit für uns“",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-maenner-oberstdorf-dsv-debakel-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        },
+        {
+          "titel": "Vierschanzentournee in Oberstdorf: Lindvik holt Auftaktsieg, DSV-Adler historisch schwach",
+          "medium": "Sportschau (ARD)",
+          "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Platzierungen und Weiten aus ZDFheute; Sportschau (ARD) bestätigt Sieger und das schwache deutsche Abschneiden (nur Teaser abrufbar). Platz 4 und 5 sowie Punktestände lagen nicht vor.",
+      "vertiefung": {
+        "text": "Die Tournee besteht aus vier Springen (Oberstdorf, Garmisch-Partenkirchen, Innsbruck, Bischofshofen) und läuft bis 6.1.2027. Vorjahressieger im Gesamtklassement war Domen Prevc.",
+        "links": [
+          {
+            "titel": "Lindvik dominiert bei Auftakt der Vierschanzentournee",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-maenner-oberstdorf-100.html",
+            "datum": "2026-12-29",
+            "primaer": false
+          },
+          {
+            "titel": "DSV-Adler historisch schlecht: „Keine einfache Zeit für uns“",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-maenner-oberstdorf-dsv-debakel-100.html",
+            "datum": "2026-12-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Marius Lindvik hat am 29.12.2026 das Auftaktspringen der 75. Vierschanzentournee in Oberstdorf gewonnen, die deutschen Springer erlebten den schwächsten Start der Tournee-Geschichte. Wie lief das Springen, was sind die Gründe für die deutsche Krise, und wie sind die Chancen bis Bischofshofen?"
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-30-fact-1",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "63,2 Billionen Dollar: Top-100-Börsenwert +16 %",
+      "text": "Die 100 wertvollsten börsennotierten Unternehmen kamen laut EY am 24.12.2026 zusammen auf 63,2 Bio. US-Dollar, 16 % mehr als Ende 2025 und 41 % mehr als Ende 2024.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "KI-Boom zementiert die Vormachtstellung der US-Konzerne",
+          "medium": "EY",
+          "url": "https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-marktkapitalisierung-wertvollste-unternehmen-der-welt-2026",
+          "datum": "2026-12-29",
+          "primaer": true
+        },
+        {
+          "titel": "Weltweiter Börsen-Vergleich: Deutsche Konzerne sacken ab",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/boerse-deutsche-konzerne-ranking-weltweit-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-fact-2",
+      "art": "aktuell",
+      "thema": "KI & Wirtschaft",
+      "titel": "Anthropic: Börsenwert 2,1 Billionen Dollar, Rang 6",
+      "text": "Laut EY steht Anthropic (Börsenneuling 2026) mit rund 2,1 Bio. US-Dollar auf Weltrang 6, knapp vor SpaceX (ebenfalls 2,1 Bio.). Stand: 24.12.2026. Hinweis: Interessenkonflikt, der Autor ist ein Claude-Modell.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "KI-Boom zementiert die Vormachtstellung der US-Konzerne",
+          "medium": "EY",
+          "url": "https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-marktkapitalisierung-wertvollste-unternehmen-der-welt-2026",
+          "datum": "2026-12-29",
+          "primaer": true
+        },
+        {
+          "titel": "Weltweiter Börsen-Vergleich: Deutsche Konzerne sacken ab",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/boerse-deutsche-konzerne-ranking-weltweit-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-fact-3",
+      "art": "zeitlos",
+      "thema": "Politik",
+      "titel": "Merz fiel 2025 im ersten Wahlgang durch",
+      "text": "Am 6. Mai 2025 erhielt Friedrich Merz 310 von 621 Stimmen, nötig waren 316. Noch nie war ein designierter Kanzler im ersten Wahlgang durchgefallen; im zweiten Wahlgang wurde er gewählt.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Geheime Kanzlerwahl abschaffen? Union lehnt SPD-Vorstoß ab",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-30-extra-1",
+      "art": "aktuell",
+      "thema": "Versicherung",
+      "titel": "Naturgefahren: 950 Mio. Euro im ersten Halbjahr 2026",
+      "text": "Im ersten Halbjahr 2026 lagen die versicherten Naturgefahren-Schäden bei rund 950 Mio. Euro; mehr als drei Viertel des Jahresschadens entfallen laut GDV auf das zweite Halbjahr (Stand 29.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Naturgefahrenbilanz 2026: Versicherer erwarten Schäden von rund 4,2 Milliarden Euro",
+          "medium": "GDV",
+          "url": "https://www.gdv.de/gdv/medien/medieninformationen/naturgefahrenbilanz-2026-versicherer-erwarten-schaeden-von-rund-4-2-milliarden-euro-222978",
+          "datum": "2026-12-29",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-extra-2",
+      "art": "aktuell",
+      "thema": "Weltpolitik",
+      "titel": "Putin und Stubb telefonierten rund 45 Minuten",
+      "text": "Das Gespräch zwischen Putin und Finnlands Präsident Stubb dauerte laut Stubb etwa 45 Minuten; Stubbs Büro bestätigte es am Montag, 28.12.2026.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Putin entschuldigt sich nach Raketen-Vorfall in Finnland",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-putin-stubb-ukraine-krieg-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-extra-3",
+      "art": "aktuell",
+      "thema": "US-Politik",
+      "titel": "Rubio soll am 27. Januar im Senat aussagen",
+      "text": "Chris Coons, künftiger Vorsitzender des Auswärtigen Ausschusses im Senat, lud Außenminister Marco Rubio für den 27. Januar 2027 zu einer Anhörung zum Kuba-Angriff ein (Stand 29.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Angriff gegen Kuba: Guterres wirft USA Völkerrechtsbruch vor",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-extra-4",
+      "art": "aktuell",
+      "thema": "Börse",
+      "titel": "Deutsche Top-100-Konzerne: 644 Mrd. Dollar, −5 %",
+      "text": "Drei deutsche Unternehmen (SAP, Siemens, Allianz) gehören laut EY zu den 100 wertvollsten der Welt; zusammen sind sie 644 Mrd. US-Dollar wert, 5 % weniger als ein Jahr zuvor (Stichtag 24.12.2026).",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "KI-Boom zementiert die Vormachtstellung der US-Konzerne",
+          "medium": "EY",
+          "url": "https://www.ey.com/de_de/newsroom/2026/12/ey-analyse-marktkapitalisierung-wertvollste-unternehmen-der-welt-2026",
+          "datum": "2026-12-29",
+          "primaer": true
+        },
+        {
+          "titel": "Weltweiter Börsen-Vergleich: Deutsche Konzerne sacken ab",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/boerse-deutsche-konzerne-ranking-weltweit-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-extra-5",
+      "art": "aktuell",
+      "thema": "Bundestag",
+      "titel": "Union und SPD haben zusammen 328 Sitze",
+      "text": "Union und SPD verfügen im Bundestag gemeinsam über 328 Sitze; für die Kanzlerwahl im ersten Wahlgang sind 316 Stimmen nötig (Stand 29.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Geheime Kanzlerwahl abschaffen? Union lehnt SPD-Vorstoß ab",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/spd-geheime-kanzlerwahl-abschaffen-100.html",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-geraete-fingerabdruck",
+    "wort": "Geräte-Fingerabdruck (Fingerprinting)",
+    "erklaerung": "Dabei sammelt eine Software viele kleine technische Merkmale eines Geräts, etwa Hardware, Systemeinstellungen und Region. Zusammen ergeben sie ein fast einzigartiges Muster, an dem man das Gerät wiedererkennen kann – auch ohne Namen oder Login.",
+    "meldung_id": "2026-12-30-ki_tech-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Removing a fraud prevention test from Claude",
+        "medium": "Anthropic",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "datum": "2026-12-29",
+        "primaer": true
+      },
+      {
+        "titel": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+        "medium": "heise online",
+        "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html",
+        "datum": "2026-12-29",
+        "primaer": false
+      }
+    ]
+  }
+}

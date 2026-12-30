@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-29T04:35:25.962Z",
+  "aktualisiert": "2026-12-30T04:36:04.284Z",
   "tage": [
+    {
+      "datum": "2026-12-30",
+      "datei": "2026-12-30.json",
+      "meldungen": 8,
+      "schlagzeile": "UN-Sicherheitsrat zu Kuba: Guterres nennt US-Angriff völkerrechtswidrig",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-29",
       "datei": "2026-12-29.json",
