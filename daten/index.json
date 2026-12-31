@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "aktualisiert": "2026-12-30T04:36:04.284Z",
+  "aktualisiert": "2026-12-31T04:36:06.685Z",
   "tage": [
+    {
+      "datum": "2026-12-31",
+      "datei": "2026-12-31.json",
+      "meldungen": 7,
+      "schlagzeile": "Silvester-Waffenruhe in der Ukraine begonnen – Gefangenenaustausch läuft",
+      "korrigiert": 0
+    },
     {
       "datum": "2026-12-30",
       "datei": "2026-12-30.json",

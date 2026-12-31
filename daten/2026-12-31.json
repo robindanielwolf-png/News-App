@@ -1,0 +1,540 @@
+{
+  "version": 2,
+  "datum": "2026-12-31",
+  "erstellt_um": "2026-12-31T05:40:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "laeuft_noch": true,
+      "stand": "2026-12-31T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-31-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Silvester-Waffenruhe in der Ukraine begonnen – Gefangenenaustausch läuft",
+      "kurz": "Seit 22 Uhr (MEZ) am 30.12. gilt die zweite von drei 48-stündigen Feuerpausen bis 1.1., 22 Uhr. Zugleich läuft der größte Gefangenenaustausch des Krieges: Am 30.12. kamen je 350 Gefangene frei, weitere je 350 sind für den 31.12. angekündigt.",
+      "status": "unklar",
+      "ereignis_datum": "2026-12-30",
+      "hintergrund": "Die USA vermittelten drei kurze Feuerpausen: Weihnachten, Jahreswechsel und das orthodoxe Weihnachtsfest um den 7. Januar. Russland sagt, die Pause gelte für das gesamte Gebiet der „militärischen Spezialoperation“; Kiews Generalstab erklärt, sie gelte für alle Waffen, das ganze Land und das Schwarze Meer. Kurz vor Beginn griff Russland laut ZDF mit rund 350 Drohnen und 55 Raketen Energie-, Heiz- und Wasserinfrastruktur an; in Kiew waren sieben von zehn Bezirken ohne Strom. Beide Seiten melden zudem Tote durch Angriffe des Gegners, etwa in der Region Kursk. Trump und Putin telefonierten laut Kreml zum achten Mal in diesem Jahr; die letzte formelle Friedensrunde fand im November in Abu Dhabi statt.",
+      "warum_wichtig": "Die Pause zeigt, ob die Feuerpausen halten und ob sich daraus neue Gespräche ergeben – bisher gibt es keine dauerhafte Waffenruhe.",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg: Waffenruhe über Silvester in Kraft",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        },
+        {
+          "titel": "Ukraine-Krieg: Zweite von drei kurzen Feuerpausen beginnt (Blog)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2026-12-31",
+          "primaer": false
+        },
+        {
+          "titel": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+          "medium": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+          "datum": "2026-12-12",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Lage ist im Fluss (Pause läuft, Zahlen zu Angriffen stammen von Behörden der Kriegsparteien und aus ZDFheute). Der Zeitplan der drei Pausen ist zusätzlich durch Al Jazeera (12.12.) belegt; Angriffs- und Austauschzahlen liegen nur in ZDFheute vor. tagesschau.de war nicht erreichbar.",
+      "vertiefung": {
+        "text": "Die Weihnachtspause (24.–26.12.) hielt an der Front nur teilweise; beide Seiten warfen sich Verstöße vor, und kurz nach ihrem Ende griff Russland Kiew an. Der Austausch von insgesamt 3.404 Gefangenen war Mitte Dezember angekündigt worden.",
+        "links": [
+          {
+            "titel": "Ukraine-Krieg: Waffenruhe über Silvester in Kraft",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html",
+            "datum": "2026-12-30",
+            "primaer": false
+          },
+          {
+            "titel": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+            "medium": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+            "datum": "2026-12-12",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Am 30.12.2026 begann in der Ukraine die zweite von drei 48-stündigen Feuerpausen, zugleich läuft ein Gefangenenaustausch von insgesamt 3.404 Menschen. Wie kam es zu den drei Pausen, was gilt laut Russland und Ukraine, und wie verlief die Weihnachtspause?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "stand": "2026-12-31T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": [
+        {
+          "seite": "USA (Trump, Außenminister Rubio)",
+          "position": "Rubio führe „äußerst gute Gespräche“ mit Vertretern Kubas, „täglich, ja stündlich“; die USA wollten laut Rubio keine Herrschaft über Kuba, das Volk solle selbst über seine Führung entscheiden. (ZDFheute, 30.12.2026)"
+        },
+        {
+          "seite": "Kuba (Präsident Díaz-Canel, Vizeaußenminister Fernández de Cossio)",
+          "position": "Es gebe keine Verhandlungen und keinen strukturierten Dialog, nur „Kommunikation“; „Wir führen keinen Dialog unter Druck, Zwang und Einschüchterung“, zugleich sei Kuba grundsätzlich zu einer Verständigung bereit. (ZDFheute, 31.12.2026)"
+        }
+      ],
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-31-welt-02",
+      "bereich": "welt",
+      "schlagzeile": "Kuba: Trump spricht von täglichen Gesprächen, Havanna bestreitet Dialog",
+      "kurz": "Nach dem US-Angriff auf Havanna (28.12.) sagt Trump, Außenminister Rubio führe „täglich, ja stündlich“ Gespräche mit Kuba. Kubas Vizeaußenminister spricht nur von „Kommunikation“, die Bundesregierung sieht den Angriff nicht im Einklang mit dem Völkerrecht.",
+      "status": "umstritten",
+      "ereignis_datum": "2026-12-30",
+      "hintergrund": "Die USA griffen in der Nacht zum 28.12. nach Trumps Angaben eine Militäranlage und eine Marinewerft im Hafen von Havanna an, die zu einem kubanischen Drohnen- und Raketenprogramm gehören sollen. Kuba brach daraufhin die diplomatischen Beziehungen ab. Trump nannte bei seiner Pressekonferenz keine konkrete Forderung und sagte nicht, ob er einen Führungswechsel will. Laut New York Times sprach Rubio mit einem Enkel des früheren Präsidenten Raúl Castro; das Wall Street Journal berichtet, der Schlag könnte bereits fortgeschrittene Gespräche erschwert haben. Am 29.12. tagte auf Antrag Kubas, Russlands und Chinas der UN-Sicherheitsrat.",
+      "warum_wichtig": "Ob es Gespräche gibt oder nur Drohkulisse, entscheidet, ob die Lage deeskaliert; die Bundesregierung hat ihre Kritik zugleich deutlich verschärft.",
+      "quellen": [
+        {
+          "titel": "Kuba bestreitet formellen Dialog mit Washington",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html",
+          "datum": "2026-12-31",
+          "primaer": false
+        },
+        {
+          "titel": "Rubio: „Wollen keine Herrschaft“ über Kuba",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/usa-kuba-rubio-verhandlungen-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        },
+        {
+          "titel": "US-Angriff auf Kuba: Berlin wird deutlicher",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/usa-kuba-angriff-bundesregierung-deutschland-kritik-voelkerrecht-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Alle drei Quellen sind ZDFheute (mit Verweis auf AFP/dpa); NYT- und WSJ-Angaben stammen aus zweiter Hand. Bundesregierung (Vize-Sprecher Hille, 30.12.): Man komme „nicht zu dem Schluss, dass der Militärschlag der Vereinigten Staaten im Einklang mit dem Völkerrecht erfolgt ist“. tagesschau.de war nicht erreichbar.",
+      "vertiefung": {
+        "text": "Der UN-Sicherheitsrat hatte am 29.12. über den Angriff beraten; Generalsekretär Guterres nannte ihn einen Verstoß gegen das Völkerrecht. Auch Frankreichs Präsident Macron stufte ihn als völkerrechtswidrig ein.",
+        "links": [
+          {
+            "titel": "Rubio: „Wollen keine Herrschaft“ über Kuba",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/usa-kuba-rubio-verhandlungen-100.html",
+            "datum": "2026-12-30",
+            "primaer": false
+          },
+          {
+            "titel": "US-Angriff auf Kuba: Berlin wird deutlicher",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/usa-kuba-angriff-bundesregierung-deutschland-kritik-voelkerrecht-100.html",
+            "datum": "2026-12-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Nach dem US-Militärschlag gegen Kuba am 28.12.2026 behauptet Trump tägliche Gespräche zwischen Rubio und Havanna, Kuba bestreitet einen formellen Dialog. Was ist belegt, was sagen die Bundesregierung und die UNO, und welche Optionen gibt es jetzt?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "stand": "2026-12-31T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-31-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Karlsruhe: Eilverfahren im Flughafen-Asylverfahren verletzten Rechtsschutz",
+      "kurz": "Das Bundesverfassungsgericht hat am 30.12. entschieden, dass das Verwaltungsgericht Frankfurt zwei Somalierinnen im Flughafen-Grenzverfahren das Grundrecht auf effektiven Rechtsschutz verwehrt hat. Beide leben inzwischen in Deutschland, ihre Verfahren laufen regulär.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-30",
+      "hintergrund": "Die beiden Frauen waren im Juni und Juli 2026 aus China in Frankfurt gelandet und hatten Asyl beantragt. Das Bundesamt (BAMF) ordnete ein Grenzverfahren am Flughafen an, das seit Sommer 2026 nach der EU-Asylreform (GEAS) möglich ist, lehnte die Anträge als offensichtlich unbegründet ab und setzte eine Wochenfrist zur Ausreise. Das Verwaltungsgericht Frankfurt wies die Eilanträge nach summarischer Prüfung ab; Karlsruhe stoppte die Abschiebungen vorläufig. Laut Karlsruhe prüfte das Gericht nicht mit der nötigen Gewissheit, in einem Fall übernahm es nur die Argumente des BAMF, im anderen war die Begründung rechtlich unhaltbar. Im November reisten beide Frauen nach Deutschland ein; das BAMF nahm seine Ablehnungen zurück.",
+      "warum_wichtig": "Der Beschluss setzt Maßstäbe für Eilrechtsschutz im neuen EU-Grenzverfahren: Wer dort abgelehnt wird, hat Anspruch auf eine echte gerichtliche Prüfung.",
+      "quellen": [
+        {
+          "titel": "Asylverfahren im Flughafen: Karlsruhe gibt Beschwerden statt",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/asylverfahren-flughafen-bundesverfassungsgericht-geas-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Nur ZDFheute lag als lesbare Quelle vor; die Karlsruher Entscheidung selbst (Pressemitteilung/Volltext) war nicht auffindbar. Die Rechtsauffassung der Anwältin Lena Ronte ist ihre Einschätzung. tagesschau.de war nicht erreichbar.",
+      "vertiefung": {
+        "text": "Beide Frauen gaben an, Somalierinnen zu sein; eine ärztliche Untersuchung stellte bei beiden Genitalverstümmelung fest. Sie verbrachten Monate im Transitbereich, der rechtlich als nicht eingereist gilt.",
+        "links": [
+          {
+            "titel": "Asylverfahren im Flughafen: Karlsruhe gibt Beschwerden statt",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/asylverfahren-flughafen-bundesverfassungsgericht-geas-100.html",
+            "datum": "2026-12-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Das Bundesverfassungsgericht hat am 30.12.2026 entschieden, dass das Verwaltungsgericht Frankfurt zwei Somalierinnen im Grenzverfahren am Flughafen nicht ausreichend Rechtsschutz gewährt hat. Wie funktioniert das neue GEAS-Grenzverfahren, und was bedeutet der Beschluss für künftige Eilverfahren?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "stand": "2026-12-31T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-31-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Tankrabatt endet, Spritpreisdeckel startet am 6. Januar – ADAC erwartet +20 Cent",
+      "kurz": "Zum Jahreswechsel laufen Tankrabatt und 12-Uhr-Regel aus; ab 6.1.2027 gilt der Spritpreisdeckel, vorerst bis Ende April. Der ADAC erwartet zu Jahresbeginn rund 20 Cent mehr pro Liter, Branchenverbände 20 bis 30 Cent.",
+      "status": "bestaetigt",
+      "ereignis_datum": "2026-12-30",
+      "hintergrund": "Die Markttransparenzstelle des Kartellamts berechnet werktäglich einen Höchstpreis aus Großhandelspreis, pauschaler Marge (E10 12,2 Cent, Diesel 16,1 Cent) und 19 % Mehrwertsteuer; Autobahntankstellen dürfen bis zu 35 Cent mehr verlangen. Das Gesetz gilt zwölf Monate, die Verordnung zunächst vier Monate bis Ende April 2027; Verstöße können bis zu 100.000 Euro kosten. Laut ADAC war 2026 das teuerste Tankjahr seit Beginn der Aufzeichnungen (E10 im Schnitt 1,99 Euro, Diesel 2,07 Euro), getrieben vom Iran-Krieg und der Sperrung der Straße von Hormus. Tankstellenverbände und die Ökonomin Claudia Kemfert (DIW) kritisieren den Deckel, aus verschiedenen Gründen.",
+      "warum_wichtig": "Autofahrer müssen zum Jahresstart mit höheren Preisen rechnen; der Deckel dämpft nur extreme Preisspitzen und senkt das Niveau nicht dauerhaft.",
+      "quellen": [
+        {
+          "titel": "Gegen missbräuchliche Preisaufschläge (Spritpreisdeckel beschlossen)",
+          "medium": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/spritpreisdeckel-beschlossen-2463468",
+          "datum": "2026-12-18",
+          "primaer": true
+        },
+        {
+          "titel": "Tankrabatt, 12-Uhr-Regel und Spritpreisdeckel: So teuer könnten Diesel und Benzin nach Silvester werden",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Preisprognose (+20 Cent) stammt vom ADAC bzw. Branchenverbänden und ist keine Tatsache. Die Bundesregierungsseite nennt den 6.1.2027 als ersten Geltungstag; der Wegfall des Tankrabatts ist laut ZDFheute und Bundesregierung (Tankrabatt „Ende 2026 ausgelaufen“) übereinstimmend. tagesschau.de war nicht erreichbar.",
+      "vertiefung": {
+        "text": "Der Bundesrat hatte dem Kraftstoffhöchstpreisgesetz am 18.12.2026 zugestimmt. Die Bundesregierung betont, der Deckel sei keine Entlastungsmaßnahme, sondern ein befristeter Markteingriff gegen missbräuchliche Preisaufschläge.",
+        "links": [
+          {
+            "titel": "Gegen missbräuchliche Preisaufschläge (Spritpreisdeckel beschlossen)",
+            "medium": "Bundesregierung",
+            "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/spritpreisdeckel-beschlossen-2463468",
+            "datum": "2026-12-18",
+            "primaer": true
+          },
+          {
+            "titel": "Tankrabatt, 12-Uhr-Regel und Spritpreisdeckel: So teuer könnten Diesel und Benzin nach Silvester werden",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+            "datum": "2026-12-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Ab 6. Januar 2027 gilt in Deutschland der Spritpreisdeckel nach dem Kraftstoffhöchstpreisgesetz, gleichzeitig endet der Tankrabatt. Wie wird der Höchstpreis berechnet, was erwartet der ADAC für die Spritpreise, und welche Kritik gibt es?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "stand": "2026-12-31T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-31-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Google: Angreifer kopierte Code von zwei Gemini-4-Modellen",
+      "kurz": "Laut Google gelangte ein Angreifer am 24./25.12. über kompromittierte Mitarbeiter-Zugangsdaten in eine Testumgebung und kopierte Code von Gemini 4 Hydrogen und Gemini 4 Carbon. Kunden-, Nutzer- und Trainingsdaten seien nicht betroffen.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-29",
+      "hintergrund": "Google veröffentlichte den Vorfall am 29.12. in seinem Blog. Es gebe keine Anzeichen für Manipulation der Modelle oder Beteiligung von Insidern, und keine Hinweise auf betroffene weitere Modelle, auch nicht unveröffentlichte. Offen sind laut Google die Identität des Angreifers, wie die Zugangsdaten erlangt wurden, wie lange der Zugriff dauerte und wie viel Code kopiert wurde. Google arbeitet mit Strafverfolgungsbehörden zusammen und hat den Zugriff gesperrt. Ob Modellgewichte abgeflossen sind, ist nicht belegt.",
+      "warum_wichtig": "Der Vorfall zeigt, dass auch die Entwicklungsumgebungen großer KI-Labore Angriffsziel sind; Code und Methoden könnten Rivalen oder Staaten nützen.",
+      "quellen": [
+        {
+          "titel": "Unauthorized access to a Gemini testing environment",
+          "medium": "Google (The Keyword)",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "datum": "2026-12-29",
+          "primaer": true
+        }
+      ],
+      "hinweis_quellen": "Es liegt nur die Darstellung von Google selbst vor (Primärquelle); eine unabhängige Prüfung gibt es nicht. Berichte von Medien (The Next Web, t3n) lagen nur als Zusammenfassung vor und zählen nicht als Beleg.",
+      "vertiefung": {
+        "text": "Google nennt als allgemeine Schutzmaßnahmen automatische Erkennung, „Anti-Distillation“-Sampling und schnelle Kontosperrungen. Der Vorfall fällt in eine Woche, in der KI-Werte an den Börsen unter Druck standen.",
+        "links": [
+          {
+            "titel": "Unauthorized access to a Gemini testing environment",
+            "medium": "Google (The Keyword)",
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+            "datum": "2026-12-29",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "Google hat am 29.12.2026 einen Vorfall in einer Gemini-Testumgebung gemeldet: Ein Angreifer kopierte Code der Modelle Gemini 4 Hydrogen und Carbon. Was ist bekannt, was ist offen, und welche Risiken entstehen, wenn Code von KI-Modellen abfließt?"
+      }
+    },
+    {
+      "laeuft_noch": true,
+      "stand": "2026-12-31T05:35:00+01:00",
+      "modelle": [
+        "Claude Mythos"
+      ],
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null,
+      "id": "2026-12-31-ki_tech-02",
+      "bereich": "ki_tech",
+      "schlagzeile": "Cyberwelle trifft Banken in Europa – EZB sieht KI-Modell als Treiber",
+      "kurz": "Mehrere Banken in Deutschland, Belgien, den Niederlanden und Malta meldeten zuletzt Angriffe oder Ausfälle. EZB-Aufseherin Tuominen nannte Anthropics Modell Mythos schon am 22.12. einen „Gamechanger“ bei Cyberangriffen; ob die aktuellen Angriffe darauf beruhen, ist nicht belegt.",
+      "status": "unklar",
+      "ereignis_datum": "2026-12-30",
+      "hintergrund": "Laut ZDFheute (30.12.) meldete die Hamburger Hanseatic Bank einen Angriff, bei dem Daten einer begrenzten Zahl von Kunden betroffen waren, ohne finanziellen Schaden. Die Online-Dienste von Degroof Petercam (Belgien) und NIBC (Niederlande) waren am 30.12. den zweiten Tag in Folge nicht erreichbar, Ayvens und BNG sperrten vorsorglich den Zugang, die Bank of Valletta (Malta) nahm den Betrieb nach drei Tagen teilweise wieder auf. In Frankreich wurden Websites der Nationalversammlung gehackt; Premier Lecornu sprach von einer „Welle von Cyberangriffen von beispiellosem Ausmaß“. Das Bundesfinanzministerium sieht keinen Anlass, Sicherheitswarnungen für Banken zu verschärfen. Tuominen sagte im Handelsblatt, Mythos könne Sicherheitslücken schnell ausnutzen, und forderte eine zentrale EU-Behörde.",
+      "warum_wichtig": "Kunden müssen laut EZB häufiger mit Ausfällen rechnen; zugleich ist offen, wie stark KI-Werkzeuge die Angriffe tatsächlich antreiben.",
+      "quellen": [
+        {
+          "titel": "Zahlreiche Cyberattacken auf Banken in Europa",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        },
+        {
+          "titel": "Banken: „Die Zahl der Cyberattacken nimmt zu“ (Interview mit EZB-Aufseherin Tuominen)",
+          "medium": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-die-zahl-der-cyberattacken-nimmt-zu/100274131.html",
+          "datum": "2026-12-22",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die ZDFheute-Meldung nennt weder Anthropic noch ein konkretes KI-Modell, sondern spricht von „KI-gestützten“ Angriffen und Expertenmeinungen. Die Verbindung zu Mythos stammt aus der Aussage der EZB-Aufseherin vom 22.12. Eine Börsenmeldung (finanzen.net) zur EZB-Aussage war nicht abrufbar. Hinweis: Die Meldung betrifft Anthropic, den Hersteller von Claude.",
+      "vertiefung": {
+        "text": "Anthropic stellte Mythos im April 2026 vor; zunächst hatten nur ausgewählte US-Firmen und Behörden Zugang, inzwischen auch einige europäische Banken und die EU-Agentur ENISA. Nach Tuominens Angaben verdoppelte sich die Zahl der gemeldeten Bank-Cybervorfälle von 45 auf 90 (Bericht von t3n zum Handelsblatt-Interview).",
+        "links": [
+          {
+            "titel": "Zahlreiche Cyberattacken auf Banken in Europa",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html",
+            "datum": "2026-12-30",
+            "primaer": false
+          },
+          {
+            "titel": "Banken: „Die Zahl der Cyberattacken nimmt zu“ (Interview mit EZB-Aufseherin Tuominen)",
+            "medium": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-die-zahl-der-cyberattacken-nimmt-zu/100274131.html",
+            "datum": "2026-12-22",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Ende Dezember 2026 meldeten mehrere europäische Banken Cyberangriffe und Ausfälle, die EZB-Aufseherin Tuominen nennt das KI-Modell Claude Mythos von Anthropic einen „Gamechanger“. Was ist über die Angriffe belegt, und wie begründet die EZB die Rolle von KI?"
+      }
+    },
+    {
+      "laeuft_noch": false,
+      "stand": "2026-12-31T05:35:00+01:00",
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null,
+      "id": "2026-12-31-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Darts-WM: Schindler verliert Achtelfinale 3:4 gegen Gilding",
+      "kurz": "Martin Schindler, letzter von neun deutschen Startern, schied am 30.12. in London mit 3:4 gegen Andrew Gilding aus. Gilding trifft im Viertelfinale am 1.1. auf Humphries oder Wattimena.",
+      "status": "eine_quelle",
+      "ereignis_datum": "2026-12-30",
+      "hintergrund": "Schindler (30, Strausberg) hatte in Runde drei Krzysztof Ratajski 4:2 geschlagen und dabei einen Neun-Darter geworfen. Gilding (56, Weltranglisten-28.) stand erstmals im Achtelfinale einer PDC-Weltmeisterschaft und hatte zuvor in fünf Duellen nie gegen Schindler verloren. Den ersten Satz gewann Schindler mit einem Average von 107; Gilding entschied die engen Momente mit hohen Checkouts. Schindler erhält 60.000 Pfund Preisgeld (rund 72.000 Euro).",
+      "warum_wichtig": "Mit Schindlers Aus ist kein deutscher Spieler mehr im Turnier; Gilding könnte mit einem weiteren Sieg in die Top Ten der Weltrangliste aufrücken.",
+      "quellen": [
+        {
+          "titel": "Darts-WM: Schindler scheitert an Angstgegner Gilding",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/darts-wm-achtelfinale-martin-schindler-andrew-gilding-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        },
+        {
+          "titel": "Darts-WM 2027: Nächster Gegner von Martin Schindler steht fest",
+          "medium": "Sport1",
+          "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-naechster-gegner-von-martin-schindler-steht-fest",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Das Endergebnis 3:4 stammt nur aus ZDFheute; Sport1 (28.12.) belegt lediglich die Ansetzung, nicht das Ergebnis. Eine zweite Quelle zum Resultat lag nicht vor.",
+      "vertiefung": {
+        "text": "Schindler sagte, es wäre „verkehrt, es als großen Misserfolg einzuordnen“, das Ziel sei das Achtelfinale gewesen. Die WM endet am 3. Januar 2027.",
+        "links": [
+          {
+            "titel": "Darts-WM: Schindler scheitert an Angstgegner Gilding",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/darts-wm-achtelfinale-martin-schindler-andrew-gilding-100.html",
+            "datum": "2026-12-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Bei der Darts-WM 2026/27 in London schied Martin Schindler am 30.12.2026 im Achtelfinale mit 3:4 gegen Andrew Gilding aus. Wie verlief sein Turnier mit dem Neun-Darter, und wer sind die Favoriten im weiteren Verlauf?"
+      }
+    }
+  ],
+  "facts": [
+    {
+      "id": "2026-12-31-fact-1",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "2026 war das teuerste Tankjahr seit Beginn der ADAC-Aufzeichnungen",
+      "text": "Im Jahresdurchschnitt kostete Super E10 laut ADAC 1,99 Euro und Diesel 2,07 Euro je Liter. Die Tankrabatte kosteten Bund und Länder rund 2,5 Mrd. Euro an Einnahmen (Stand 30.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Tankrabatt, 12-Uhr-Regel und Spritpreisdeckel: So teuer könnten Diesel und Benzin nach Silvester werden",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-fact-2",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Google nennt „Anti-Distillation“-Sampling als KI-Schutz",
+      "text": "Gegen Angriffe auf seine KI-Modelle setzt Google nach eigenen Angaben unter anderem auf automatische Erkennung, „Anti-Distillation“-Sampling und schnelle Kontosperrungen (Blogbeitrag vom 29.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Unauthorized access to a Gemini testing environment",
+          "medium": "Google (The Keyword)",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "datum": "2026-12-29",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-fact-3",
+      "art": "zeitlos",
+      "thema": "Recht",
+      "titel": "Der Transitbereich gilt rechtlich als „nicht eingereist“",
+      "text": "Wer am Flughafen im Transitbereich ein Grenzverfahren durchläuft, gilt amtlich als nicht in Deutschland eingereist, obwohl er sich Monate dort aufhalten kann.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Asylverfahren im Flughafen: Karlsruhe gibt Beschwerden statt",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/asylverfahren-flughafen-bundesverfassungsgericht-geas-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2026-12-31-extra-1",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Spritpreisdeckel: Bußgeld bis 100.000 Euro",
+      "text": "Verstöße gegen den Höchstpreis können laut Bundesregierung mit bis zu 100.000 Euro geahndet werden; die Länder sind für die Sanktionen zuständig.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Gegen missbräuchliche Preisaufschläge (Spritpreisdeckel beschlossen)",
+          "medium": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/spritpreisdeckel-beschlossen-2463468",
+          "datum": "2026-12-18",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-extra-2",
+      "art": "aktuell",
+      "thema": "Ukraine",
+      "titel": "Kiew: 420.000 Haushalte ohne Strom",
+      "text": "Nach einem russischen Angriff mit rund 350 Drohnen und 55 Raketen meldete Präsident Selenskyj mehr als 420.000 Haushalte ohne Strom; sieben der zehn Kiewer Bezirke waren betroffen (Stand 31.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg: Zweite von drei kurzen Feuerpausen beginnt (Blog)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2026-12-31",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-extra-3",
+      "art": "aktuell",
+      "thema": "Cyber",
+      "titel": "Bank of Valletta: drei Tage Ausfall",
+      "text": "Die maltesische Bank of Valletta nahm den Betrieb nach einem dreitägigen Ausfall durch einen mutmaßlichen Cyberangriff teilweise wieder auf (Stand 30.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Zahlreiche Cyberattacken auf Banken in Europa",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/panorama/cyberattacke-hacker-angriffe-europa-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-extra-4",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "27 Millionen Ehrenamtliche in Deutschland",
+      "text": "Bundeskanzler Merz nannte in seiner Neujahrsansprache 27 Millionen Menschen, die sich ehrenamtlich engagieren; die Ansprache wird am 31.12. um 19:15 Uhr im ZDF gezeigt.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Merz: „Lassen wir nicht zu, dass Spaltung unser Land prägt“",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
+          "datum": "2026-12-31",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-extra-5",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Schindler: 60.000 Pfund Preisgeld",
+      "text": "Für das Erreichen des Achtelfinals der Darts-WM erhält Martin Schindler 60.000 Pfund, rund 72.000 Euro.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Darts-WM: Schindler scheitert an Angstgegner Gilding",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/darts-wm-achtelfinale-martin-schindler-andrew-gilding-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-spritpreisdeckel",
+    "wort": "Spritpreisdeckel",
+    "erklaerung": "Der Staat legt jeden Werktag einen Höchstpreis für Benzin und Diesel fest, den Tankstellen nicht überschreiten dürfen. Er soll nur extreme Preisspitzen kappen und senkt das Preisniveau nicht dauerhaft.",
+    "meldung_id": "2026-12-31-wirtschaft-01",
+    "status": "bestaetigt",
+    "quellen": [
+      {
+        "titel": "Gegen missbräuchliche Preisaufschläge (Spritpreisdeckel beschlossen)",
+        "medium": "Bundesregierung",
+        "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/spritpreisdeckel-beschlossen-2463468",
+        "datum": "2026-12-18",
+        "primaer": true
+      },
+      {
+        "titel": "Tankrabatt, 12-Uhr-Regel und Spritpreisdeckel: So teuer könnten Diesel und Benzin nach Silvester werden",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+        "datum": "2026-12-30",
+        "primaer": false
+      }
+    ]
+  }
+}
