@@ -1,0 +1,663 @@
+{
+  "version": 2,
+  "datum": "2027-01-01",
+  "erstellt_um": "2027-01-01T05:50:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2027-01-01-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Ukraine: Silvester-Waffenruhe hält weitgehend – größter Gefangenenaustausch abgeschlossen",
+      "kurz": "Die zweite von drei 48-Stunden-Feuerpausen gilt seit 30.12. bis 1.1., 22 Uhr (MEZ), beide Seiten melden aber viele Verstöße. Am 31.12. endete in Belarus die letzte Etappe des größten Gefangenenaustauschs des Krieges: je 350 Gefangene, im Dezember insgesamt 1.702 pro Seite.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-31",
+      "stand": "2027-01-01T04:36:00+01:00",
+      "hintergrund": "Die USA vermittelten drei kurze Feuerpausen (Weihnachten, Jahreswechsel, orthodoxes Weihnachten um den 7. Januar 2027); die dritte steht noch aus. Nach ZDFheute meldet die Ukraine seit Beginn der zweiten Pause mindestens 3.142 Drohnenangriffe, 750 Artillerieschläge und 48 Sturmeinsätze mit drei Toten und elf Verletzten, Russland wirft der Ukraine 420 Verstöße vor; beide Angaben stammen von den Kriegsparteien und sind nicht unabhängig überprüfbar. Bei einem russischen Drohnenangriff auf Charkiw wurde am 31.12. laut ZDFheute ein Kind getötet. Der Austausch von insgesamt 3.404 Gefangenen war im Herbst unter US-Vermittlung in Abu Dhabi vereinbart worden und begann am 15.12. Laut ukrainischen Angaben ist für Januar eine Erweiterung um je 500 Gefangene vereinbart; Russland hat das bisher nicht bestätigt.",
+      "warum_wichtig": "Zeigt, ob die Feuerpausen halten und ob aus dem Gefangenenaustausch weitere Gespräche folgen; eine dauerhafte Waffenruhe gibt es bisher nicht.",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg: Liveblog (Stand 01.01.2027, 04:36 Uhr)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2027-01-01",
+          "primaer": false
+        },
+        {
+          "titel": "Ukraine-Krieg: Waffenruhe über Silvester in Kraft",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        },
+        {
+          "titel": "Gefangenenaustausch zwischen Russland und Ukraine (Beginn 15.12.)",
+          "medium": "ORF.at",
+          "url": "https://orf.at/stories/3451222/",
+          "datum": "2026-12-16",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Lage ist im Fluss. Zeitangaben zum Ende der Pause weichen ab (ZDFheute: 1.1., 22 Uhr; das russische Verteidigungsministerium nannte laut ZDFheute 00:01 Uhr Moskauer Zeit am 2.1.). Verstoß- und Opferzahlen stammen von den Kriegsparteien. Die Zahl von 3.404 Gefangenen und das Ausmaß des Austauschs sind zusätzlich durch ORF.at (16.12.) belegt. tagesschau.de wurde nicht abgerufen.",
+      "vertiefung": {
+        "text": "Der Austausch begann am 15.12. am belarussischen Grenzübergang Nowaja Guta; die US-Gesandten Witkoff und Kushner nannten ihn einen Durchbruch der US-geführten Friedensbemühungen. Die erste Feuerpause über Weihnachten hielt an der Front nur teilweise. Laut ZDFheute glauben 69 % der Befragten in Deutschland, dass der Krieg mindestens bis Ende 2027 andauert (YouGov für dpa).",
+        "links": [
+          {
+            "titel": "Ukraine-Krieg: Liveblog (Stand 01.01.2027, 04:36 Uhr)",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+            "datum": "2027-01-01",
+            "primaer": false
+          },
+          {
+            "titel": "Ukraine-Krieg: Waffenruhe über Silvester in Kraft",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html",
+            "datum": "2026-12-30",
+            "primaer": false
+          },
+          {
+            "titel": "Gefangenenaustausch zwischen Russland und Ukraine (Beginn 15.12.)",
+            "medium": "ORF.at",
+            "url": "https://orf.at/stories/3451222/",
+            "datum": "2026-12-16",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Am 31.12.2026 ging in Belarus der größte Gefangenenaustausch zwischen Russland und der Ukraine zu Ende (insgesamt 3.404 Gefangene), während die zweite von drei 48-stündigen Feuerpausen lief. Wie kam es zu dieser Abfolge von Feuerpausen und Austauschen, welche Rolle spielen die USA, und wie ist der Stand der Verstoßvorwürfe beider Seiten einzuordnen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2027-01-01-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "EU-Verbot für russisches Flüssigerdgas (LNG) gilt seit 1. Januar",
+      "kurz": "Seit Jahresbeginn darf kein LNG aus Russland mehr in die EU eingeführt werden, auch nicht mehr aus langfristigen Altverträgen. Das Bundeswirtschaftsministerium sieht die deutsche Versorgungssicherheit nicht gefährdet.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2027-01-01",
+      "stand": "2027-01-01T05:30:00+01:00",
+      "hintergrund": "Die EU-Verordnung zum Ausstieg aus russischem Gas hat der Rat am 26.01.2026 endgültig beschlossen: LNG-Importe enden Anfang 2027, Pipelinegas folgt ab Herbst 2027. Bei einem erklärten Notstand kann die Kommission das Verbot für bis zu vier Wochen aussetzen. Russisches Öl ist nicht Teil der Verordnung; dafür plant die Kommission einen eigenen Vorschlag. Nach Angaben der EU-Kommission (laut Berliner Zeitung, die sich auf die Financial Times beruft) kamen von Januar bis November 2026 rund 17 Mrd. Kubikmeter russisches LNG in die EU, etwa 15 % der LNG-Importe. Der bundeseigene Gashändler Sefe hat angekündigt, ab Januar kein Yamal-LNG mehr abzunehmen; TotalEnergies will weiter Yamal-LNG beziehen und außerhalb der EU verkaufen.",
+      "warum_wichtig": "Russland fällt damit als LNG-Lieferant der EU weg; die Mengen müssen anderweitig beschafft werden, während der Winter läuft.",
+      "quellen": [
+        {
+          "titel": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+          "medium": "Rat der EU / EEAS",
+          "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en",
+          "datum": "2026-01-26",
+          "primaer": true
+        },
+        {
+          "titel": "Ukraine-Krieg: Liveblog (Stand 01.01.2027, 04:36 Uhr)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2027-01-01",
+          "primaer": false
+        },
+        {
+          "titel": "Russlands LNG ab Januar verboten: Berlins Sefe lässt Yamal-Gas liegen, TotalEnergies verkauft weiter",
+          "medium": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/russlands-lng-ab-januar-verboten-berlins-sefe-laesst-yamal-gas-liegen-totalenergies-verkauft-weiter-10739776",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Das Datum des Inkrafttretens der Altvertrags-Regel („ab 1. Januar 2027“) stützt sich auf ZDFheute (Liveblog, 01.01.2027) und Berliner Zeitung (28.12.2026); die Ratsmitteilung nennt nur „Anfang 2027“. Die Mengenangabe (17 Mrd. m³, 15 %) stammt aus einer Sekundärquelle (Klasse B) und ist nicht in der Kurzmeldung verwendet.",
+      "vertiefung": {
+        "text": "Die Verordnung wirkt unmittelbar in allen EU-Staaten und ist anders als Sanktionen nicht an halbjährliche einstimmige Verlängerungen gebunden. Unternehmen mussten bestehende Verträge melden, die Staaten nationale Diversifizierungspläne vorlegen.",
+        "links": [
+          {
+            "titel": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+            "medium": "Rat der EU / EEAS",
+            "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en",
+            "datum": "2026-01-26",
+            "primaer": true
+          },
+          {
+            "titel": "Russlands LNG ab Januar verboten: Berlins Sefe lässt Yamal-Gas liegen, TotalEnergies verkauft weiter",
+            "medium": "Berliner Zeitung",
+            "url": "https://www.berliner-zeitung.de/article/russlands-lng-ab-januar-verboten-berlins-sefe-laesst-yamal-gas-liegen-totalenergies-verkauft-weiter-10739776",
+            "datum": "2026-12-28",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Seit 1. Januar 2027 gilt in der EU das Importverbot für russisches LNG (Flüssigerdgas), auch für Altverträge. Was regelt die EU-Verordnung genau (LNG, Pipelinegas, Notfallklausel), wie hoch war der russische Anteil an den LNG-Importen, und was bedeutet das für Gaspreise und Versorgungssicherheit in Deutschland?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2027-01-01-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Neues Jahr, neue Regeln: Mindestlohn 14,60 Euro, Deutschlandticket 66,80 Euro",
+      "kurz": "Zum 1. Januar 2027 steigt der Mindestlohn von 13,90 auf 14,60 Euro, die Minijob-Grenze auf 633 Euro und das Deutschlandticket von 63 auf 66,80 Euro. Die Stromsteuer sinkt für alle; der Spritpreisdeckel greift erst ab 6. Januar.",
+      "status": "eine_quelle",
+      "laeuft_noch": false,
+      "ereignis_datum": "2027-01-01",
+      "stand": "2027-01-01T05:30:00+01:00",
+      "hintergrund": "Laut Bundesregierung erhöht sich zudem die Beitragsbemessungsgrenze der Krankenversicherung von 5.812,50 auf 6.375 Euro im Monat. Die Mütterrente III weitet Kindererziehungszeiten für vor 1992 geborene Kinder auf bis zu drei Jahre aus; ausgezahlt wird rückwirkend erst 2028. Die Frühstartrente startet für die Jahrgänge 2020 und 2021 mit 10 Euro monatlich vom Staat. Die Alkoholsteuer steigt bei bestimmten Getränken (außer Bier und Wein) um rund 20 %, die Treibhausgas-Quote von 12 auf 17,5 %. Die 12-Uhr-Regel für Tankstellen entfällt, Höchstpreise für Benzin und Diesel gelten ab 6. Januar.",
+      "warum_wichtig": "Die Änderungen betreffen Löhne, Mobilität, Energiepreise und Vorsorge von Millionen Menschen unmittelbar.",
+      "quellen": [
+        {
+          "titel": "Was ist neu im Januar 2027?",
+          "medium": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+          "datum": "2027-01-01",
+          "primaer": true
+        },
+        {
+          "titel": "Tankrabatt, 12-Uhr-Regel und Spritpreisdeckel: So teuer könnten Diesel und Benzin nach Silvester werden",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+          "datum": "2026-12-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Zahlen stammen aus der Übersicht der Bundesregierung (Primärquelle); eine zweite unabhängige Quelle zu den einzelnen Punkten wurde nicht gelesen, daher nur „eine_quelle“. ZDFheute (30.12.) bestätigt Tankrabatt-Ende und Start des Spritpreisdeckels am 6.1. Die Seite nennt keine Angaben zum Kindergeld.",
+      "vertiefung": {
+        "text": "Der Tankrabatt von knapp 17 Cent je Liter lief zum Jahreswechsel aus; der ADAC erwartete laut ZDFheute rund 20 Cent Aufschlag. Der Spritpreisdeckel ist zunächst bis Ende April befristet.",
+        "links": [
+          {
+            "titel": "Was ist neu im Januar 2027?",
+            "medium": "Bundesregierung",
+            "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+            "datum": "2027-01-01",
+            "primaer": true
+          },
+          {
+            "titel": "Tankrabatt, 12-Uhr-Regel und Spritpreisdeckel: So teuer könnten Diesel und Benzin nach Silvester werden",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+            "datum": "2026-12-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Welche gesetzlichen Änderungen gelten in Deutschland seit dem 1. Januar 2027 (u. a. Mindestlohn 14,60 Euro, Minijob-Grenze 633 Euro, Deutschlandticket 66,80 Euro, Stromsteuer, Mütterrente III, Frühstartrente), und wen betrifft was konkret?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2027-01-01-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Dax beendet 2026 bei 26.585 Punkten – Jahresplus von gut 8,5 Prozent",
+      "kurz": "Der Dax schloss am 30.12. bei 26.585,06 Punkten (+0,35 %) und legte 2026 um rund 8,5 % zu. Größte Gewinner waren Bayer, Deutsche Börse und Symrise, größte Verlierer Rheinmetall, Mercedes-Benz und VW.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-30",
+      "stand": "2026-12-30T15:14:00+01:00",
+      "hintergrund": "Der Jahreshöchststand lag bei 27.001,67 Punkten am 12.11., der Jahresschluss damit rund 1,6 % darunter. Der Handel am letzten Tag war auf die Zeit bis 14 Uhr verkürzt; der erste Handelstag 2027 ist der 4. Januar. Die Deutsche Börse nennt den Iran-Krieg (Ölpreis, Hormus) und Zweifel an der Rentabilität der KI-Investitionen als prägende Themen des Börsenjahres. Der MDax kam laut aktiencheck.de auf ein Plus von 2,9 %. Wachstumsprognosen für 2027 liegen laut derselben Quelle bei 0,9 % (DIW), 1,0 % (Kiel Institut) und 1,3 % (IMK).",
+      "warum_wichtig": "Der Jahresschluss ist der Bezugspunkt für Bilanzen und Anlageentscheidungen; er zeigt, wie stark Krieg, Ölpreis und KI-Skepsis 2026 den Markt geprägt haben.",
+      "quellen": [
+        {
+          "titel": "Dax beendet 2026 mit Jahresplus von 8,5 Prozent",
+          "medium": "Reuters (veröffentlicht über cash.ch)",
+          "url": "https://www.cash.ch/news/top-news/dax-beendet-2026-mit-jahresplus-von-85-prozent-995570",
+          "datum": "2026-12-30",
+          "primaer": false
+        },
+        {
+          "titel": "DAX Jahresschluss 2026: 26.585 Punkte nach acht Gewinntagen",
+          "medium": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027",
+          "datum": "2026-12-30",
+          "primaer": false
+        },
+        {
+          "titel": "Aktien 2026: Die Indizes zeigen nur die halbe Wahrheit",
+          "medium": "Deutsche Börse",
+          "url": "https://live.deutsche-boerse.com/news/stocks-in-2026-the-indices-tell-only-half-the-story",
+          "datum": "2026-12-21",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Schlusskurs und Jahresplus aus Reuters-Meldung (über cash.ch abgerufen); aktiencheck.de nennt denselben Schlusskurs, aber 8,6 % Jahresplus – Abweichung durch Rundung/Berechnungsbasis (ohne bzw. mit Dividenden wird nicht angegeben), kein Widerspruch im Kernfakt. Konjunkturprognosen und MDax stammen nur aus aktiencheck.de (Klasse B).",
+      "vertiefung": {
+        "text": "Nach der Rekordjagd im November (27.000-Punkte-Marke erstmals überschritten) fiel der Dax Anfang Dezember zeitweise unter 25.000 Punkte, bevor eine Jahresendrally mit acht Gewinntagen in Folge folgte. Rheinmetall verlor 2026 etwa die Hälfte seines Werts, Bayer gewann dank Fortschritten im Glyphosat-Streit.",
+        "links": [
+          {
+            "titel": "Dax beendet 2026 mit Jahresplus von 8,5 Prozent",
+            "medium": "Reuters (veröffentlicht über cash.ch)",
+            "url": "https://www.cash.ch/news/top-news/dax-beendet-2026-mit-jahresplus-von-85-prozent-995570",
+            "datum": "2026-12-30",
+            "primaer": false
+          },
+          {
+            "titel": "Aktien 2026: Die Indizes zeigen nur die halbe Wahrheit",
+            "medium": "Deutsche Börse",
+            "url": "https://live.deutsche-boerse.com/news/stocks-in-2026-the-indices-tell-only-half-the-story",
+            "datum": "2026-12-21",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der Dax hat 2026 bei 26.585 Punkten geschlossen (Jahresplus rund 8,5 %). Welche Faktoren (Iran-Krieg, Ölpreis, KI-Zweifel, Zinsen) haben das Börsenjahr geprägt, warum gewannen Bayer und Deutsche Börse und verloren Rheinmetall und die Autowerte, und was erwarten Analysten für 2027?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2027-01-01-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "Grok 5 startet als Beta: Index-Wert 60, hinter Claude Opus 5.6 und GPT-6.3 Astra",
+      "kurz": "SpaceXSI (früher xAI) hat Grok 5 am 31.12. als Beta gestartet; Artificial Analysis misst 60 Punkte im Intelligence Index, Claude Opus 5.6 kommt auf 65, GPT-6.3 Astra auf 61, Gemini 4 Neon auf 59. Zugang nur auf Anfrage bzw. für Ultra-Abonnenten.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-31",
+      "stand": "2026-12-31T23:00:00+01:00",
+      "hintergrund": "Laut Artificial Analysis kostet eine Aufgabe mit Grok 5 (high) 2,98 US-Dollar, 57 % weniger als beim Vorgänger Grok 4.7 (6,97 US-Dollar); die Halluzinationsrate in AA-Omniscience liegt bei 6 %. Der Preis beträgt 2 US-Dollar je Million Eingabe- und 6 US-Dollar je Million Ausgabetokens bei einem Kontext von 500.000 Tokens. Laut Sekundärberichten gilt die Beta zunächst für Ultra-Abonnenten (200 US-Dollar/Monat) und per Anfrage; der API-Zugang ist auf ausgewählte Unternehmen begrenzt. Ein vollständiges Modell-Datenblatt steht laut Sekundärbericht noch aus.",
+      "warum_wichtig": "Ein weiteres Frontier-Modell rückt auf Rang 3–4 des wichtigsten unabhängigen Index; der Abstand zur Spitze (5 Punkte) und der niedrige Preis pro Aufgabe sind für Nutzer relevant.",
+      "quellen": [
+        {
+          "titel": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI models",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/grok-5",
+          "datum": "2026-12-31",
+          "primaer": true
+        },
+        {
+          "titel": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "datum": "2026-12-21",
+          "primaer": true
+        },
+        {
+          "titel": "SpaceX launches Grok 5 beta, here's who can try it now",
+          "medium": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+          "datum": "2026-12-31",
+          "primaer": false
+        },
+        {
+          "titel": "Grok 5 beta: how to get access, what it costs and how it scores",
+          "medium": "Grokshelf",
+          "url": "https://grokshelf.com/news/grok-5-beta",
+          "datum": "2026-12-31",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Der Index-Wert 60 und die Kosten stammen von der Testseite Artificial Analysis (Klasse A). Die Vergleichswerte der Konkurrenten stammen aus den AA-Artikeln vom 18.12. (Index v5.1: GPT-6.3 Astra 61, Gemini 4 Neon 59) und 21.12. (Opus 5.6: 65); 9to5Mac nennt dieselben Zahlen. Die Herstellerankündigung von SpaceXSI wurde nicht direkt gelesen, die Herstellerangaben unten stammen aus Sekundärberichten. Unterschiedliche Effort-Stufen (high/xhigh/max) sind nicht immer vergleichbar.",
+      "vertiefung": {
+        "text": "Artificial Analysis stellte am 18.12. den Intelligence Index v5.1 vor (Fable 5.2 62, GPT-6.3 Astra 61, Gemini 4 Neon 59); am 21.12. übernahm Claude Opus 5.6 mit 65 die Spitze bei rund einem Zehntel der Kosten von Fable 5.2. Grok 4.7 lag zuvor bei 34 Punkten im selben Index.",
+        "links": [
+          {
+            "titel": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI models",
+            "medium": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/grok-5",
+            "datum": "2026-12-31",
+            "primaer": true
+          },
+          {
+            "titel": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+            "medium": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+            "datum": "2026-12-21",
+            "primaer": true
+          },
+          {
+            "titel": "Announcing Artificial Analysis Intelligence Index v5.1",
+            "medium": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+            "datum": "2026-12-18",
+            "primaer": true
+          }
+        ],
+        "chat_prompt": "SpaceXSI (früher xAI) hat am 31.12.2026 Grok 5 als Beta veröffentlicht; Artificial Analysis misst 60 Punkte im Intelligence Index (Claude Opus 5.6: 65, GPT-6.3 Astra: 61, Gemini 4 Neon: 59). Wie ist dieses Ergebnis im Vergleich mit den anderen Spitzenmodellen einzuordnen, wo liegen Stärken (Kosten pro Aufgabe, Halluzinationsrate) und was ist bisher nur Herstellerangabe?"
+      },
+      "modelle": [
+        "Grok 5",
+        "Claude Opus 5.6",
+        "GPT-6.3 Astra",
+        "Gemini 4 Neon"
+      ],
+      "benchmarks": {
+        "hersteller": [
+          {
+            "modell": "Grok 5",
+            "test": "SpaceX-/Tesla-Engineering-Tests (eigene Tests)",
+            "wert": "Laut SpaceXSI übertrifft Grok 5 alle öffentlich verfügbaren Modelle (nicht unabhängig geprüft)"
+          },
+          {
+            "modell": "Grok 5",
+            "test": "CodeBench (Kosten je Aufgabe)",
+            "wert": "4,27 US-Dollar gegenüber 15,62 US-Dollar bei Claude Opus 5.6, bei leicht höherem Ergebnis laut Hersteller (noch nicht reproduziert)"
+          }
+        ],
+        "unabhaengig": [
+          {
+            "test": "Artificial Analysis Intelligence Index v5.1",
+            "wert": "Claude Opus 5.6 65 · GPT-6.3 Astra 61 · Grok 5 60 · Gemini 4 Neon 59",
+            "vorn": "Claude Opus 5.6",
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/grok-5"
+          },
+          {
+            "test": "Kosten pro Aufgabe (Artificial Analysis)",
+            "wert": "Grok 5 (high) 2,98 US-Dollar; Claude Opus 5.6 (xhigh) 3,35 US-Dollar; Effort-Stufen nicht identisch",
+            "vorn": null,
+            "vergleich_mit": null,
+            "nur_eine_quelle": false,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+          },
+          {
+            "test": "AA-Omniscience (Halluzinationsrate)",
+            "wert": "Grok 5: 6 % (laut AA einer der niedrigsten Werte); kein direkter Vergleichswert für Opus 5.6 oder GPT-6.3 Astra gelesen",
+            "vorn": null,
+            "vergleich_mit": null,
+            "nur_eine_quelle": true,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/grok-5"
+          },
+          {
+            "test": "AA-Briefcase (agentische Büroaufgaben)",
+            "wert": "Grok 5: 1.822 Elo, laut AA Platz 1",
+            "vorn": "Grok 5",
+            "vergleich_mit": null,
+            "nur_eine_quelle": true,
+            "quelle": "Artificial Analysis",
+            "url": "https://artificialanalysis.ai/articles/grok-5"
+          }
+        ],
+        "hinweis": "Im Gesamtindex liegt Grok 5 hinter Claude Opus 5.6 und GPT-6.3 Astra; bei Kosten pro Aufgabe und in AA-Briefcase schneidet es laut Artificial Analysis stark ab. Weitere unabhängige Tests (z. B. Epoch AI, LMArena) wurden nicht gelesen."
+      },
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2027-01-01-ki_tech-02",
+      "bereich": "ki_tech",
+      "schlagzeile": "US-Chip-Exportgesetz tritt ohne Trumps Unterschrift in Kraft – Blackwell-Verkauf an China verboten",
+      "kurz": "Der „Export Controls Modernization Act of 2026“ wird laut AP am 1. Januar Gesetz, obwohl Trump ihn nicht unterzeichnet. Er verbietet den Verkauf von Nvidias fortgeschrittenen Blackwell-Chips nach China und verlangt Standort-Verifizierung für exportierte Chips.",
+      "status": "eine_quelle",
+      "laeuft_noch": true,
+      "ereignis_datum": "2027-01-01",
+      "stand": "2027-01-01T05:30:00+01:00",
+      "hintergrund": "Der Kongress hatte das Paket einstimmig beschlossen; es war aus einem größeren Verteidigungsgesetz herausgelöst worden. Trump kündigte am Sonntag (27.12.) an, nicht zu unterschreiben, es aber geschehen zu lassen; zuvor hatte er laut AP zuletzt am Donnerstag angedeutet, er werde unterzeichnen. Er nannte das Gesetz „bad and dangerous“ und machte es für das Ende chinesischer Agrarkäufe-Zusagen verantwortlich, ohne Details zu nennen. China protestierte und drohte mit Vergeltung. Anlass war der Nvidia-Skandal um Chips, die nach China gelangten; die Kritik richtete sich vor allem gegen Handelsminister Lutnick.",
+      "warum_wichtig": "Das Gesetz schreibt Exportkontrollen für KI-Chips fest, die bisher per Verwaltungsentscheidung geändert werden konnten, und belastet die Beziehungen zu China.",
+      "quellen": [
+        {
+          "titel": "Trump says he won't sign chips export control bill but it can become law without him",
+          "medium": "AP (veröffentlicht über WRAL)",
+          "url": "https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+          "datum": "2026-12-28",
+          "primaer": false
+        },
+        {
+          "titel": "US chips export control law: Trump won't sign (aktualisiert 29.12.)",
+          "medium": "AP (veröffentlicht über Global News)",
+          "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Beide Quellen sind dieselbe AP-Meldung (über WRAL und Global News, 27.–29.12.); es fehlt eine unabhängige zweite Quelle, daher „eine_quelle“. Das Inkrafttreten am 1.1. ist in den gelesenen Texten als bevorstehend beschrieben und wurde nicht separat als erfolgt bestätigt. Strafhöhen (in Newslettern genannt) sind nicht belegt und nicht übernommen.",
+      "vertiefung": {
+        "text": "Es wäre laut AP das dritte Gesetz in Trumps zwei Amtszeiten, das ohne seine Unterschrift Gesetz wird. Bereits im Dezember hatte der Kongress die Vorlage verabschiedet; Umsetzungsdetails liegen beim US-Handelsministerium.",
+        "links": [
+          {
+            "titel": "Trump says he won't sign chips export control bill but it can become law without him",
+            "medium": "AP (veröffentlicht über WRAL)",
+            "url": "https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+            "datum": "2026-12-28",
+            "primaer": false
+          },
+          {
+            "titel": "US chips export control law: Trump won't sign (aktualisiert 29.12.)",
+            "medium": "AP (veröffentlicht über Global News)",
+            "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+            "datum": "2026-12-29",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der „Export Controls Modernization Act of 2026“ soll am 1. Januar 2027 in den USA ohne Unterschrift von Präsident Trump Gesetz werden und verbietet u. a. den Verkauf von Nvidias Blackwell-Chips nach China. Was regelt das Gesetz genau, warum lehnt Trump es ab, und welche Folgen sind für Nvidia, China und die KI-Branche zu erwarten?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2027-01-01-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Vierschanzentournee der Frauen: Scharfenberg als erste Deutsche auf dem Podest",
+      "kurz": "Beim Silvesterspringen in Garmisch-Partenkirchen gewann die Norwegerin Anna Odine Strøm, Nika Prevc wurde Zweite. Die 20-jährige Anna-Fay Scharfenberg sprang zweimal 134 m auf Rang drei – als erste Deutsche auf einem Tournee-Podest.",
+      "status": "bestaetigt",
+      "laeuft_noch": true,
+      "ereignis_datum": "2026-12-31",
+      "stand": "2026-12-31T20:00:00+01:00",
+      "hintergrund": "Es war die zweite Station der ersten Vierschanzentournee der Frauen; in Oberstdorf hatte Eirin Maria Kvandal gewonnen, Scharfenberg war Zwölfte. In der Gesamtwertung führt nun Nika Prevc, Scharfenberg ist Siebte und beste deutsche Springerin, 46,6 Punkte (rund 26 m) hinter Prevc. Bundestrainer Heinz Kuttin lobte, sie sei trotz Regen, Schneeregen und wechselndem Wind cool geblieben. Weiter geht es am 2. Januar in Innsbruck, das Finale ist am 5. Januar in Bischofshofen.",
+      "warum_wichtig": "Der Erfolg ist ein Meilenstein für das deutsche Frauen-Skispringen in der Premierenausgabe der Tournee.",
+      "quellen": [
+        {
+          "titel": "Vierschanzentournee in Garmisch: Scharfenberg sensationell auf Podest, Sieg geht an Strøm",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-garmisch-partenkirchen-scharfenberg-reisch-freitag-100.html",
+          "datum": "2026-12-31",
+          "primaer": false
+        },
+        {
+          "titel": "Scharfenberg: Podest-Coup bei der Vierschanzentournee in Garmisch",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/scharfenberg-vierschanzentournee-podest-garmisch-jubel-100.html",
+          "datum": "2026-12-31",
+          "primaer": false
+        },
+        {
+          "titel": "„Schlitzohr“ Scharfenberg schreibt Tournee-Geschichte",
+          "medium": "sportschau.de (ARD)",
+          "url": "https://www.sportschau.de/wintersport/skispringen/schlitzohr-scharfenberg-schreibt-tournee-geschichte,vst-garmisch-partenkirchen-nachklapp-scharfenberg-100.html",
+          "datum": "2026-12-31",
+          "primaer": false
+        },
+        {
+          "titel": "Tournee: Ström sichert sich Sieg zu Silvester",
+          "medium": "ORF.at",
+          "url": "https://sport.orf.at/stories/3166831/",
+          "datum": "2026-12-31",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Platzierungen 1–3 und Scharfenbergs Angaben aus ZDFheute und sportschau.de (ARD); Prevcs Gesamtführung zusätzlich durch ORF.at und Eurosport (Klasse B). Punktwerte der Konkurrentinnen wurden nur aus Sekundärquellen gelesen und nicht übernommen. Die Zuordnung „Prevc Zweite“ stützt sich auf ORF.at und skispringen.com.",
+      "vertiefung": {
+        "text": "Scharfenberg startete als Langläuferin und wechselte auf Rat des Kindergartens zum Skispringen; sie ist in ihrer ersten vollen Weltcup-Saison und erst seit November im A-Kader. Eine von ihr angeregte Anpassung in der Flugphase nach dem Windkanal habe laut Kuttin ihre Sprünge leichter gemacht.",
+        "links": [
+          {
+            "titel": "Scharfenberg: Podest-Coup bei der Vierschanzentournee in Garmisch",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/wintersport/scharfenberg-vierschanzentournee-podest-garmisch-jubel-100.html",
+            "datum": "2026-12-31",
+            "primaer": false
+          },
+          {
+            "titel": "„Schlitzohr“ Scharfenberg schreibt Tournee-Geschichte",
+            "medium": "sportschau.de (ARD)",
+            "url": "https://www.sportschau.de/wintersport/skispringen/schlitzohr-scharfenberg-schreibt-tournee-geschichte,vst-garmisch-partenkirchen-nachklapp-scharfenberg-100.html",
+            "datum": "2026-12-31",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Anna-Fay Scharfenberg ist beim Silvesterspringen der ersten Vierschanzentournee der Frauen in Garmisch-Partenkirchen Dritte geworden und damit die erste Deutsche auf einem Tournee-Podest. Wie funktioniert die Tournee-Wertung der Frauen, wie ist der aktuelle Stand (Prevc führt) und wer kann die Tournee noch gewinnen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2027-01-01-fact-1",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "Grok 5: 2,98 Dollar pro Aufgabe statt 6,97 beim Vorgänger",
+      "text": "Laut Artificial Analysis kostet eine Aufgabe mit Grok 5 (high) 2,98 US-Dollar, 57 % weniger als mit Grok 4.7 (6,97 US-Dollar). Die Halluzinationsrate in AA-Omniscience beträgt 6 % (Stand 31.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, behind only Anthropic and OpenAI models",
+          "medium": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/grok-5",
+          "datum": "2026-12-31",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-fact-2",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Chip-Exportgesetz: das dritte ohne Trumps Unterschrift",
+      "text": "Laut AP wäre der Export Controls Modernization Act das dritte Gesetz in Trumps zwei Amtszeiten, das ohne seine Unterschrift in Kraft tritt; die beiden anderen (ein Wohnungsbau-Gesetz und ein Gesetz zur Katastrophenhilfe für die Landwirtschaft) wurden im Juli 2026 so Gesetz (Stand 27.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Trump says he won't sign chips export control bill but it can become law without him",
+          "medium": "AP (veröffentlicht über WRAL)",
+          "url": "https://www.wral.com/news/ap/c71d4-trump-says-he-won-t-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+          "datum": "2026-12-28",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-fact-3",
+      "art": "zeitlos",
+      "thema": "Sport",
+      "titel": "Tournee-Wertung: rund 1,8 Punkte pro Meter",
+      "text": "Beim Skispringen auf der Großschanze entsprechen laut ZDFheute 46,6 Punkte Rückstand rund 26 m, 33,3 Punkte rund 18,5 m – also etwa 1,8 Punkte je Meter Weite (Beispiel Garmisch, 31.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Scharfenberg: Podest-Coup bei der Vierschanzentournee in Garmisch",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/scharfenberg-vierschanzentournee-podest-garmisch-jubel-100.html",
+          "datum": "2026-12-31",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2027-01-01-extra-1",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Mindestlohn steigt auf 14,60 Euro",
+      "text": "Der gesetzliche Mindestlohn steigt zum 1. Januar 2027 von 13,90 auf 14,60 Euro brutto je Stunde; die Minijob-Grenze steigt auf 633 Euro im Monat (Stand 01.01.2027).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Was ist neu im Januar 2027?",
+          "medium": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+          "datum": "2027-01-01",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-extra-2",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Treibhausgas-Quote steigt von 12 auf 17,5 %",
+      "text": "Die Treibhausgas-Minderungsquote für Kraftstoffe steigt laut Bundesregierung zum 1. Januar 2027 von 12 auf 17,5 %. Der CO₂-Preis bleibt 2027 auf dem bisherigen Niveau (Stand 01.01.2027).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Was ist neu im Januar 2027?",
+          "medium": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+          "datum": "2027-01-01",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-extra-3",
+      "art": "aktuell",
+      "thema": "Politik",
+      "titel": "69 % erwarten Krieg mindestens bis Ende 2027",
+      "text": "Laut einer YouGov-Umfrage für die dpa glauben 69 % der Befragten in Deutschland, dass der Ukraine-Krieg mindestens bis Ende 2027 andauert; 13 % erwarten ein Kriegsende im Jahr 2027 (Stand 31.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg: Liveblog (Stand 01.01.2027, 04:36 Uhr)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2027-01-01",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-extra-4",
+      "art": "aktuell",
+      "thema": "Welt",
+      "titel": "Krywyj Rih: 231 Bergleute nach acht Stunden gerettet",
+      "text": "In Krywyj Rih eingeschlossene 231 Bergleute konnten laut ZDFheute nach einer achtstündigen Rettungsaktion alle befreit werden (Stand 30.12.2026).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg: Liveblog (Stand 01.01.2027, 04:36 Uhr)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2027-01-01",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-extra-5",
+      "art": "zeitlos",
+      "thema": "Wirtschaft",
+      "titel": "Notfallklausel: EU kann Gasverbot bis zu vier Wochen aussetzen",
+      "text": "Laut dem Rat der EU kann die Kommission das Verbot russischer Gasimporte bei einem erklärten Notstand, der die Versorgungssicherheit ernsthaft bedroht, für bis zu vier Wochen aussetzen.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+          "medium": "Rat der EU / EEAS",
+          "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en",
+          "datum": "2026-01-26",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-lng-fluessigerdgas",
+    "wort": "LNG (Flüssigerdgas)",
+    "erklaerung": "Erdgas, das durch starkes Abkühlen flüssig gemacht und per Schiff transportiert wird. Anders als Pipelinegas kann es weltweit an Terminals angeliefert werden.",
+    "meldung_id": "2027-01-01-de_eu-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Ukraine-Krieg: Liveblog (Stand 01.01.2027, 04:36 Uhr)",
+        "medium": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+        "datum": "2027-01-01",
+        "primaer": false
+      }
+    ]
+  }
+}
