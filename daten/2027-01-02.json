@@ -1,0 +1,510 @@
+{
+  "version": 2,
+  "datum": "2027-01-02",
+  "erstellt_um": "2027-01-02T06:30:00+01:00",
+  "transparenz": "Diese Ausgabe wurde erstellt mit Claude (Anthropic). Recherche und Gegencheck erfolgten automatisch; Fehler sind möglich. Korrekturen werden offen ausgewiesen.",
+  "korrekturen": [],
+  "meldungen": [
+    {
+      "id": "2027-01-02-welt-01",
+      "bereich": "welt",
+      "schlagzeile": "Ukraine: Neujahrs-Waffenruhe ist beendet – Verstöße an der Front, Tiefenschläge weitgehend aus",
+      "kurz": "Die zweite der drei US-vermittelten Feuerpausen endete am 1. Januar um 22:37 Uhr offiziell. Laut ZDFheute verstießen beide Seiten an der Front wiederholt dagegen, Angriffe weit im Hinterland blieben aber weitgehend aus; die Ukraine nennt mindestens sechs getötete Zivilisten seit Silvester.",
+      "status": "unklar",
+      "laeuft_noch": true,
+      "ereignis_datum": "2027-01-01",
+      "stand": "2027-01-01T23:51:00+01:00",
+      "hintergrund": "Die USA vermitteln drei zweitägige Feuerpausen: Weihnachten, Jahreswechsel und um den 7. Januar (orthodoxes Weihnachten). Der Generalstab der Ukraine meldet mindestens sechs getötete und 15 verletzte Zivilisten seit Silvester; das ist eine Angabe der Kriegspartei und nicht unabhängig überprüft. Die Ukraine zählte seit Beginn der Pause bis zum 31.12. laut ZDFheute 3.142 Drohnenangriffe (später 4.681), Russland warf der Ukraine 420 Verstöße vor. Laut ZDFheute stellte der Kreml-Berater Uschakow für Januar eine neue Gesprächsrunde in Abu Dhabi in Aussicht; US-Präsident Trump sagte nach seinem achten Telefonat mit Putin in diesem Jahr, er habe den Eindruck, Putin wolle Frieden, während Selenskyj Putin vorwirft, den Krieg nicht beenden zu wollen.",
+      "warum_wichtig": "Die nächste Feuerpause rund um den 7. Januar und mögliche Gespräche in Abu Dhabi zeigen, ob aus den kurzen Pausen mehr wird; eine dauerhafte Waffenruhe gibt es weiterhin nicht.",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg: Liveblog (Stand 01.01.2027, 23:51 Uhr)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2027-01-01",
+          "primaer": false
+        },
+        {
+          "titel": "Ukraine-Krieg: Waffenruhe über Silvester in Kraft",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html",
+          "datum": "2026-12-31",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Beide Quellen stammen von ZDFheute; Opfer- und Verstoßzahlen stammen von den Kriegsparteien und sind nicht unabhängig überprüfbar. Zur Dauer der Pause gab es abweichende Zeitangaben (ZDFheute nennt 22:01 Uhr MEZ am 1.1. als Ablauf, der Liveblog meldet das offizielle Ende um 22:37 Uhr). tagesschau.de wurde nicht abgerufen.",
+      "vertiefung": {
+        "text": "Die erste Feuerpause über Weihnachten hielt nur teilweise; Kiew hatte eine Verlängerung bis Anfang Januar vorgeschlagen, Moskau lehnte ab. Der zuvor vereinbarte Gefangenenaustausch wurde am 31.12. abgeschlossen; laut ukrainischen Angaben ist für Januar ein weiterer Austausch vereinbart, was Russland bisher nicht bestätigt hat. Am 1. Januar meldete Selenskyj außerdem, die Ukraine erhalte im Februar ihre ersten schwedischen Gripen-Kampfflugzeuge.",
+        "links": [
+          {
+            "titel": "Ukraine-Krieg: Liveblog (Stand 01.01.2027, 23:51 Uhr)",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+            "datum": "2027-01-01",
+            "primaer": false
+          },
+          {
+            "titel": "Ukraine-Krieg: Waffenruhe über Silvester in Kraft",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html",
+            "datum": "2026-12-31",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Die US-vermittelte Neujahrs-Waffenruhe in der Ukraine endete am 1. Januar 2027 um 22:37 Uhr; beide Seiten melden Verstöße, die Ukraine nennt mindestens sechs getötete Zivilisten seit Silvester. Wie ist der Stand der drei kurzen Feuerpausen, was ist für den 7. Januar und für mögliche Gespräche in Abu Dhabi geplant, und wie sind die Verstoßvorwürfe beider Seiten einzuordnen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2027-01-02-de_eu-01",
+      "bereich": "de_eu",
+      "schlagzeile": "Merz wirbt in Neujahrsansprache für Geduld und kündigt Reformen bei Gesundheit, Pflege und Rente an",
+      "kurz": "Bundeskanzler Merz rief am 31. Dezember zu Zuversicht und Zusammenhalt auf und sicherte der Ukraine weitere Unterstützung zu. Die Reformen sollen „in vielen kleinen Schritten“ kommen; über die Rentenreform streiten CDU, CSU und SPD noch.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-31",
+      "stand": "2027-01-02T06:00:00+01:00",
+      "hintergrund": "Merz nannte Deutschland die drittgrößte Volkswirtschaft der Welt und verwies auf einen Gründerboom und 27 Millionen Ehrenamtliche. Er kündigte Erleichterungen für die Wirtschaft sowie Reformen bei Gesundheit, Pflege und Rente an, ohne die AfD namentlich zu nennen, und bat um Geduld mit der Demokratie. Laut ZDFheute (22.12.) sollen Ergebnisse einer Expertenkommission zur Pflege bis Ende Januar 2027 vorliegen; eine Einigung zur Rente wird für Anfang 2027 erwartet, die Aktienrente soll ab 2028 starten. Die Bürgergeld-Reform (jetzt „Grundsicherung“) gilt seit Juli 2026, die angekündigten Einsparungen sind bisher ausgeblieben. Die Einkommensteuerreform hängt im Bundestag und könnte noch rückwirkend zum 1. Januar beschlossen werden; 2027 stehen fünf Landtagswahlen an.",
+      "warum_wichtig": "Die Ansprache setzt den Rahmen für die Reformvorhaben der Koalition im Wahljahr 2027; die ersten Entscheidungen zu Pflege und Rente stehen in den nächsten Wochen an.",
+      "quellen": [
+        {
+          "titel": "Neujahrsansprache von Bundeskanzler Friedrich Merz",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
+          "datum": "2026-12-31",
+          "primaer": false
+        },
+        {
+          "titel": "Merz wirbt in Neujahrsansprache für Geduld bei Reformen",
+          "medium": "dts Nachrichtenagentur (finanznachrichten.de)",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70493865-merz-wirbt-in-neujahrsansprache-fuer-geduld-bei-reformen-003.htm",
+          "datum": "2026-12-31",
+          "primaer": false
+        },
+        {
+          "titel": "Reformen 2027: Pflege, Gesundheit, Rente, Bürgergeld",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/reformen-pflege-gesundheit-rente-buergergeld-2027-100.html",
+          "datum": "2026-12-22",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Der vollständige Redetext auf bundesregierung.de wurde nicht abgerufen; die Zitate stammen aus ZDFheute und der Agentur dts (Klasse B). Der Reformstand stammt aus ZDFheute vom 22.12.2026.",
+      "vertiefung": {
+        "text": "Für 2027 betont Merz kleine Schritte statt eines großen Sprungs, auch weil Koalition und Länder bei Rente und Steuern noch uneins sind.",
+        "links": [
+          {
+            "titel": "Neujahrsansprache von Bundeskanzler Friedrich Merz",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
+            "datum": "2026-12-31",
+            "primaer": false
+          },
+          {
+            "titel": "Reformen 2027: Pflege, Gesundheit, Rente, Bürgergeld",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/politik/deutschland/reformen-pflege-gesundheit-rente-buergergeld-2027-100.html",
+            "datum": "2026-12-22",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Bundeskanzler Merz hat in seiner Neujahrsansprache am 31.12.2026 Reformen bei Gesundheit, Pflege und Rente sowie Erleichterungen für die Wirtschaft angekündigt. Welche Reformvorhaben stehen 2027 konkret an (Pflege-Expertenkommission, Rentenreform, Einkommensteuer), wo streitet die Koalition, und welche Fristen gelten?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2027-01-02-de_eu-02",
+      "bereich": "de_eu",
+      "schlagzeile": "Litauen übernimmt EU-Ratsvorsitz: Verteidigung, Ukraine und Langfristhaushalt im Fokus",
+      "kurz": "Litauen hat am 1. Januar 2027 von Irland den Vorsitz im Rat der EU übernommen. Im Mittelpunkt stehen Sicherheit und Verteidigung, die Unterstützung der Ukraine und der Mehrjahreshaushalt 2028–2034.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2027-01-01",
+      "stand": "2027-01-02T06:00:00+01:00",
+      "hintergrund": "Der Ratsvorsitz wechselt alle sechs Monate; Irland hatte ihn im zweiten Halbjahr 2026 inne. Laut APA (vol.at) nennt das litauische Programm fünf Schwerpunkte, darunter Verteidigung und Sicherheit, EU-Erweiterung und Wettbewerbsfähigkeit. Nach Börsen-Zeitung will Litauen außerdem die Bankenunion voranbringen; umstritten ist dabei vor allem eine neue EU-Einlagensicherung. Außenminister Budrys warnte am 1. Januar laut ZDFheute vor russischen Provokationen und forderte einen besseren Schutz der EU-Ostflanke.",
+      "warum_wichtig": "Der Vorsitz steuert die Tagesordnung des Rats; in den ersten Monaten fallen Entscheidungen zum EU-Haushalt und zur Ukraine-Hilfe.",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg: Liveblog (Stand 01.01.2027, 23:51 Uhr)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2027-01-01",
+          "primaer": false
+        },
+        {
+          "titel": "EU-Ratsvorsitz Litauen nimmt sich viel vor",
+          "medium": "Börsen-Zeitung",
+          "url": "https://www.boersen-zeitung.de/news/bz-all-rss/konjunktur-politik/eu-vorsitz-litauen-nimmt-sich-viel-vor",
+          "datum": "2026-12-29",
+          "primaer": false
+        },
+        {
+          "titel": "Litauens EU-Vorsitz im Zeichen von Budgetstreit und Ukraine",
+          "medium": "vol.at (APA)",
+          "url": "https://www.vol.at/litauens-eu-vorsitz-im-zeichen-von-budgetstreit-und-ukraine/11700944",
+          "datum": "2026-12-27",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Übernahme am 1. Januar belegt ZDFheute (Liveblog). Programminhalte stammen aus Börsen-Zeitung und vol.at/APA (beide Klasse B); Zahlenangaben daraus (z. B. Finanzierungslücke der Ukraine, Termine des Haushaltsgipfels) wurden bewusst nicht übernommen. Die Primärquelle (Programm des Vorsitzes) wurde nicht abgerufen.",
+      "vertiefung": {
+        "text": "2027 stehen in Polen, Frankreich und Italien Wahlen an; laut Börsen-Zeitung haben kleinere Länder wie Litauen bei Verhandlungen oft weniger Personal, sodass sich einzelne Gesetzgebungsdossiers bis 2028 verzögern könnten. Die Beitrittsverhandlungen mit der Ukraine und Moldau wurden laut vol.at am 18. Dezember mit der Eröffnung der letzten Kapitel vorangebracht.",
+        "links": [
+          {
+            "titel": "EU-Ratsvorsitz Litauen nimmt sich viel vor",
+            "medium": "Börsen-Zeitung",
+            "url": "https://www.boersen-zeitung.de/news/bz-all-rss/konjunktur-politik/eu-vorsitz-litauen-nimmt-sich-viel-vor",
+            "datum": "2026-12-29",
+            "primaer": false
+          },
+          {
+            "titel": "Litauens EU-Vorsitz im Zeichen von Budgetstreit und Ukraine",
+            "medium": "vol.at (APA)",
+            "url": "https://www.vol.at/litauens-eu-vorsitz-im-zeichen-von-budgetstreit-und-ukraine/11700944",
+            "datum": "2026-12-27",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Litauen hat am 1. Januar 2027 den EU-Ratsvorsitz von Irland übernommen. Was macht der Ratsvorsitz genau, welche Prioritäten hat Litauen (Verteidigung, Ukraine-Beitritt, Mehrjahreshaushalt 2028–2034, Bankenunion), und was bedeutet das für Deutschland?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2027-01-02-wirtschaft-01",
+      "bereich": "wirtschaft",
+      "schlagzeile": "Euro beendet 2026 bei 1,0585 Dollar – tiefster Stand seit März 2025",
+      "kurz": "Der EZB-Referenzkurs lag am 31. Dezember 2026 bei 1,0585 US-Dollar je Euro, nach 1,0597 am 30.12. und 1,0662 am 29.12. Die DIHK warnt, dass der schwächere Euro in Dollar gehandelte Rohstoffe verteuert.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2026-12-31",
+      "stand": "2027-01-02T06:00:00+01:00",
+      "hintergrund": "Der Euro ist seit dem Herbst unter Druck; laut Börsen-Zeitung (30.12.) starteten die Euro-Kurse 2026 bei etwa 1,17 Dollar. Als Gründe nennt sie höhere US-Zinsen, erwartete weitere Zinsschritte der Fed und Sorgen um die Staatsfinanzen großer Euroländer wie Frankreich. DIHK-Hauptgeschäftsführerin Melnikov sagte: „Der schwächere Euro verteuert vor allem in US-Dollar gehandelte Rohstoffe.“ Die EZB erwartet laut Börsen-Zeitung für 2027 eine Inflation von 3,1 % im Jahresdurchschnitt bei einer unterstellten Wechselkursannahme von 1,10 Dollar; ein schwächerer Euro könnte die Teuerung erhöhen. Eine weitere Zinserhöhung gilt demnach als möglich, am wahrscheinlichsten im März.",
+      "warum_wichtig": "Ein schwacher Euro verteuert Energie- und Rohstoffimporte und kann die Inflation im Euroraum höher halten als von der EZB angenommen.",
+      "quellen": [
+        {
+          "titel": "Euro-Referenzkurse der EZB: US-Dollar",
+          "medium": "Europäische Zentralbank",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+          "datum": "2026-12-31",
+          "primaer": true
+        },
+        {
+          "titel": "Schwacher Euro trübt den Inflationsausblick",
+          "medium": "Börsen-Zeitung",
+          "url": "https://www.boersen-zeitung.de/konjunktur-politik/schwacher-euro-truebt-den-inflationsausblick",
+          "datum": "2026-12-30",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Die Kurse stammen aus der Primärquelle EZB. Die Angaben zum Jahresstart (1,17 Dollar), zur EZB-Projektion und zur Zinserwartung stammen nur aus der Börsen-Zeitung (nicht Klasse A) und sind als deren Angaben gekennzeichnet. Der Börsen-Zeitung-Artikel nennt am 30.12. „knapp unter 1,06“, was zum EZB-Referenzkurs (1,0597) passt.",
+      "vertiefung": {
+        "text": "Der Euro hat laut Börsen-Zeitung seit Ende Januar 2026 (damals knapp 1,21 Dollar) deutlich nachgegeben. Der Artikel nennt außerdem schwache Nachfrage im Handel als Grund, warum Händler höhere Einkaufskosten kaum weitergeben können – das könnte die Inflation dämpfen.",
+        "links": [
+          {
+            "titel": "Euro-Referenzkurse der EZB: US-Dollar",
+            "medium": "Europäische Zentralbank",
+            "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+            "datum": "2026-12-31",
+            "primaer": true
+          },
+          {
+            "titel": "Schwacher Euro trübt den Inflationsausblick",
+            "medium": "Börsen-Zeitung",
+            "url": "https://www.boersen-zeitung.de/konjunktur-politik/schwacher-euro-truebt-den-inflationsausblick",
+            "datum": "2026-12-30",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der Euro ist Ende 2026 auf 1,0585 US-Dollar gefallen (EZB-Referenzkurs vom 31.12.2026), den tiefsten Stand seit März 2025. Warum ist der Euro so schwach, wie wirkt das auf Inflation, Energiepreise und die deutsche Wirtschaft, und was bedeutet es für mögliche EZB-Zinsschritte 2027?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    },
+    {
+      "id": "2027-01-02-ki_tech-01",
+      "bereich": "ki_tech",
+      "schlagzeile": "New York: RAISE Act tritt in Kraft – KI-Entwickler müssen Sicherheitsvorfälle binnen 72 Stunden melden",
+      "kurz": "Seit dem 1. Januar 2027 gilt im US-Bundesstaat New York der RAISE Act: Entwickler großer KI-Modelle müssen kritische Sicherheitsvorfälle innerhalb von 72 Stunden melden. Laut CNBC haben sich Anthropic, Google, Meta, Microsoft, OpenAI und SpaceX Super Intelligence registriert.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2027-01-01",
+      "stand": "2027-01-02T06:00:00+01:00",
+      "hintergrund": "Zuständig ist das neue Amt DIGIT beim New Yorker Finanzaufsichtsamt DFS. Als Frontier-Entwickler gilt, wer ein Modell mit mehr als 10^26 Rechenoperationen trainiert hat oder trainieren will; als „large“ gilt er bei mehr als 500 Millionen Dollar Jahresumsatz im Vorjahr. Große Entwickler müssen sich registrieren, einen Sicherheitsrahmen veröffentlichen und quartalsweise Risikobewertungen zusammenfassen. Besteht unmittelbare Gefahr für Leib und Leben, muss innerhalb von 24 Stunden eine zuständige Behörde informiert werden. Laut CNBC gilt ein ähnliches Gesetz in Illinois ebenfalls seit dem 1. Januar, das zusätzlich Audits durch Dritte vorsieht; Kalifornien lässt 15 Tage Meldefrist.",
+      "warum_wichtig": "Es ist eines der strengsten KI-Sicherheitsgesetze der USA und betrifft alle großen Anbieter, auch Anthropic, den Hersteller dieser Redaktion.",
+      "quellen": [
+        {
+          "titel": "Information for Frontier Developers",
+          "medium": "New York State Department of Financial Services (DIGIT)",
+          "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+          "datum": "2027-01-01",
+          "primaer": true
+        },
+        {
+          "titel": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "medium": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "datum": "2027-01-01",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Fristen und Schwellenwerte stammen von der DFS-Seite (Primärquelle). Die Liste der registrierten Firmen, die Angaben zu Illinois und Kalifornien stammen von CNBC, das sich auf DIGIT beruft; CNBC zählt hier als Klasse B. Sanktionen oder Gebühren nennt keine der beiden Quellen konkret. Eine Semafor-Meldung über erfüllte Audit-Fristen im „White House Accord on Super Intelligence“ wurde nur über eine Zusammenfassung gefunden und nicht verwendet.",
+      "vertiefung": {
+        "text": "Laut CNBC gehört das Gesetz zu den strengsten KI-Sicherheitsgesetzen der USA; die Meldefrist ist mit 72 Stunden deutlich kürzer als die 15 Tage in Kalifornien.",
+        "links": [
+          {
+            "titel": "Information for Frontier Developers",
+            "medium": "New York State Department of Financial Services (DIGIT)",
+            "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+            "datum": "2027-01-01",
+            "primaer": true
+          },
+          {
+            "titel": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+            "medium": "CNBC",
+            "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+            "datum": "2027-01-01",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Der New Yorker RAISE Act (Responsible AI Safety and Education Act) gilt seit dem 1. Januar 2027 für Entwickler großer KI-Modelle, mit Meldepflicht für kritische Sicherheitsvorfälle binnen 72 Stunden. Wer ist betroffen, wie unterscheidet sich das Gesetz von Kalifornien und Illinois, und welche Folgen hat es für KI-Unternehmen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": true,
+      "korrigiert": null
+    },
+    {
+      "id": "2027-01-02-sport-01",
+      "bereich": "sport",
+      "schlagzeile": "Vierschanzentournee: Deschwanden gewinnt windgeplagtes Neujahrsspringen, Wellinger Siebter",
+      "kurz": "Der Schweizer Gregor Deschwanden gewann am 1. Januar das Neujahrsspringen in Garmisch-Partenkirchen vor Jan Hörl (Österreich) und Marius Lindvik (Norwegen). Wegen Windes wurde nach dem ersten Durchgang abgebrochen; bester Deutscher war Andreas Wellinger auf Rang sieben.",
+      "status": "bestaetigt",
+      "laeuft_noch": false,
+      "ereignis_datum": "2027-01-01",
+      "stand": "2027-01-02T06:00:00+01:00",
+      "hintergrund": "Die Jury hielt den zweiten Durchgang zunächst aufrecht und brach den Wettbewerb dann ab; es zählt der erste Durchgang. Bundestrainer Andreas Mitter sagte laut ZDFheute: „Ich denke, dass es so keinen Sinn macht.“ Lindvik führt weiterhin die Tournee-Gesamtwertung an. Titelverteidiger Domen Prevc wurde nur 25., Ryoyu Kobayashi 24. Für Deutschland landeten Luca Roth auf 12., Lasse Deimel auf 13., Karl Geiger auf 31. und Philipp Raimund auf 32.",
+      "warum_wichtig": "Die Tournee ist offen: Die Favoriten verloren im Wind Boden, das Gesamtklassement wird in Innsbruck (3. Januar) und Bischofshofen (6. Januar) entschieden.",
+      "quellen": [
+        {
+          "titel": "Vierschanzentournee: Wellinger Siebter bei Windlotterie in Garmisch",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-neujahrsspringen-2027-ergebnis-100.html",
+          "datum": "2027-01-01",
+          "primaer": false
+        },
+        {
+          "titel": "Wind-Abbruch bei Vierschanzentournee! Gregor Deschwanden gewinnt Neujahrsspringen in Garmisch-Partenkirchen",
+          "medium": "skispringen.com",
+          "url": "https://www.skispringen.com/wind-abbruch-bei-vierschanzentournee-gregor-deschwanden-gewinnt-neujahrsspringen-in-garmisch-partenkirchen/",
+          "datum": "2027-01-01",
+          "primaer": false
+        }
+      ],
+      "hinweis_quellen": "Platzierungen und Abbruch bestätigen beide Quellen. Weiten und Punkte wurden nicht übernommen, da sie sich zwischen den Quellen unterscheiden (z. B. bester Sprung der Runde); die offizielle FIS-Ergebnisliste wurde nicht abgerufen.",
+      "vertiefung": {
+        "text": "Nach Garmisch-Partenkirchen ist Innsbruck die nächste Station (3. Januar), die Qualifikation dort ist laut skispringen.com für den 2. Januar angesetzt; das Finale in Bischofshofen folgt am 6. Januar.",
+        "links": [
+          {
+            "titel": "Vierschanzentournee: Wellinger Siebter bei Windlotterie in Garmisch",
+            "medium": "ZDFheute",
+            "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-neujahrsspringen-2027-ergebnis-100.html",
+            "datum": "2027-01-01",
+            "primaer": false
+          },
+          {
+            "titel": "Wind-Abbruch bei Vierschanzentournee! Gregor Deschwanden gewinnt Neujahrsspringen in Garmisch-Partenkirchen",
+            "medium": "skispringen.com",
+            "url": "https://www.skispringen.com/wind-abbruch-bei-vierschanzentournee-gregor-deschwanden-gewinnt-neujahrsspringen-in-garmisch-partenkirchen/",
+            "datum": "2027-01-01",
+            "primaer": false
+          }
+        ],
+        "chat_prompt": "Beim Neujahrsspringen der Vierschanzentournee am 1. Januar 2027 in Garmisch-Partenkirchen gewann Gregor Deschwanden nach Wind-Abbruch im ersten Durchgang. Wie ist der Stand der Tournee-Gesamtwertung, wie funktionieren Windregeln und Abbrüche im Skispringen, und welche Chancen haben die Deutschen in Innsbruck und Bischofshofen?"
+      },
+      "modelle": null,
+      "benchmarks": null,
+      "positionen": null,
+      "interessenkonflikt": false,
+      "korrigiert": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "2027-01-02-fact-1",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "RAISE Act: Frontier-Modell heißt mehr als 10^26 Rechenoperationen",
+      "text": "Nach dem New Yorker RAISE Act gilt als Frontier-Entwickler, wer ein Modell mit mehr als 10^26 Rechenoperationen trainiert hat oder trainieren will. „Large“ ist er bei mehr als 500 Millionen Dollar Jahresumsatz im Vorjahr (Stand 01.01.2027).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Information for Frontier Developers",
+          "medium": "New York State Department of Financial Services (DIGIT)",
+          "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+          "datum": "2027-01-01",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-fact-2",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Beitragsbemessungsgrenze der Krankenversicherung: 6.375 Euro im Monat",
+      "text": "Die Beitragsbemessungsgrenze in der Krankenversicherung steigt zum 1. Januar 2027 von 5.812,50 auf 6.375,00 Euro monatlich (Stand 01.01.2027). Bis zu diesem Einkommen werden Kassenbeiträge erhoben.",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Was ist neu im Januar 2027?",
+          "medium": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+          "datum": "2027-01-01",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-fact-3",
+      "art": "zeitlos",
+      "thema": "Politik",
+      "titel": "Der EU-Ratsvorsitz wechselt alle sechs Monate",
+      "text": "Die Mitgliedstaaten der EU führen den Vorsitz im Rat der EU im Wechsel für jeweils sechs Monate. Im zweiten Halbjahr 2026 hatte Irland den Vorsitz, am 1. Januar 2027 übernahm Litauen.",
+      "status": "bestaetigt",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg: Liveblog (Stand 01.01.2027, 23:51 Uhr)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2027-01-01",
+          "primaer": false
+        },
+        {
+          "titel": "EU-Ratsvorsitz Litauen nimmt sich viel vor",
+          "medium": "Börsen-Zeitung",
+          "url": "https://www.boersen-zeitung.de/news/bz-all-rss/konjunktur-politik/eu-vorsitz-litauen-nimmt-sich-viel-vor",
+          "datum": "2026-12-29",
+          "primaer": false
+        }
+      ]
+    }
+  ],
+  "extra_facts": [
+    {
+      "id": "2027-01-02-extra-1",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Betriebsrente: Arbeitgeber-Förderbetrag steigt auf 360 Euro",
+      "text": "Der maximale Arbeitgeber-Förderbetrag für Betriebsrenten steigt 2027 von 288 auf 360 Euro pro Jahr (Stand 01.01.2027).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Was ist neu im Januar 2027?",
+          "medium": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+          "datum": "2027-01-01",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-extra-2",
+      "art": "aktuell",
+      "thema": "Welt",
+      "titel": "Ukraine erwartet erste Gripen-Jets im Februar",
+      "text": "Selenskyj sagte am 1. Januar, die Ukraine erhalte im Februar die ersten schwedischen Gripen-Kampfflugzeuge; mit den USA werde über 100 neue F-16 verhandelt, Details nannte er nicht (Stand 01.01.2027; Angabe der ukrainischen Seite).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Ukraine-Krieg: Liveblog (Stand 01.01.2027, 23:51 Uhr)",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+          "datum": "2027-01-01",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-extra-3",
+      "art": "aktuell",
+      "thema": "KI",
+      "titel": "RAISE Act: 24 Stunden bei unmittelbarer Gefahr",
+      "text": "Besteht durch einen KI-Vorfall unmittelbare Gefahr für Leib und Leben, muss der Entwickler innerhalb von 24 Stunden eine zuständige Behörde wie Polizei oder Katastrophenschutz informieren; sonst gilt die 72-Stunden-Frist über das RAISE-Portal (Stand 01.01.2027).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Information for Frontier Developers",
+          "medium": "New York State Department of Financial Services (DIGIT)",
+          "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+          "datum": "2027-01-01",
+          "primaer": true
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-extra-4",
+      "art": "aktuell",
+      "thema": "Sport",
+      "titel": "Wellinger Siebter mit 131,5 Metern",
+      "text": "Andreas Wellinger sprang beim Neujahrsspringen am 1. Januar 2027 auf Rang sieben (131,5 m). Karl Geiger wurde 31., Philipp Raimund 32. (Stand 01.01.2027).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Vierschanzentournee: Wellinger Siebter bei Windlotterie in Garmisch",
+          "medium": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-neujahrsspringen-2027-ergebnis-100.html",
+          "datum": "2027-01-01",
+          "primaer": false
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-extra-5",
+      "art": "aktuell",
+      "thema": "Wirtschaft",
+      "titel": "Künstlersozialversicherung: Abgabesatz 5,0 Prozent",
+      "text": "Der Abgabesatz zur Künstlersozialversicherung beträgt 2027 weiterhin 5,0 Prozent (Stand 01.01.2027).",
+      "status": "eine_quelle",
+      "quellen": [
+        {
+          "titel": "Was ist neu im Januar 2027?",
+          "medium": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+          "datum": "2027-01-01",
+          "primaer": true
+        }
+      ]
+    }
+  ],
+  "begriff": {
+    "id": "begriff-frontier-entwickler",
+    "wort": "Frontier-Entwickler",
+    "erklaerung": "So nennt der New Yorker RAISE Act Firmen, die die leistungsfähigsten KI-Modelle bauen – nämlich solche, die zum Training mehr als 10^26 Rechenoperationen einsetzen. Für sie gelten besondere Melde- und Sicherheitspflichten.",
+    "meldung_id": "2027-01-02-ki_tech-01",
+    "status": "eine_quelle",
+    "quellen": [
+      {
+        "titel": "Information for Frontier Developers",
+        "medium": "New York State Department of Financial Services (DIGIT)",
+        "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+        "datum": "2027-01-01",
+        "primaer": true
+      }
+    ]
+  }
+}
